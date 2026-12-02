@@ -75,6 +75,7 @@ On peut bien sûr prolonger dans les collines et la forêt. J'ai passé quatre h
 Franchement, j'en ai fait une journée de repos. Et j'ai préparé mon déjeuner pour le lendemain, ce que je te recommande aussi.
 
 ![Tongariro Alpine Crossing](images/blog/nz1.jpg)
+^*Tongariro Alpine Crossing*
 
 Le lendemain matin, prends une navette pour le **Tongariro Alpine Crossing**. [Dempsey Buses](https://dempseybuses.co.nz/tongariro-crossing/) assure l'aller-retour depuis Ohakune, annoncé à partir de **90 NZD (45€)** par adulte, avec dépose à **Mangatepopo** et récupération à **Ketetahi**. L'entrée est en quelque sorte gratuite : c'est la navette qu'on paie.
 Donc tu traverses dans un sens, et le bus te retrouve de l'autre côté. Pratique.
@@ -139,6 +140,7 @@ Vers **17:00**, j'ai enfin posé mes bagages à Nelson. Il restait assez de jour
 ## Jour 7 : Abel Tasman {#jour-7}
 
 ![La côte du parc national Abel Tasman](images/blog/nz2.jpg)
+^*La côte du parc national Abel Tasman*
 
 J'ai fait du stop de Nelson à **Abel Tasman**, et trouver quelqu'un a été difficile : j'y ai passé toute la matinée.
 Sans voiture, t'es cuit. Ou il faut avoir la chance de trouver une excursion, alors prie Fortuna. Des bus circulent, mais bonne chance pour les trouver.
@@ -176,6 +178,7 @@ Par contre, c'est assez cher, contrairement à la randonnée gratuite.
 ## Jours 10 et 11 : Queenstown {#jours-10-11}
 
 ![Queenstown et le lac Wakatipu](images/blog/nz3.jpg)
+^*Queenstown et le lac Wakatipu*
 
 Le car de Franz Josef à **Queenstown** prend environ **8:30**, par **Haast Pass** et **Wānaka**.
 
@@ -186,6 +189,7 @@ La visite a été courte pour moi, elle le sera peut-être pour toi aussi, telle
 Queenstown est davantage une ville pour faire la fête que pour randonner. Wānaka convient mieux à la randonnée, mais les hébergements étaient pleins. J'ai fait un peu la fête : pas trop mon truc, mais c'est sympa, on rencontre facilement du monde.
 
 ![Queenstown vue d'en haut](images/blog/nz4.jpg)
+^*Queenstown vue d'en haut*
 
 Pour une journée entière de randonnée, partons sur **Ben Lomond**. Depuis la gare de la télécabine sur **Brecon Street**, suis le **Tiki Trail**, puis monte au col et au sommet. L'aller-retour au sommet prend **6–8 heures**. J'ai tout fait à pied depuis le bas et prolongé un peu autour, tellement c'était beau : les paysages, les lacs... Le plus bel endroit de l'île du Sud, rien d'autre ne s'en approchait.
 

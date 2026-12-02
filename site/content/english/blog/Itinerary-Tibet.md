@@ -71,6 +71,7 @@ Apparently it can be visited independently.
 ## Day 2 Drepung Sera
 
 ![A monastery](images/blog/tibet5.jpg)
+^*A monastery*
 
 > Drepung and Sera monasteries.
 
@@ -101,6 +102,7 @@ The whole morning was dedicated to the Potala palace. I've seen every angle, wen
 (I fully recovered from my illness, it was due to bad food.) and enjoyed it so much!
 
 ![Potala](images/blog/tibet1.jpg)
+^*Potala*
 
 After the Potala palace, I went right under, to Barkhor Street, to see the monastery, 
 the last one of the big 3: Jokhang!
@@ -113,6 +115,7 @@ Or perhaps it was there since the ancient times, who knows.
 ## Day 4 Gyantse
 
 ![Tibetan road](images/blog/tibet3.jpg)
+^*Tibetan road*
 
 You got a guide? Yes? You can leave the city. Let's make our way to the EBC!
 
@@ -134,6 +137,7 @@ Ate some delicious food in a restaurant in the old city, that was great.
 ## Day 5 EBC
 
 ![In front of the EBC](images/blog/tibet4.jpg)
+^*In front of the EBC*
 
 After a quick visit of the little palace in Shigatse, very interesting while similar 
 to those of Lhasa, we took the long winding road to the Everest Base Camp.
@@ -176,6 +180,7 @@ ethnicities, a latina and an ashkenazi we met along the way.
 The **Gyirong–Rasuwagadhi** border crossing used on my trip was affected by a mudslide disaster on **26 August 2026**.
 
 ![The infamous gyirong border](images/blog/nepalborder.jpg)
+^*The infamous gyirong border*
 
 Last day!
 

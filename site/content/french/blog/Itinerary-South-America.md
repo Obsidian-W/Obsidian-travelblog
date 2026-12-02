@@ -86,12 +86,14 @@ J'ai réservé les trois journées suivantes dans la Cordillère Blanche auprès
 ## Jour 3 Glacier Pastoruri {#etape-3}
 
 ![Glacier Pastoruri](images/blog/peru1.jpg)
+^*Glacier Pastoruri*
 
 Minibus de l'auberge au sud vers **Pastoruri**, par le plateau et les grandes puyas raimondii. La marche depuis le parking est courte mais dépasse **5 000 m**, d'où la journée d'acclimatation à Huaraz auparavant.
 
 ## Jour 4 Laguna 69 {#etape-4}
 
 ![Laguna 69](images/blog/peru2.jpg)
+^*Laguna 69*
 
 Départ avant l'aube pour **Laguna 69**, dans le parc Huascarán. Montée entre cascades et vallée glaciaire, puis dernière pente raide vers le lac turquoise. Excursion réservée à l'auberge avec retour à Huaraz.
 
@@ -102,6 +104,7 @@ Troisième excursion vers **Laguna Parón**. Longez le lac puis montez au belvé
 ## Jour 6 Trujillo {#etape-6}
 
 ![Centre historique de Trujillo](images/blog/peru3.jpg)
+^*Centre historique de Trujillo*
 
 À l'arrivée, déposez le sac puis visitez Plaza de Armas, la cathédrale et les façades coloniales colorées. L'après-midi, combi vers Moche ou excursion locale aux **Huacas del Sol y de la Luna**. Les murs peints de Huaca de la Luna justifient surtout la visite.
 
@@ -116,6 +119,7 @@ Après le bus de nuit, laissez le sac à Lima et visitez un musée, comme **Larc
 ## Jour 9 Paracas {#etape-9}
 
 ![Côte de la réserve de Paracas](images/blog/peru4.jpg)
+^*Côte de la réserve de Paracas*
 
 Bateau matinal pour les **îles Ballestas**, puis minibus dans la **réserve nationale de Paracas**, entre falaises, plages et côte désertique. Les deux sorties partent du port et sont souvent vendues ensemble.
 
@@ -126,7 +130,9 @@ Bus pour **Ica**, puis liaison locale ou transfert réservé vers **Huacachina**
 ## Jour 11 Nazca {#etape-11}
 
 ![Lignes de Nazca vues d'avion](images/blog/peru5.jpg)
+^*Lignes de Nazca vues d'avion*
 ![Détour dans la périphérie de Nazca](images/blog/peruExtra.jpg)
+^*Détour dans la périphérie de Nazca*
 
 J'ai survolé les **lignes de Nazca**, puis visité les **aqueducs de Cantalloc**. Ajoutez le musée Antonini, le cimetière de Chauchilla et la tour d'observation routière si l'horaire du vol le permet.
 
@@ -135,12 +141,14 @@ Je me suis perdu dans les quartiers pauvres de la périphérie : c'est la deuxi�
 ## Jour 12 Arequipa {#etape-12}
 
 ![Monastère Santa Catalina](images/blog/peru6.jpg)
+^*Monastère Santa Catalina*
 
 Après le bus, visitez la Plaza de Armas en pierre blanche, la cathédrale et l'église de la Compagnie, puis **Santa Catalina** l'après-midi. Réservez Colca et laissez le gros sac à l'hébergement.
 
 ## Jour 13 Canyon de Colca {#etape-13}
 
 ![Paysages près d'Arequipa](images/blog/peru7.jpg)
+^*Paysages près d'Arequipa*
 
 Départ tôt pour le circuit réservé de deux jours. Véhicule de l'agence via Chivay et **Cruz del Cóndor**, puis longue descente dans le **canyon de Colca**, vers les villages et l'oasis où dort le groupe.
 
@@ -175,6 +183,7 @@ Dernière approche d'**Aguas Calientes**, en partie le long de la voie ferrée e
 ## Jour 21 Machu Picchu {#etape-21}
 
 ![Machu Picchu](images/blog/peru8.jpg)
+^*Machu Picchu*
 
 Entrée avec la réservation comprise dans le trek. Suivez le circuit et l'heure inscrits sur le billet, puis retour en bus et en train vers Ollantaytambo.
 
@@ -189,6 +198,7 @@ Marché San Pedro, musées inclus dans le billet touristique et sortie d'aventur
 ## Jour 24 Puerto Maldonado {#etape-24}
 
 ![Trajet en bateau près de Puerto Maldonado](images/blog/peru9.jpg)
+^*Trajet en bateau près de Puerto Maldonado*
 
 Mon **séjour de trois jours en Amazonie**, réservé en ligne, comprenait la prise en charge en ville et le transfert au lodge par route et bateau. Premier après-midi à **Monkey Island**, puis marche de nuit pour insectes, grenouilles et mygales.
 
@@ -203,6 +213,7 @@ Dernière activité puis retour par bateau et route en ville. Bus de nuit vers J
 ## Jour 27 Amantani {#etape-27}
 
 ![Lac Titicaca](images/blog/peru10.jpg)
+^*Lac Titicaca*
 
 Depuis Juliaca, continuez à Puno puis en bateau jusqu'à **Amantani**. Une famille rencontrée en Amazonie m'avait invité chez elle : l'une des meilleures étapes du voyage. Promenade dans les villages et montée vers **Pachamama et Pachatata**, puis nuit chez la famille. Le lendemain, continuez à Copacabana pour la Bolivie.
 
@@ -217,6 +228,7 @@ Bus l'après-midi pour La Paz. Au détroit de **Tiquina**, les passagers travers
 ## Jour 29 La Paz {#etape-29}
 
 ![Marché à La Paz](images/blog/bolivia1.jpg)
+^*Marché à La Paz*
 
 De **Plaza Murillo**, passez Calle Jaén, San Francisco et le **marché des Sorcières**. Prenez **Mi Teleférico** vers El Alto et changez de lignes pour les vues sur la vallée : c'est aussi le moyen le plus simple d'éviter la circulation.
 
@@ -235,6 +247,7 @@ Je n'ai passé que deux heures à **Cochabamba**, le temps de manger et trouver 
 ## Jour 32 Torotoro {#etape-32}
 
 ![Paysages de Torotoro](images/blog/bolivia2.jpg)
+^*Paysages de Torotoro*
 
 Empreintes de dinosaures près du village, puis guide vers les belvédères du **canyon de Vergel**. Les parcours passent par l'organisation locale des guides, pas par des bus entre départs de sentiers. Le circuit complet descend aux cascades puis remonte au bord du canyon.
 
@@ -247,6 +260,7 @@ Minibus pour Cochabamba puis bus de nuit vers Sucre, sans ajouter de journée de
 ## Jour 34 Sucre {#etape-34}
 
 ![Centre de Sucre](images/blog/bolivia3.jpg)
+^*Centre de Sucre*
 
 **Plaza 25 de Mayo**, **Casa de la Libertad**, puis centre blanc jusqu'à **San Felipe Neri** : son toit domine tuiles et clochers. Terminez au marché central.
 
@@ -261,6 +275,7 @@ Bus matinal depuis Sucre, puis bus local du nouveau terminal au centre historiqu
 ## Jour 37 Potosí {#etape-37}
 
 ![Dans une mine de Potosí](images/blog/bolivia4.jpg)
+^*Dans une mine de Potosí*
 
 Visite des mines du **Cerro Rico**, avec vêtements de protection fournis et arrêt au marché des mineurs avant la montée. Sous terre, c'est étroit, poussiéreux et difficile : une mine active, pas une reconstitution.
 
@@ -273,12 +288,14 @@ Mon **circuit de quatre jours**, réservé en ligne, commençait au cimetière d
 ## Jour 39 Circuit d'Uyuni {#etape-39}
 
 ![Incahuasi](images/blog/bolivia5.jpg)
+^*Incahuasi*
 
 Traversée du salar vers **Incahuasi** si l'eau et la saison permettent l'accès. Île aux cactus, polygones de sel et volcans lointains remplissent la journée, avant une autre nuit isolée.
 
 ## Jour 40 Circuit d'Uyuni {#etape-40}
 
 ![Lagune colorée](images/blog/bolivia6.jpg)
+^*Lagune colorée*
 
 Le même 4×4 traverse le désert d'altitude, formations rocheuses et lagunes colorées de la réserve **Eduardo Avaroa**. C'est la plus longue journée de conduite, entre arrêts pour les flamants et paysages volcaniques.
 
@@ -295,13 +312,16 @@ Départ avant l'aube pour les geysers **Sol de Mañana** et les sources chaudes,
 ## Jour 43 Désert d'Atacama {#etape-43}
 
 ![Désert d'Atacama](images/blog/chile1.jpg)
+^*Désert d'Atacama*
 ![Arrêt d'une sortie à vélo](images/blog/chileExtra.jpg)
+^*Arrêt d'une sortie à vélo*
 
 Excursion avant l'aube à **El Tatio**, au-dessus de **4 000 m**, pour voir la vapeur pendant les heures les plus froides. Au retour, arrêts variables dans les zones humides et villages au nord. Après-midi en ville. **Lagunes altiplaniques et salar d'Atacama demandent une journée distincte**.
 
 ## Jour 44 Santiago {#etape-44}
 
 ![Santiago](images/blog/chile2.jpg)
+^*Santiago*
 
 Navette réservée jusqu'à **l'aéroport de Calama**, puis vol pour Santiago. Bus de l'aéroport vers **Pajaritos** ou **Los Héroes**, puis métro vers le logement. S'il reste du jour : Plaza de Armas, cathédrale et rues de l'ancien Congrès. Gardez Bellavista et les collines pour le lendemain.
 

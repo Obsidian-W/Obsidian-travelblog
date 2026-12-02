@@ -16,6 +16,7 @@ Cette courte sélection garde les expériences marocaines qui méritent vraiment
 ## 1. Consacrer une journée claire à la médina de Marrakech
 
 ![Jemaa el-Fnaa à Marrakech](https://commons.wikimedia.org/wiki/Special:Redirect/file/Jamaa%20El%20Fna%2C%20Marrakesh%2C%20Morocco%2C%2020250124%201804%207017.jpg)
+^*Jemaa el-Fnaa à Marrakech*
 
 La médina centrale reste la manière la plus utile de comprendre Marrakech : **Jemaa el-Fnaa**, le secteur de la **Koutoubia**, le **Mellah**, le **palais de la Bahia** et les rues de marché autour. Garde le programme serré. L'intérêt est de voir la place, le grand repère de la ville et un bon intérieur historique, pas d'empiler tous les palais et musées.
 
@@ -26,6 +27,7 @@ Marrakech est dense, insistante et fatigante, ce qui en fait une première journ
 ## 2. Visiter Ait Benhaddou et les ksour du sud
 
 ![Ait Benhaddou](https://commons.wikimedia.org/wiki/Special:Redirect/file/A%C3%AFt%20Benhaddou%2C%20Morocco.jpg)
+^*Ait Benhaddou*
 
 **Ait Benhaddou** est le ksar du sud le plus lisible pour un court voyage au Maroc. La visite est simple : traverser la rivière ou le pont, marcher dans le village en terre, monter au point de vue supérieur et regarder la vallée. C'est fréquenté, mais l'architecture et le cadre justifient le détour si tu vas vers Ouarzazate ou le sud désertique.
 
@@ -36,6 +38,7 @@ La route traverse le Haut Atlas. En hiver ou après une mauvaise météo, vérif
 ## 3. Faire la visite officielle de la mosquée Hassan-II
 
 ![Mosquée Hassan-II à Casablanca](https://commons.wikimedia.org/wiki/Special:Redirect/file/Hassan%20II%20Casablanca.jpg)
+^*Mosquée Hassan-II à Casablanca*
 
 Casablanca ne demande pas beaucoup de temps lors d'un premier voyage au Maroc, mais la **mosquée Hassan-II** fait exception. C'est l'une des rares grandes mosquées marocaines accessibles aux non-musulmans avec une visite guidée officielle, et son emplacement au bord de la mer en fait la principale raison d'un court arrêt dans la ville.
 
@@ -46,6 +49,7 @@ Vérifie les horaires officiels avant d'y aller. Les visites peuvent changer le 
 ## 4. Associer Volubilis et Moulay Idriss
 
 ![Ruines de Volubilis](https://commons.wikimedia.org/wiki/Special:Redirect/file/Ruins%20of%20Volubilis%20Morocco.jpg)
+^*Ruines de Volubilis*
 
 **Volubilis** est le site romain le plus lisible du Maroc : ruines ouvertes, mosaïques, arcs et vues sur les collines. Une grande partie du plan de la ville reste visible sur place. **Moulay Idriss Zerhoun** ajoute le contexte d'une ville de pèlerinage voisine à cette journée archéologique.
 
@@ -56,6 +60,7 @@ Vas-y plutôt le matin ou en fin d'après-midi. Le site a peu d'ombre, et la cha
 ## 5. Dormir à Chefchaouen et marcher à Akchour
 
 ![Akchour près de Chefchaouen](https://commons.wikimedia.org/wiki/Special:Redirect/file/Akchour%2C%20Chefchaouen.jpg)
+^*Akchour près de Chefchaouen*
 
 Chefchaouen combine une ville compacte, plus calme que Fès ou Marrakech, avec les montagnes du Rif. **Akchour** ajoute une journée de randonnée et justifie un séjour plus long.
 

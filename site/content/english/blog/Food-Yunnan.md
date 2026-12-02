@@ -14,6 +14,7 @@ draft: false
 ## Rice noodles, tea and mushrooms around Kunming
 
 ![Cross-bridge rice noodles](https://commons.wikimedia.org/wiki/Special:Redirect/file/Crossing%20the%20Bridge%20Noodle%20at%20Qian%20Xiang%20Yuan.jpg)
+^*Cross-bridge rice noodles*
 
 Kunming brings together food from across Yunnan: rice noodles, steam-pot chicken, Dai dishes, mushroom hotpots and Pu'er tea.
 
@@ -30,6 +31,7 @@ The dish comes from Mengzi, not Kunming, although Kunming is where most visitors
 ## Bai food around Dali and Xizhou
 
 ![Yunnan goat cheese](https://commons.wikimedia.org/wiki/Special:Redirect/file/Rubing%20Goats%20Cheese%20of%20Yunnan%20China.jpg)
+^*Yunnan goat cheese*
 
 Cheese is common in parts of Yunnan. **Rubing** is a firm goat's-milk cheese, usually fried or grilled; its mildness makes it closer to paneer than blue cheese. **Rushan** is cow's-milk curd stretched into thin sheets, dried on bamboo frames and grilled until crisp or chewy.
 

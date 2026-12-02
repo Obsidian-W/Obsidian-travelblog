@@ -14,6 +14,7 @@ draft: true
 ## Cuisine du quotidien
 
 ![Ugali](https://commons.wikimedia.org/wiki/Special:Redirect/file/Ugali%2020251129%20163844.jpg)
+^*Ugali*
 
 L'assiette de base comprend **ugali**, riz, haricots, légumes verts, ragoût, viande grillée ou poisson. Dans les restaurants locaux, les repas sont copieux. L'ugali se mange avec la main et sert à attraper sauce, légumes ou viande ; le riz est souvent disponible comme alternative.
 
@@ -48,6 +49,7 @@ Le marché de **Kariakoo** vend des produits frais et des snacks.
 À Zanzibar, j'ai fait une **visite de ferme aux épices**. C'était touristique, mais les odeurs et les dégustations valaient cette demi-journée. J'étais seul pour la visite.
 
 ![Marché aux épices à Stone Town](https://commons.wikimedia.org/wiki/Special:Redirect/file/Spice%20Market%20in%20Stone%20town%20Zanzibar.JPG)
+^*Marché aux épices à Stone Town*
 
 À Zanzibar et sur la côte, la cuisine change nettement. Attends-toi à du riz, de la noix de coco, des fruits de mer, des épices, du chapati, du pilau, du biryani et des snacks influencés par les échanges swahilis, arabes, indiens et côtiers.
 

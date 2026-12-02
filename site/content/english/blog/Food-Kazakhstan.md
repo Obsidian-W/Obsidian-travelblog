@@ -15,6 +15,7 @@ draft: true
 ## Horse meat
 
 ![Beshbarmak](https://commons.wikimedia.org/wiki/Special:Redirect/file/Beshbarmak.jpg)
+^*Beshbarmak*
 
 Traditional Kazakh food grew from pastoral life on the steppe. That means a lot of boiled meat, fat, dough and preserved milk. It's plain, barely spicy.
 Modern Kazakh food is better, tho.

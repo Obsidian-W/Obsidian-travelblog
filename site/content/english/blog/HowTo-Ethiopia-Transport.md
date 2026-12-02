@@ -15,6 +15,7 @@ draft: true
 Operational transport and security details were checked in August 2026 where stated.
 
 ![Addis Ababa Bole Airport](https://commons.wikimedia.org/wiki/Special:Redirect/file/Addis%20Abeba-Bole.jpg)
+^*Addis Ababa Bole Airport*
 
 ## Main transport logic
 

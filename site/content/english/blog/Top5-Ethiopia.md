@@ -16,6 +16,7 @@ Security conditions and road access can change quickly in Ethiopia. Four entries
 ## 1. Survive Addis, but don't skip it
 
 ![National Museum of Ethiopia in Addis Ababa](https://commons.wikimedia.org/wiki/Special:Redirect/file/Ethiopian%20National%20Museum%20in%20Addis%20Ababa.jpg)
+^*National Museum of Ethiopia in Addis Ababa*
 
 Addis is chaotic, full of scammers and the place where my travel partner got his phone stolen before we ended up in a fistfight. Walking at night is a bad idea. It is still worth a day for the **National Museum**, **Holy Trinity Cathedral**, Saint George's Church, **Meskel Square** and Entoto.
 
@@ -24,6 +25,7 @@ It is also where most routes fall apart and get rebuilt. Keep one or two days, a
 ## 2. Visit Lalibela's rock-hewn churches
 
 ![Bet Giyorgis in Lalibela](https://commons.wikimedia.org/wiki/Special:Redirect/file/Bet%20Gyorgis%20Lalibela.jpg)
+^*Bet Giyorgis in Lalibela*
 
 The entrance had jumped from $50 to $100 when I went, guides cost extra and fake priests offered cheap tours without knowing much about the churches. It was still worth it. The rock-cut passages, active churches and prayers made the visit memorable despite the aggressive selling around the site.
 
@@ -34,6 +36,7 @@ Lalibela is in Amhara Region, which is subject to strong travel warnings from se
 ## 3. Trek in the Simien Mountains
 
 ![Simien Mountains](https://commons.wikimedia.org/wiki/Special:Redirect/file/Simien%20Mountains%20National%20Park%2C%20Ethiopian%20Highlands%20%2831999800214%29.jpg)
+^*Simien Mountains*
 
 My Simien trip was cloudy, wet and still excellent. Geladas were everywhere, waterfalls dropped from the escarpment and gunshots mixed with the storm after dark. You currently need the park logistics, a guide and an armed ranger; waiting for the ranger may take longer than finding the monkeys.
 
@@ -44,6 +47,7 @@ This is not a place to improvise alone. Confirm the park status, route and secur
 ## 4. Combine Gondar castles with Lake Tana monasteries
 
 ![Fasil Ghebbi in Gondar](https://commons.wikimedia.org/wiki/Special:Redirect/file/ET%20Gondar%20asv2018-02%20img11%20Fasil%20Ghebbi.jpg)
+^*Fasil Ghebbi in Gondar*
 
 **Fasil Ghebbi** makes Gondar look improbably medieval. Hire a guide for the castle complex, then leave: the city itself does not need much time. Bahir Dar adds Lake Tana and the Blue Nile Falls, but I would skip it before skipping Gondar or Lalibela. The forced guide at the falls was disgusting and the fake “student boat association” around Lake Tana was a scam.
 
@@ -54,6 +58,7 @@ As with Lalibela, this route sits in Amhara Region. In 2026, major advisories st
 ## 5. Spend time inside Harar Jugol
 
 ![Harar Jugol](https://commons.wikimedia.org/wiki/Special:Redirect/file/Harar%20Jugol%2C%20Ethiopia%20%2814419898066%29.jpg)
+^*Harar Jugol*
 
 Harar was my favourite city in Ethiopia. The walled lanes, Muslim heritage, markets, coffee and nighttime hyena feeding feel completely different from the northern highlands. A guide helps because the old city is a maze; Solomon, whom I met in 2023, was genuinely excellent rather than another man rehearsing a scam.
 

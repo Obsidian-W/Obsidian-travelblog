@@ -76,6 +76,7 @@ If I had one more day, I could also have visited Longmen, Lake Dian and Yunnan E
 ## Day 2: Stone Forest (Shilin)
 
 ![Shilin](images/blog/yunnan1.jpg)
+^*Shilin*
 
 Morning bus to **Shilin**, the **Stone Forest**, about 90 km southeast of Kunming.  
 
@@ -105,6 +106,7 @@ to get food and see some sights! I went around Wuhua, but Guandu is an option.
 ## Day 3: Dali
 
 ![Dali](images/blog/yunnan3.jpg)
+^*Dali*
 
 Salvador??? Not this dalí, actually, but it's even better.
 
@@ -220,6 +222,7 @@ But be careful, the logistic to do it this way might be hard
 ## Day 8: Shangri-La
 
 ![Shangri-la](images/blog/yunnan8.jpg)
+^*Shangri-la*
 
 Bus north to **Shangri-La** (Also known Zhongdian), around 4 to 5 hours.  
 For a direct journey from Lijiang to Shangri-La, there is also a train: **Lijiang / 丽江 → Xianggelila / 香格里拉** on 12306. The fastest services take around **1:10**, according to the August 2026 railway update. **Dukezong Old Town** is a separate local journey from the station.

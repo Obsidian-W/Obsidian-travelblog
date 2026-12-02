@@ -14,6 +14,7 @@ draft: true
 Les informations de transport ont été vérifiées en août 2026 lorsqu'elles sont mentionnées.
 
 ![Gare SGR de Dar es Salaam](https://commons.wikimedia.org/wiki/Special:Redirect/file/Dar%20es%20Salaam%20SGR%20station%20%2801%29.png)
+^*Gare SGR de Dar es Salaam*
 
 ## Logique générale
 

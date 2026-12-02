@@ -16,6 +16,7 @@ Pour un court séjour à Hong Kong, garde d'abord cinq expériences : une traver
 ## 1. Traverser Victoria Harbour avec le Star Ferry
 
 ![Star Ferry sur Victoria Harbour](https://commons.wikimedia.org/wiki/Special:Redirect/file/Star%20Ferry%20Hong%20Kong.%20%2814143932945%29.jpg)
+^*Star Ferry sur Victoria Harbour*
 
 Le **Star Ferry** reste la manière la plus simple de comprendre la géographie de Hong Kong. Traverse entre **Tsim Sha Tsui** et **Central** ou **Wan Chai**, puis marche sur une partie du front de mer d'un côté ou de l'autre.
 
@@ -26,6 +27,7 @@ Le ferry est un transport public, pas seulement un point de vue. Vérifie les in
 ## 2. Marcher sur le Peak Circle Walk
 
 ![Vue depuis The Peak](https://commons.wikimedia.org/wiki/Special:Redirect/file/Hong%20Kong%20from%20Victoria%20Peak.jpg)
+^*Vue depuis The Peak*
 
 **The Peak** est le point de vue classique, mais le **Peak Circle Walk** est une meilleure activité. La marche donne plusieurs vues sur Victoria Harbour sans réduire la visite à une plateforme payante.
 
@@ -36,6 +38,7 @@ Le chemin est pavé et simple, mais la chaleur augmente l'effort. Prends de l'ea
 ## 3. Faire une journée cuisine cantonaise
 
 ![Dim sum](https://commons.wikimedia.org/wiki/Special:Redirect/file/Dim%20Sum%20Breakfast.jpg)
+^*Dim sum*
 
 Hong Kong permet facilement de construire une journée entière autour de la cuisine sans viser les restaurants chers. Commence par **dim sum**, ajoute des wonton noodles ou des viandes rôties, puis termine dans un **cha chaan teng**, un cooked-food centre ou un repas de type dai pai dong.
 
@@ -46,6 +49,7 @@ Va plutôt tôt pour les dim sum et attends-toi à partager une table dans les a
 ## 4. Voir Big Buddha et Tai O à Lantau
 
 ![Tian Tan Buddha à Lantau](https://commons.wikimedia.org/wiki/Special:Redirect/file/Tian%20Tan%20Buddha%20by%20Beria.jpg)
+^*Tian Tan Buddha à Lantau*
 
 C'est l'excursion à la journée la plus pratique sans sortir de Hong Kong. La route habituelle passe par **Tung Chung**, **Ngong Ping 360**, **Big Buddha**, **Po Lin Monastery**, puis **Tai O** si le timing le permet.
 
@@ -56,6 +60,7 @@ Vérifie le fonctionnement du téléphérique avant de bloquer la journée. S'il
 ## 5. Randonner de Dragon's Back à Big Wave Bay
 
 ![Sentier Dragon's Back](https://commons.wikimedia.org/wiki/Special:Redirect/file/Dragon%27s%20Back%2C%20Hong%20Kong%2002.jpg)
+^*Sentier Dragon's Back*
 
 **Dragon's Back** est la randonnée la plus pratique pour un premier séjour : accès urbain, vues côtières et arrivée claire près de **Big Wave Bay**. Le Hong Kong Tourism Board indique environ 8 km, difficulté modérée et environ 4 heures de marche.
 

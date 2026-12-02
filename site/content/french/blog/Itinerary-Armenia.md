@@ -35,6 +35,7 @@ Elle méritait peut-être plus.
 ## Jour 1 Alaverdi {#jour-1}
 
 ![Un monastère au-dessus d'Alaverdi](images/blog/armenia1.jpg)
+^*Un monastère au-dessus d'Alaverdi*
 
 Passez en Arménie et installez-vous à **Alaverdi** pour visiter les monastères de Haghpat et Sanahin, classés à l'UNESCO. Depuis Tbilissi, prenez un bus pour Erevan et demandez à descendre à Alaverdi. Vous serez probablement la seule personne assez folle pour le faire, mais les sites UNESCO en valent la peine !
 
@@ -63,8 +64,10 @@ Le lendemain matin, partez de **Gyumri vers Erevan** en train, bus ou marchroutk
 ## Jour 4 Erevan {#jour-4}
 
 ![Erevan depuis la Cascade](images/blog/armenia3.jpg)
+^*Erevan depuis la Cascade*
 
 ![La cathédrale Saint-Grégoire-l'Illuminateur](images/blog/armenia2.jpg)
+^*La cathédrale Saint-Grégoire-l'Illuminateur*
 
 Prenez la liaison du matin depuis Gyumri vers Erevan et gardez l'après-midi pour le centre.
 
@@ -75,6 +78,7 @@ Commencez par la **place de la République**, remontez vers l'Opéra, puis grimp
 ## Jour 5 Encore Erevan {#jour-5}
 
 ![Le Matenadaran à Erevan](images/blog/armenia4.jpg)
+^*Le Matenadaran à Erevan*
 
 Visitez la cathédrale d'**Etchmiadzin**. Pour une fois, j'ai partagé un taxi avec une amie chinoise ; au retour, des habitants nous ont aidés à trouver le bus. Nous avons aussi incrusté un mariage. Bons souvenirs.
 

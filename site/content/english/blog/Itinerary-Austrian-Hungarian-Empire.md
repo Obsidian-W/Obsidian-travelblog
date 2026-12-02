@@ -36,6 +36,7 @@ Some links below are **affiliate links**. I may earn a commission if you book th
 ## Day 1: Budapest
 
 ![Hungarian Parliament](images/blog/hungary1.jpg)
+^*Hungarian Parliament*
 
 Start at the **Hungarian Parliament** and Kossuth Square, then walk along the Danube to the **Shoes memorial**. From the river, head inland to **St Stephen's Basilica**, whose dome overlooks Pest. Continue through **Deák Ferenc tér** to the **Great Synagogue** on Dohány Street and the Jewish Quarter around Kazinczy Street.
 
@@ -44,6 +45,7 @@ The Parliament's guided interior visit covers the main staircase and the hall co
 ## Day 2: Budapest
 
 ![Vajdahunyad Castle](images/blog/hungary2.jpg)
+^*Vajdahunyad Castle*
 
 Take **bus 16 from Deák Ferenc tér** to **Castle Hill**. Visit **Matthias Church** and the arcades of **Fisherman's Bastion**, then walk south through the old streets to **Buda Castle** and its terraces above the Danube.
 
@@ -62,7 +64,9 @@ Continue by bus to **Szentendre**. Walk between **Fő tér**, the Serbian church
 ## Day 4: Kosice and Poprad
 
 ![Central Kosice](images/blog/slovakia.jpg)
+^*Central Kosice*
 ![A church in Kosice](images/blog/slovakia1.jpg)
+^*A church in Kosice*
 
 Take the morning train from **Budapest-Keleti to Košice**, roughly **3:30**. I used it as a stop rather than a full day: leave the bag at the station, walk along Hlavná to St Elisabeth Cathedral, the Urban Tower, singing fountain and State Theatre, then return for the train to **Poprad-Tatry**.
 
@@ -73,12 +77,14 @@ The train from **Košice to Poprad-Tatry** takes around **1:15**. The **Tatra El
 ## Day 5: Mount Rysy
 
 ![Strbske Pleso in the High Tatras](images/blog/slovakia2.jpg)
+^*Strbske Pleso in the High Tatras*
 
 Take the Tatra Electric Railway from Poprad-Tatry to **Štrbské Pleso**. Follow the red trail to **Popradské pleso**, then the blue and red markers towards **Chata pod Rysmi** and **Mount Rysy**. The return hike is around **22 km**, with **1 250 m of ascent** and roughly **8:30 on foot**. Chains and metal steps cross the steeper section below the hut; above it, the trail climbs to the border ridge overlooking Poland. The upper route closes from **1 November to 31 May**.
 
 ## Day 6: High Tatras
 
 ![A trail in the High Tatras](images/blog/slovakia3.jpg)
+^*A trail in the High Tatras*
 
 Take the electric railway to **Starý Smokovec**, then the funicular to Hrebienok. Walk between Rainerova Hut, the waterfalls and Zamkovský Hut before returning to Hrebienok.
 
@@ -89,6 +95,7 @@ Return by electric railway to **Poprad-Tatry**, then take the evening main-line 
 ## Day 7: Bratislava
 
 ![The Blue Church in Bratislava](images/blog/slovakia4.jpg)
+^*The Blue Church in Bratislava*
 
 Walk through Michael's Gate, the main square and the old streets below **Bratislava Castle**. Descend to the **Danube promenade**, then walk east to the **Blue Church** on Bezručova Street. Its pale-blue façade, roof and tiled details are quite different from the buildings around the main square.
 
@@ -97,7 +104,9 @@ Take the direct regional train from **Bratislava hlavná stanica to Wien Hauptba
 ## Day 8: Vienna
 
 ![Karlskirche in Vienna](images/blog/vienna1.jpg)
+^*Karlskirche in Vienna*
 ![Belvedere Palace](images/blog/vienna2.jpg)
+^*Belvedere Palace*
 
 Walk the **Ringstrasse** from the Opera past the **Hofburg**, Parliament and Rathaus. Turn into the centre for **St Stephen's Cathedral**, then follow Graben and Kohlmarkt back towards the Hofburg courtyards.
 

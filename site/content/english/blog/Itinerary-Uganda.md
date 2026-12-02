@@ -92,6 +92,7 @@ The view is amazing and it's a really nice spot in town!
 ## Day 2 Kampala
 
 ![Kampala](images/blog/kampala.jpg)
+^*Kampala*
 
 Two options: Go to Jinja for rafting.
 Or, like me, visit the city a bit more in depth.
@@ -139,6 +140,7 @@ Around 9:00PM I was at my accommodation, **Rwenzori Trekking**, they have some t
 ## Day 4 Rwenzori Mountains
 
 ![Rwenzori](images/blog/rwenzori.jpg)
+^*Rwenzori*
 
 Trek or hike shorter routes near the base.  
 If you’re not climbing fully, there are beautiful day trails around **Ruboni Village**.
@@ -203,6 +205,7 @@ I then spent three nights in Byoona Amagara, a nice resort.
 ## Days 7–8 Lake Bunyonyi
 
 ![Bunyonyi](images/blog/bunyoni.jpg)
+^*Bunyonyi*
 
 
 Quiet, scenic, dotted with small islands.  

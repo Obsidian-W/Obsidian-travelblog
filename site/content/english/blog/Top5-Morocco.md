@@ -16,6 +16,7 @@ This list includes one medina alongside an earthen ksar, a mosque, Roman ruins a
 ## 1. Spend a focused day in the Marrakesh medina
 
 ![Jemaa el-Fnaa in Marrakesh](https://commons.wikimedia.org/wiki/Special:Redirect/file/Jamaa%20El%20Fna%2C%20Marrakesh%2C%20Morocco%2C%2020250124%201804%207017.jpg)
+^*Jemaa el-Fnaa in Marrakesh*
 
 The central medina is still the best way to understand Marrakesh: **Jemaa el-Fnaa**, the **Koutoubia** area, the **Mellah**, the **Bahia Palace** and the surrounding market streets. These places make a manageable one-day route without adding every palace and museum.
 
@@ -26,6 +27,7 @@ Marrakesh is crowded and persistent. My overpriced riad-style hostel was poor, m
 ## 2. Visit Ait Benhaddou and the southern ksar country
 
 ![Ait Benhaddou](https://commons.wikimedia.org/wiki/Special:Redirect/file/A%C3%AFt%20Benhaddou%2C%20Morocco.jpg)
+^*Ait Benhaddou*
 
 Ait Benhaddou appears frequently in films and tour brochures. Cross into the earthen ksar and climb above the roofs for a view over the buildings and the dry valley surrounding them.
 
@@ -36,6 +38,7 @@ The road crosses the High Atlas. In winter or after bad weather, check road cond
 ## 3. Take the official visit at Hassan II Mosque
 
 ![Hassan II Mosque in Casablanca](https://commons.wikimedia.org/wiki/Special:Redirect/file/Hassan%20II%20Casablanca.jpg)
+^*Hassan II Mosque in Casablanca*
 
 Casablanca itself did little for me, but the **Hassan II Mosque** justified the stop. It rises directly beside the Atlantic and is one of the rare major Moroccan mosques that non-Muslims can enter on an official visit. Half a day is enough if the mosque is your main reason for stopping in the city.
 
@@ -46,6 +49,7 @@ Check the official mosque schedule before going. Visit times can change on Frida
 ## 4. Pair Volubilis with Moulay Idriss
 
 ![Ruins of Volubilis](https://commons.wikimedia.org/wiki/Special:Redirect/file/Ruins%20of%20Volubilis%20Morocco.jpg)
+^*Ruins of Volubilis*
 
 At Volubilis, mosaics remain on the ground, arches frame the countryside and much of the old street plan is still visible. It pairs well with nearby Moulay Idriss as a one-day trip.
 
@@ -56,6 +60,7 @@ Go in the morning or late afternoon. The site has little shade, and summer heat 
 ## 5. Stay in Chefchaouen and hike Akchour
 
 ![Akchour near Chefchaouen](https://commons.wikimedia.org/wiki/Special:Redirect/file/Akchour%2C%20Chefchaouen.jpg)
+^*Akchour near Chefchaouen*
 
 Chefchaouen was far more enjoyable than Fes. It is compact, the bakeries are good and the Rif Mountains provide a change from the larger medinas. Akchour adds a full day of hiking to the visit.
 

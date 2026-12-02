@@ -16,6 +16,7 @@ Cette sélection couvre cinq régions et expériences différentes : désert, ca
 ## 1. Prévoir une sortie 4x4 dans le Mangystau
 
 ![Bozjyra dans le Mangystau](https://commons.wikimedia.org/wiki/Special:Redirect/file/Boszhira%20tract.%20Kazakhstan%2C%20Mangistau.%20November%202024.jpg)
+^*Bozjyra dans le Mangystau*
 
 Le **Mangystau** est la région désertique la plus marquante du Kazakhstan pour les voyageurs : Bozjyra, Torysh, Sherkala, mosquées souterraines, falaises blanches et longues pistes vides. Les paysages sont forts, mais la logistique compte autant que la visite. La plupart des sites ne se rejoignent pas en transport public classique.
 
@@ -26,6 +27,7 @@ Aktau est le point d'entrée pratique. Les vols sont souvent plus simples que le
 ## 2. Donner une vraie journée à l'architecture et aux musées d'Astana
 
 ![Baiterek à Astana](https://commons.wikimedia.org/wiki/Special:Redirect/file/Baiterek%20August.jpg)
+^*Baiterek à Astana*
 
 **Astana** montre le Kazakhstan moderne à travers ses grands axes, son architecture gouvernementale, le secteur de Baiterek, ses mosquées et ses musées. La ville est étendue, et les distances comme la météo influencent fortement les déplacements.
 
@@ -36,6 +38,7 @@ Astana fonctionne aussi comme hub aérien entre Aktau, Almaty et d'autres régio
 ## 3. Passer deux nuits à Almaty avant les montagnes
 
 ![Almaty et montagnes](https://commons.wikimedia.org/wiki/Special:Redirect/file/Almaty%20mountains.jpg)
+^*Almaty et montagnes*
 
 **Almaty** est la ville la plus facile du Kazakhstan pour voyager seul : cafés, parcs, rues soviétiques, vues sur les montagnes, Green Bazaar, métro, musées et accès rapide aux contreforts.
 
@@ -46,6 +49,7 @@ Almaty est aussi la base la plus pratique avant de continuer vers le Kirghizista
 ## 4. Faire l'excursion Charyn Canyon et Kolsai Lakes
 
 ![Charyn Canyon](https://commons.wikimedia.org/wiki/Special:Redirect/file/Charyn%20Canyon%2C%20Balkhash%20District%2C%20Kazakhstan.jpg)
+^*Charyn Canyon*
 
 **Charyn Canyon** et les **Kolsai Lakes** forment la grande sortie classique à l'est d'Almaty. Charyn est l'étape la plus simple ; Kolsai et Kaindy demandent plus de route et fonctionnent mieux avec une nuit sur place.
 
@@ -56,6 +60,7 @@ Du printemps à l'automne, l'accès est plus simple. En hiver, vérifie routes e
 ## 5. Utiliser Medeu et Shymbulak pour une journée dans le Tian Shan
 
 ![Medeu près d'Almaty](https://commons.wikimedia.org/wiki/Special:Redirect/file/Medeo%20in%20Almaty.jpg)
+^*Medeu près d'Almaty*
 
 Le corridor **Medeu-Shymbulak** est la manière la plus simple de rejoindre la haute montagne depuis Almaty. Medeu correspond au secteur de la patinoire ; Shymbulak est la station de ski et le point d'accès par téléphérique. Ensuite, la météo décide si tu fais une journée légère ou une vraie randonnée.
 

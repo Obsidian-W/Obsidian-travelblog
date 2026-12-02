@@ -1,0 +1,14 @@
+{{- $html := . -}}
+{{- /* Separate adjacent photos and existing credits that share a Markdown paragraph. */ -}}
+{{- $html = replaceRE `(<img\b[^>]*>\s*(?:<em>)?\^[^\n]+)\n(\s*<(?:img|em)\b)` "${1}</p><p>${2}" $html -}}
+{{- /* An explicit caret line immediately after a photo is its caption. */ -}}
+{{- $pattern := `(?s)<p>\s*(<img\b[^>]*>)\s*(?:<br\s*/?>\s*)?(?:</p>\s*<p>)?((?:<em>)?\^[^\n]*?)\s*</p>` -}}
+{{- range findRE $pattern $html -}}
+  {{- $original := . -}}
+  {{- $image := replaceRE $pattern "${1}" . -}}
+  {{- $caption := replaceRE $pattern "${2}" . -}}
+  {{- $caption = replaceRE `^((?:<em>)?)\^\s*` "${1}" $caption -}}
+  {{- $figure := printf `<figure class="blog-photo">%s<figcaption>%s</figcaption></figure>` $image $caption -}}
+  {{- $html = replace $html $original $figure -}}
+{{- end -}}
+{{- return ($html | safeHTML) -}}

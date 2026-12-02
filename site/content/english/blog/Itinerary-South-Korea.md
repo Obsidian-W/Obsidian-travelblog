@@ -42,6 +42,7 @@ Take Metro Line 1 from Busan Station to **Jagalchi Market**. The fish stalls ext
 ## Day 2: Busan
 
 ![Gamcheon Culture Village](images/blog/korea1.jpg)
+^*Gamcheon Culture Village*
 
 Take Metro Line 1 to **Toseong**, Exit 6, then village bus Saha 1-1, Seo-gu 2 or Seo-gu 2-2 to Gamjeong Elementary School. The entrance to **Gamcheon Culture Village** is five minutes from the stop.
 
@@ -52,6 +53,7 @@ Continue to Songdo by bus for the beach and coastal walk, then return across the
 ## Day 3: Busan
 
 ![Haedong Yonggungsa](images/blog/korea2.jpg)
+^*Haedong Yonggungsa*
 
 Take Metro Line 2 to **Haeundae**, Exit 7, then bus 100, 181 or Haeundae 9 to **Haedong Yonggungsa**. The temple entrance is about ten minutes from the bus stop.
 
@@ -68,6 +70,7 @@ Continue to the stone astronomical tower at **Cheomseongdae**, then through Gyoc
 ## Day 5: Gyeongju
 
 ![Bulguksa](images/blog/korea3.jpg)
+^*Bulguksa*
 
 **Buses 10 and 11** link Gyeongju's terminals and centre with **Bulguksa**. From the Bulguksa car park, **bus 12** climbs to **Seokguram**.
 
@@ -76,6 +79,7 @@ At Bulguksa, the route climbs past Cheongungyo and Baegungyo bridges to Daeungje
 ## Day 6: Gyeongju
 
 ![A traditional village near Gyeongju](images/blog/korea4.jpg)
+^*A traditional village near Gyeongju*
 
 Visit the **Gyeongju National Museum**, including the Silla gold crowns and the Divine Bell of King Seongdeok, then travel to **Yangdong Village** for the afternoon.
 

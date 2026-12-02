@@ -31,6 +31,7 @@ J'ai traversé la Géorgie en 2019, entre l'Azerbaïdjan et l'Arménie. Voici le
 ## Jour 1 : Sighnaghi {#jour-1}
 
 ![Sighnaghi](images/blog/georgia1.jpg)
+^*Sighnaghi*
 
 En 2019, j'ai pris un bus de Sheki jusqu'à la frontière azerbaïdjanaise. Là, j'en ai trouvé un autre pour Sighnaghi, qui continuait ensuite vers Tbilissi. Je suis simplement descendu là où je voulais.
 
@@ -48,6 +49,7 @@ Le bus ou la marchroutka vers Tbilissi prend environ deux heures et demie. J'ai 
 ## Jour 2 : Vieille ville de Tbilissi {#jour-2}
 
 ![Tbilissi vue d'en haut](images/blog/georgia2.jpg)
+^*Tbilissi vue d'en haut*
 
 Commencez à **Freedom Square**, puis entrez dans la vieille ville par ses ruelles pentues et ses maisons à balcons en bois. Ne manquez pas la **tour de l'horloge du théâtre Gabriadze** : c'est l'un des plus jolis endroits de la ville, juste à côté de la rivière.
 
@@ -77,6 +79,7 @@ Avec plus de temps, prenez la ligne 1 du métro jusqu'à **Ghrmaghele**, sortez 
 ## Jour 4 : Gori et Uplistsikhe {#jour-4}
 
 ![Uplistsikhe](images/blog/georgia3.jpg)
+^*Uplistsikhe*
 
 Visitez Gori pour sa forteresse et le musée Staline, construit autour de sa maison, puis faites le détour essentiel par la ville troglodyte d'**Uplistsikhe**.
 
@@ -94,8 +97,10 @@ Uplistsikhe a été le meilleur moment de la journée : c'était amusant à parc
 ## Jour 5 : Kazbegi {#jour-5}
 
 ![Ananuri sur la route militaire géorgienne](images/blog/georgia4.jpg)
+^*Ananuri sur la route militaire géorgienne*
 
 ![L'église de la Trinité de Guerguéti sous le mont Kazbegi](images/blog/georgia5.jpg)
+^*L'église de la Trinité de Guerguéti sous le mont Kazbegi*
 
 C'était une excursion guidée depuis Tbilissi le long de la route militaire géorgienne, avec des arrêts à Ananuri, Gudauri, Stepantsminda et l'église de la Trinité de Guerguéti sous le mont Kazbegi.
 

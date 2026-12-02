@@ -59,6 +59,7 @@ Shenzhen et Canton m'ont laissé sur ma faim : pas assez de choses à faire ? J'
 ## Jour 1 : Arrivée à Shenzhen – Bao’an {#jour-1}
 
 ![Une bibliothèque à Shenzhen](images/blog/szlib.jpg)
+^*Une bibliothèque à Shenzhen*
 
 Si tu arrives à Shenzhen, tu atterris probablement à **Bao’an**.  
 Alors, quel meilleur endroit pour commencer la visite que… **Bao’an** lui-même ?
@@ -97,6 +98,7 @@ C’est une bonne zone pour loger, surtout si ton budget est limité.
 Le **train de Shenzhen à Hong Kong** arrive à **Hong Kong West Kowloon**, avec des départs de **Futian / 福田** et **Shenzhen Nord / Shenzhenbei / 深圳北**. Les billets sont disponibles sur [MTR](https://www.highspeed.mtr.com.hk/en/trip-planner.html) ou 12306. Dans le sens du retour vers la Chine continentale, les deux contrôles d’immigration se passent à West Kowloon avant de monter dans le train.
 
 ![Central](images/blog/hk-center.jpg)
+^*Central*
 
 ### Matinée
 
@@ -121,6 +123,7 @@ Et sur le chemin du retour, fais un tour au **marché de Temple Street** pour l�
 ## Jour 3 : Hong Kong – Lantau {#jour-3}
 
 ![Lantau](images/blog/lantau.jpg)
+^*Lantau*
 
 ### Matinée
 
@@ -171,6 +174,7 @@ Je pourrais y vivre un mois sans m’ennuyer.
 ## Jour 5 : Macao {#jour-5}
 
 ![Macau](images/blog/macau.jpg)
+^*Macau*
 
 ### Matinée
 
@@ -200,6 +204,7 @@ Si tu restes plus longtemps, ajoute le **phare Guia** et le quartier **São Láz
 ## Jour 6 : Guangzhou (Canton) {#jour-6}
 
 ![Guangzhou](images/blog/guangzhou.jpg)
+^*Guangzhou*
 
 ### Matinée
 

@@ -51,6 +51,7 @@ I spent the night the Hostal Resto Bar flor de mi Tierra.
 ## Day 2: La Paz
 
 ![A market in La Paz](images/blog/bolivia1.jpg)
+^*A market in La Paz*
 
 Buses for La Paz leave from the Copacabana terminal, the journey takes around four hours, including the Tiquina crossing. (Took 3:30 according to my pictures)
 
@@ -180,6 +181,7 @@ They have ping pong tables. Factor that in. And a garden. I loved it.
 ## Day 7 & 8: Sucre
 
 ![Central Sucre](images/blog/bolivia3.jpg)
+^*Central Sucre*
 
 Honestly, Sucre is beautiful. Just walking around and enjoying the white buildings is a blast.
 
@@ -219,6 +221,7 @@ From the plaza, I headed south to **San Francisco**. Its terrace looks towards C
 I finished at the **Casa Nacional de la Moneda**. Allow time for the guided visit rather than treating it as a quick exterior stop: it covers the colonial mint, the machinery used to strike coins, paintings and the history of the silver taken from Cerro Rico. The whole central loop is short on a map, but the steep cobbled streets and Potosí’s altitude slow it down.
 
 ![Inside a mine in Potosi](images/blog/bolivia4.jpg)
+^*Inside a mine in Potosi*
 
 The next day I joined a tour into the **Cerro Rico** mines. It began at the miners' market, where people buy coca leaves, alcohol and dynamite for the miners, then continued up the mountain with the protective clothing supplied by the agency.
 Inside, the route went through the galleries and past mineral veins, work areas and the figures of **El Tío** kept by the miners underground.
@@ -253,6 +256,7 @@ I didn't take this one, but for convenience (And to finance the server cost of t
 ## Day 12, 13 & 14: Uyuni tour - part 2
 
 ![Incahuasi during the Uyuni tour](images/blog/bolivia5.jpg)
+^*Incahuasi during the Uyuni tour*
 
 The day included the **Ojos de Agua Salada**, the old salt hotel, perspective photos on the salar and **Incahuasi Island**.
 Incahuasi, with its giant cacti and view over the salt flat is quite the view.
@@ -269,6 +273,7 @@ It was very cold nights, not really comfortable. The deeper you go the colder it
 The next day, we went deeper:
 
 ![A coloured lagoon on the Uyuni tour](images/blog/bolivia6.jpg)
+^*A coloured lagoon on the Uyuni tour*
 
 The route left the salt flats behind for the high desert of the **Eduardo Avaroa reserve**. We stopped at the **Cañapa** and **Hedionda** lagoons, where flamingos feed close to the shore, then crossed the open **Siloli Desert** to the wind-shaped **Árbol de Piedra**. The last major stop was **Laguna Colorada**: its red water, white mineral edges and huge flamingo population were completely different from the white salar of the day before.
 

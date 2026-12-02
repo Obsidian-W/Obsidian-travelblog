@@ -35,6 +35,7 @@ Depuis Jagalchi, traversez BIFF Square vers Gukje Market, puis suivez Gwangbok-r
 ## Jour 2 Busan {#jour-2}
 
 ![Gamcheon Culture Village](images/blog/korea1.jpg)
+^*Gamcheon Culture Village*
 
 Prenez la ligne 1 du métro jusqu’à **Toseong**, sortie 6, puis le bus de village Saha 1-1, Seo-gu 2 ou Seo-gu 2-2 jusqu’à Gamjeong Elementary School. L’entrée de **Gamcheon Culture Village** est à cinq minutes de l’arrêt. [Visit Busan liste les mêmes bus et le même arrêt](https://www.visitbusan.net/en/index.do?lang_cd=en&menuCd=DOM_000000303011001000&uc_seq=365).
 
@@ -45,6 +46,7 @@ Continuez vers Songdo en bus pour la plage et la promenade côtière, puis reven
 ## Jour 3 Busan {#jour-3}
 
 ![Haedong Yonggungsa](images/blog/korea2.jpg)
+^*Haedong Yonggungsa*
 
 Prenez la ligne 2 du métro jusqu’à **Haeundae**, sortie 7, puis le bus 100, 181 ou Haeundae 9 jusqu’à **Haedong Yonggungsa**. L’entrée du temple est à environ dix minutes de l’arrêt de bus. [Visit Busan publie les accès actuels](https://visitbusan.net/en/index.do?lang_cd=en&menuCd=DOM_000000303011001000&uc_seq=261).
 
@@ -59,6 +61,7 @@ Depuis le terminal interurbain, marchez vers l’est par Daereungwon jusqu’à 
 ## Jour 5 Gyeongju {#jour-5}
 
 ![Bulguksa](images/blog/korea3.jpg)
+^*Bulguksa*
 
 Les bus 10 et 11 relient les terminaux et le centre de Gyeongju à **Bulguksa**. Depuis le parking de Bulguksa, le bus 12 monte à Seokguram. [Le guide transport officiel de Gyeongju](https://www.gyeongju.go.kr/tour/eng/page.do?mnu_uid=2770) donne les arrêts et horaires actuels.
 
@@ -67,6 +70,7 @@ Les bus 10 et 11 relient les terminaux et le centre de Gyeongju à **Bulguksa**.
 ## Jour 6 Gyeongju {#jour-6}
 
 ![Village traditionnel près de Gyeongju](images/blog/korea4.jpg)
+^*Village traditionnel près de Gyeongju*
 
 Visitez le **Gyeongju National Museum**, avec les couronnes d’or de Silla et la cloche divine du roi Seongdeok, puis allez à **Yangdong Village** l’après-midi.
 

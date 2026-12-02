@@ -14,6 +14,7 @@ draft: true
 Operational transport details were checked in August 2026 where stated.
 
 ![Kunming rail and airport access](https://commons.wikimedia.org/wiki/Special:Redirect/file/Kunming%20South%20Railway%20Station.jpg)
+^*Kunming rail and airport access*
 
 ## Main transport logic
 

@@ -74,6 +74,7 @@ J’ai passé deux nuits à **Acacia Villa Kampala**. À l’époque, la chambre
 ## Jour 2 : Kampala {#jour-2-kampala}
 
 ![Kampala](images/blog/kampala.jpg)
+^*Kampala*
 
 Deux options : partir à **Jinja** pour faire du rafting, ou, comme moi, explorer Kampala plus en profondeur.
 
@@ -108,6 +109,7 @@ Vers 21 h, j’ai enfin rejoint **Rwenzori Trekking**, qui propose des tentes, q
 ## Jour 4 : Montagnes du Rwenzori — première journée {#jour-4-rwenzori}
 
 ![Rwenzori](images/blog/rwenzori.jpg)
+^*Rwenzori*
 
 Tu peux faire un trek ou choisir des itinéraires plus courts près du pied des montagnes. Sans tenter l’ascension complète, il existe de beaux sentiers à la journée autour du **village de Ruboni**. Essaie tout de même de gagner assez d’altitude pour découvrir la végétation si particulière.
 
@@ -154,6 +156,7 @@ J’ai ensuite passé trois nuits à **Byoona Amagara**, un agréable hébergeme
 ## Jours 7–8 : Lac Bunyonyi {#jours-78-lac-bunyonyi}
 
 ![Bunyonyi](images/blog/bunyoni.jpg)
+^*Bunyonyi*
 
 Calme, magnifique et parsemé de petites îles : c’est l’endroit parfait pour se reposer et lire.
 

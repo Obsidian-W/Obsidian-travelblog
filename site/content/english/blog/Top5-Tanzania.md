@@ -16,6 +16,7 @@ This list includes a northern safari and Zanzibar alongside the Usambara Mountai
 ## 1. Choose one strong northern safari route
 
 ![Wildebeest in Serengeti National Park](https://commons.wikimedia.org/wiki/Special:Redirect/file/Wildebeest%20at%20Serengeti%20National%20Park%20in%20Tanzania.jpg)
+^*Wildebeest in Serengeti National Park*
 
 The northern parks are Tanzania's strongest first-trip wildlife option because several major safari areas sit within reach of Arusha. **Tarangire** is useful for elephants and baobabs, **Lake Manyara** for a shorter park day, **Ngorongoro Crater** for dense wildlife in a compact area, and **Serengeti** for open-plains safari.
 
@@ -28,6 +29,7 @@ I missed the migration by weeks and Ngorongoro disappeared into mist for the fir
 ## 2. Walk Stone Town before adding the beaches
 
 ![Stone Town, Zanzibar](https://commons.wikimedia.org/wiki/Special:Redirect/file/Zanzibar%20StoneTown.png)
+^*Stone Town, Zanzibar*
 
 Stone Town deserves time before Zanzibar turns into a beach booking. Walk the carved-door lanes, old fort and seafront, but do not worship every famous stop: Forodhani was overrated and the ordinary unnamed lunch shop I found was much better.
 
@@ -38,6 +40,7 @@ The ferry from Dar es Salaam is useful when sea conditions and timing work. Flyi
 ## 3. Do a foothill walk below Kilimanjaro
 
 ![Materuni Falls near Moshi](https://commons.wikimedia.org/wiki/Special:Redirect/file/Materuni%20Falls%201.jpg)
+^*Materuni Falls near Moshi*
 
 Materuni offers a day walk through Chagga country, coffee farms and a waterfall without the cost or time required for a summit route. Kilimanjaro is often hidden by cloud, especially later in the day.
 
@@ -48,6 +51,7 @@ Weather matters. The mountain is often hidden by cloud, especially later in the 
 ## 4. Hike in the Usambara Mountains
 
 ![Usambara Mountains](https://commons.wikimedia.org/wiki/Special:Redirect/file/Usambara%20Mountains%2C%20Tanzania.jpg)
+^*Usambara Mountains*
 
 Lushoto was the quiet reset I needed: cooler air, village paths and Irente after the machinery of safari tourism. It felt like being somewhere rather than being driven between animals I had paid to photograph.
 
@@ -58,6 +62,7 @@ Access is by road. Buses and minibuses connect the wider region, but timings and
 ## 5. Make the effort to reach Kilwa Kisiwani
 
 ![Kilwa Kisiwani ruins](https://commons.wikimedia.org/wiki/Special:Redirect/file/Great%20mosque%20large%20prayer%20hall.jpg)
+^*Kilwa Kisiwani ruins*
 
 Kilwa Kisiwani cost me two ugly transport days and required a local boat for only two visitors. The mosques, palaces and empty paths were worth it. It is the opposite of Zanzibar's crowds and one of the few famous ruins I have visited because Civilization VI told me to.
 

@@ -66,8 +66,10 @@ My accommodation was Casa Voyage Hostel, it still exists and my review on Google
 ## Day 2: Atacama Desert
 
 ![An emergency stop during the Atacama cycling trip](images/blog/chileExtra.jpg)
+^*An emergency stop during the Atacama cycling trip*
 
 ![The Atacama Desert](images/blog/chile1.jpg)
+^*The Atacama Desert*
 
 So, why not a biking day?
 You can hire bikes in San Pedro and ride straight from town; the tracks towards Valle de la Muerte and Garganta del Diablo are close enough that this works as a self-powered day rather than another agency transfer.
@@ -125,7 +127,6 @@ The airport is outside the city. I used the transfer into the centre, dropped my
 ## Day 6: Puerto Natales
 
 ![New SF Char leaked](images/blog/chile3.jpg)
-
 ^Found this guy near the center, felt like a new Street Fighter Character.
 
 In winter 2022, there was **one bus a day** from Punta Arenas to Puerto Natales. It left from the bus terminal in Punta Arenas and arrived at the **Rodoviario Puerto Natales** around 3 to 4 hours later.
@@ -196,7 +197,6 @@ Then I got invited by some youth for tea with honey. They smoked pot, prepared t
 ## Day 10: El Chalten
 
 ![El Chalten](images/blog/patagonia4.jpg)
-
 ^ See my picture of El Chalten, I had a shitty weather indeed.
 
 I booked a full-day trip from El Calafate to **El Chaltén**, with road transport included.
@@ -248,6 +248,7 @@ If you don't like going back, I would rather recommend going further in Argentin
 ## Day 13: Santiago
 
 ![Santiago](images/blog/chile2.jpg)
+^*Santiago*
 
 > I actually didn't get time to visit much, I walked the center, walked up a hill with a garden and that's it
 

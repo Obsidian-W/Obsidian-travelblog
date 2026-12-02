@@ -39,6 +39,7 @@ Some links below are **affiliate links**. I may earn a commission if you book th
 ## Day 1: Manila
 
 ![A colonial building in Manila](images/blog/philipines4.jpg)
+^*A colonial building in Manila*
 
 Enter **Intramuros** from the Pasig River side and visit **Fort Santiago** first. From the fort, the walking route is Plaza Roma, Manila Cathedral, Plaza San Luis, San Agustin Church and Casa Manila, followed by the southern wall at Baluarte de San Diego. It is approximately three kilometres before entering the buildings.
 
@@ -51,6 +52,7 @@ For the journey to Banaue, **Coda Lines** leaves from its terminal in Cubao, Que
 ## Day 2: Banaue
 
 ![The rice terraces around Banaue](images/blog/philipines1.jpg)
+^*The rice terraces around Banaue*
 
 Arrive early in Banaue. The four road viewpoints above **Banaue** are in sequence along the road towards Bontoc: **NFA Viewpoint**, **Dayanara Viewpoint**, **Banaue Main Viewpoint** and **Nungulunan Viewpoint**. Arrange a return ride covering all four at the Banaue Tourism Office, then walk through the public market and the centre.
 
@@ -89,7 +91,9 @@ At **Tagbilaran port**, the public **Southern Star bus** runs to Panglao in arou
 ## Day 8: Bohol
 
 ![The Chocolate Hills](images/blog/philipines2.jpg)
+^*The Chocolate Hills*
 ![The coast around Bohol](images/blog/philipines3.jpg)
+^*The coast around Bohol*
 
 Arrange a countryside tour from Panglao for **Baclayon Church**, the **Philippine Tarsier Sanctuary at Corella**, **Loboc** and the **Chocolate Hills viewing complex at Carmen**. Baclayon is a coral-stone church with a small museum; Corella's sanctuary has guided paths through the tarsiers' habitat. Continue past the Loboc River to Carmen, where more than 200 steps lead up to the view across the rounded hills.
 

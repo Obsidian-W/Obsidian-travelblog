@@ -38,6 +38,7 @@ Some links below are **affiliate links**. I may earn a commission if you book th
 ## Day 1: Stockholm
 
 ![Stockholm](images/blog/sweden1.jpg)
+^*Stockholm*
 
 Begin in **Gamla Stan** around Stortorget, the Royal Palace and Stockholm Cathedral. Cross towards Riddarholmen, then follow the waterfront past City Hall and return through Norrmalm. **Gamla stan metro station** is on the western side of the island. Around **Stortorget**, the coloured merchant houses face the Nobel Prize Museum; the narrow lanes continue south towards **Mårten Trotzigs gränd**.
 
@@ -56,6 +57,7 @@ The **Nordic Museum** is next door, with exhibitions about everyday life and tra
 ## Day 4: Uppsala
 
 ![Uppsala](images/blog/sweden2.jpg)
+^*Uppsala*
 
 Take a regional train from **Stockholm Central to Uppsala Central**, around **0:40**. Walk from the station to **Uppsala Cathedral**, then cross to **Gustavianum** and the university buildings. Continue towards the castle hill and botanical garden. **Gamla Uppsala**, with its royal burial mounds and museum, is outside the centre and needs a separate local-bus journey. Return to **Uppsala Central** for the train to **Örebro Central**, around **2:40** on a direct Mälartåg service via Sala and Västerås. Stay in Örebro for the night.
 
@@ -66,6 +68,7 @@ Walk around **Örebro Castle**, built on an island in the **Svartån**. Follow t
 ## Day 6: Gothenburg
 
 ![Gothenburg](images/blog/sweden3.jpg)
+^*Gothenburg*
 
 Walk from the central station along the canals to the city museum and the old streets around Kronhuset. Continue through Haga and climb Skansen Kronan, then return by tram through the centre. The climb to **Skansen Kronan** starts above Haga. The stone tower stands on a hill overlooking the old wooden houses, roofs and harbour.
 
@@ -80,13 +83,16 @@ Take the direct train from **Göteborg Central to Malmö Central**, around **2:3
 ## Day 9: Copenhagen
 
 ![Rosenborg Castle in Copenhagen](images/blog/denmark1.jpg)
+^*Rosenborg Castle in Copenhagen*
 
 Start at **Rosenborg Castle** for the royal rooms and treasury, including the crown jewels. Walk through the **King's Garden** to **Frederik's Church** and **Amalienborg**, whose four palaces face an octagonal square. Continue along the harbour to Nyhavn and cross the inner harbour for the evening around Christianshavn.
 
 ## Day 10: Copenhagen
 
 ![Central Copenhagen](images/blog/denmark2.jpg)
+^*Central Copenhagen*
 ![Copenhagen from above](images/blog/denmark3.jpg)
+^*Copenhagen from above*
 
 Visit **Christiansborg Palace** on **Slotsholmen**. The royal reception rooms include the **Great Hall**, with tapestries depicting Danish history; beneath the palace are the ruins of earlier buildings. Visit the palace chapel and royal stables, then walk along the canals past the old stock-exchange site and continue to **City Hall Square**.
 

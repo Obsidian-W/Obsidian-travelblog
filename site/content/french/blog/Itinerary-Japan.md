@@ -32,6 +32,7 @@ draft: true
 ## Jour 1 Tokyo {#jour-1}
 
 ![Akihabara de nuit](images/blog/japan2.jpg)
+^*Akihabara de nuit*
 
 Commencez à **Senso-ji** et dans les rues autour d’Asakusa, puis prenez la Ginza Line vers Ueno. Marchez dans **Ueno Park** avant de continuer en train JR vers **Akihabara** pour la soirée.
 
@@ -50,8 +51,10 @@ Achetez les billets réservés pour les longs trajets dans un bureau JR avant de
 ## Jour 4 Nikko {#jour-4}
 
 ![Toshogu à Nikko](images/blog/japan1.jpg)
+^*Toshogu à Nikko*
 
 ![Détails dans le complexe de sanctuaires de Nikko](images/blog/japan1b.jpg)
+^*Détails dans le complexe de sanctuaires de Nikko*
 
 Prenez un train Tobu le matin depuis Asakusa vers **Nikko**. Depuis la gare, prenez le bus local jusqu’à Shinkyo et marchez par Rinno-ji, **Toshogu**, Futarasan Shrine et Taiyuin. Retour à Tokyo par la même ligne.
 
@@ -66,6 +69,7 @@ L'[Odakyu Romancecar](https://www.odakyu.jp/english/feature/28037/) relie Shinju
 ## Jour 6 Kanazawa {#jour-6}
 
 ![Kenrokuen à Kanazawa](images/blog/japan8.jpg)
+^*Kenrokuen à Kanazawa*
 
 Prenez le Hokuriku Shinkansen de Tokyo à **Kanazawa**. Marchez par Omicho Market, le château de Kanazawa et **Kenrokuen**, puis continuez vers le quartier Higashi Chaya.
 
@@ -74,6 +78,7 @@ Terminez de l’autre côté de la rivière dans les anciennes rues autour de Ka
 ## Jour 7 Shirakawa-go {#jour-7}
 
 ![Shirakawa-go](images/blog/japan3.jpg)
+^*Shirakawa-go*
 
 Prenez le [bus autoroutier Hokutetsu](https://www.hokutetsu.co.jp/highway-bus/takayama) à la **sortie ouest de Kanazawa Station, quai 4**, vers **Shirakawa-go**. Environ **1 h 15**, sur réservation. Marchez entre les maisons gassho-zukuri et montez au point de vue Shiroyama, puis revenez à Kanazawa en bus.
 
@@ -86,6 +91,7 @@ Prenez le train de Kanazawa à **Kyoto**. En 2019, c’était un limited express
 ## Jour 9 Kyoto {#jour-9}
 
 ![Fushimi Inari](images/blog/japan4.jpg)
+^*Fushimi Inari*
 
 Prenez la JR Nara Line jusqu’à Inari pour **Fushimi Inari**, puis revenez par Kyoto Station et continuez en bus vers **Kinkaku-ji**.
 
@@ -100,8 +106,10 @@ Entrez dans Nara Park par le côté Kintetsu, visitez Kōfuku-ji, continuez vers
 ## Jour 11 Osaka {#jour-11}
 
 ![Château d’Osaka](images/blog/japan6.jpg)
+^*Château d’Osaka*
 
 ![Centre d’Osaka de nuit](images/blog/japan5.jpg)
+^*Centre d’Osaka de nuit*
 
 Prenez un train JR ou Hankyu de Kyoto à **Osaka**. Visitez Osaka Castle, puis utilisez le métro pour Shinsekai, Kuromon Market et **Dotonbori**. Retour à Kyoto après la soirée à Namba.
 
@@ -122,6 +130,7 @@ Marchez de l’Atomic Bomb Dome par le Children’s Peace Monument, le Memorial 
 ## Jour 14 Miyajima {#jour-14}
 
 ![Miyajima depuis le mont Misen](images/blog/japan7.jpg)
+^*Miyajima depuis le mont Misen*
 
 Prenez la JR Sanyo Line jusqu’à Miyajimaguchi puis le ferry vers **Miyajima**. Visitez Itsukushima Shrine, puis montez à pied ou avec le téléphérique vers le mont Misen. Retour à Hiroshima, puis Shinkansen vers Hakata Station à Fukuoka.
 

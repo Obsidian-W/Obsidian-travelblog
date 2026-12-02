@@ -18,6 +18,7 @@ Les voyageurs étrangers ne peuvent pas visiter la région autonome du Tibet com
 ## 1. Visiter le palais du Potala
 
 ![Palais du Potala à Lhassa](https://commons.wikimedia.org/wiki/Special:Redirect/file/20140505%20Potala%20Palace.jpg)
+^*Palais du Potala à Lhassa*
 
 Le **palais du Potala** est le principal site historique de Lhassa. La visite est encadrée, minutée et physiquement fatigante à cause des escaliers et de l'altitude ; il faut lui réserver une demi-journée.
 
@@ -26,6 +27,7 @@ Prévois une demi-journée, plus du temps dehors pour les points de vue et photo
 ## 2. Marcher autour du temple Jokhang et du Barkhor
 
 ![Temple Jokhang à Lhassa](https://commons.wikimedia.org/wiki/Special:Redirect/file/Jokhang%20Temple%20frontal%20view.jpg)
+^*Temple Jokhang à Lhassa*
 
 Le **temple Jokhang** et le circuit du **Barkhor** forment le cœur du vieux Lhassa. C'est la partie la plus active de la ville pour un voyageur : pèlerins, boutiques, maisons de thé, présence policière, moulins à prières et grande place autour du temple.
 
@@ -34,6 +36,7 @@ Prévois une demi-journée. Marche lentement ; Lhassa est déjà assez haute pou
 ## 3. Visiter Sera ou Drepung
 
 ![Monastère de Sera](https://commons.wikimedia.org/wiki/Special:Redirect/file/IMG%201143%20Lhasa%20Sera.jpg)
+^*Monastère de Sera*
 
 **Sera** et **Drepung** sont les deux principaux monastères à visiter autour de Lhassa. Sera est connu pour les débats des moines ; Drepung est un grand complexe à flanc de colline avec des vues sur la ville. Les visiter tous les deux pendant l'acclimatation peut être fatigant.
 
@@ -42,6 +45,7 @@ Prévois une demi-journée pour un monastère, ou une journée complète si tu c
 ## 4. Suivre la route du lac Yamdrok et de Gyantse
 
 ![Lac Yamdrok](https://commons.wikimedia.org/wiki/Special:Redirect/file/4%2C250m%20Yamdrok%20Tso%20Tibet%20China%20%E8%A5%BF%E8%97%8F%20%E7%BE%8A%E5%8D%93%E9%9B%8D%E6%B9%96%20-%20panoramio.jpg)
+^*Lac Yamdrok*
 
 La route de Lhassa vers **Gyantse** et **Shigatse** est la manière la plus accessible de voir le Tibet central hors de Lhassa. Elle traverse des cols élevés et des paysages de plateau, avec le **lac Yamdrok** comme arrêt principal. Le lac est visuellement fort, mais la vraie contrainte reste l'altitude, le vent et la longue journée en véhicule.
 
@@ -50,6 +54,7 @@ Le trajet organisé de Lhassa à Shigatse prend une journée complète avec les 
 ## 5. Ajouter Everest Base Camp côté Tibet seulement si les conditions suivent
 
 ![Secteur de Rongbuk et de l'Everest](https://commons.wikimedia.org/wiki/Special:Redirect/file/Rongbuk%20Monastery%20Everest.jpg)
+^*Secteur de Rongbuk et de l'Everest*
 
 Le **camp de base de l'Everest** côté Tibet est une longue extension au-delà de Shigatse, pas un ajout léger. Cela se justifie seulement si le permis, la météo, l'état de la route et ta santé suivent. Le trajet fait partie de l'expérience : checkpoints, cols, petites villes et longues distances.
 

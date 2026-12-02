@@ -39,8 +39,10 @@ La Maison de l’histoire européenne et le Parlamentarium sont les principales 
 ## Jour 3 Gand {#jour-3}
 
 ![Centre de Gand](images/blog/belgium1.jpg)
+^*Centre de Gand*
 
 ![Vieilles rues de Gand](images/blog/belgium2.jpg)
+^*Vieilles rues de Gand*
 
 Prenez un train SNCB direct de Bruxelles à **Gent-Sint-Pieters**, puis le **tramway 1 ou 3 jusqu'à Kouter**, et marchez au nord vers le centre. Ce sont les [correspondances données par Visit Gent](https://visit.gent.be/en/see-do/gent-sint-pieters-station-hub-ghent). Visitez le Gravensteen, les quais Graslei et Korenlei, la cathédrale Saint-Bavon et le beffroi.
 
@@ -55,6 +57,7 @@ Montez au beffroi si un créneau est disponible, puis sortez des rues les plus c
 ## Jour 5 Aix-la-Chapelle {#jour-5}
 
 ![Cathédrale d’Aix-la-Chapelle](images/blog/germany.jpg)
+^*Cathédrale d’Aix-la-Chapelle*
 
 Prenez le train international de Bruxelles à **Aix-la-Chapelle**. Marchez depuis Aachen Hauptbahnhof jusqu’à la cathédrale, au trésor, au Rathaus et aux rues anciennes.
 
@@ -69,8 +72,10 @@ Le bus 24 traverse la frontière vers Kelmis et donne accès aux zones boisées 
 ## Jour 7 Trèves {#jour-7}
 
 ![Une rue de Trèves](images/blog/germany1.jpg)
+^*Une rue de Trèves*
 
 ![Cathédrale de Trèves](images/blog/germany2.jpg)
+^*Cathédrale de Trèves*
 
 Voyagez d’Aix-la-Chapelle à **Trèves** en train régional, avec correspondance selon l’horaire du jour. Marchez depuis la Porta Nigra par le Hauptmarkt jusqu’à la cathédrale de Trèves, la basilique et les thermes romains.
 
@@ -79,6 +84,7 @@ Continuez vers les thermes impériaux et le pont romain avant de revenir le long
 ## Jour 8 Manternach {#jour-8}
 
 ![Sentier forestier près de Manternach](images/blog/luxembourg2.jpg)
+^*Sentier forestier près de Manternach*
 
 De **Trèves**, partez vers **Wasserbillig**, puis continuez sur la ligne luxembourgeoise jusqu'à **Manternach**, avant Luxembourg-Ville. Les [horaires CFL](https://www.cfl.lu/de-de/timetable/sheets) donnent les liaisons Luxembourg–Wasserbillig–Trèves ; des travaux peuvent imposer un bus de remplacement. La **Traumschleife Manternacher Fiels** part du village et boucle dans la forêt de ravin, entre parois rocheuses, pentes moussues et **ruisseau de la Syre**. La [fiche officielle du sentier](https://www.visitluxembourg.com/tour/traumschleife-manternacher-fiels) propose le parcours à télécharger. Retour à Luxembourg-Ville en train.
 
@@ -87,6 +93,7 @@ Le sentier passe par les formations rocheuses étroites et le ruisseau sous les 
 ## Jour 9 Luxembourg {#jour-9}
 
 ![Luxembourg-Ville](images/blog/luxembourg.jpg)
+^*Luxembourg-Ville*
 
 Marchez de la ville haute vers le Chemin de la Corniche et descendez dans le **Grund**, puis remontez par l’ascenseur. Continuez autour de la cathédrale et de la Place d’Armes.
 
@@ -95,5 +102,6 @@ Traversez l’Alzette sous les anciennes fortifications, puis prenez l’ascense
 ## Jour 10 Luxembourg {#jour-10}
 
 ![Fortifications de Luxembourg](images/blog/luxembourg1.jpg)
+^*Fortifications de Luxembourg*
 
 Visitez le promontoire du Bock et les casemates, puis prenez le tram vers Kirchberg pour les institutions modernes et le Mudam. Les transports publics sont gratuits au Luxembourg.

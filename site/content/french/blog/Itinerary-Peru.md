@@ -101,6 +101,7 @@ J'ai dormi au Krusty Hostel B&B : mignon, agréable et bien placé, avec plusieu
 ## Jour 3 : glacier Pastoruri {#jour-3}
 
 ![Glacier Pastoruri dans la Cordillère Blanche](images/blog/peru1.jpg)
+^*Glacier Pastoruri dans la Cordillère Blanche*
 
 Comme dit plus haut, j'ai réservé cette excursion auprès de l'auberge. C'était très pratique !
 
@@ -120,6 +121,7 @@ Mon avis ? Pas mal, mais le glacier recule sérieusement, il disparaît vite. C'
 ## Jour 4 : Laguna 69 {#jour-4}
 
 ![Laguna 69 dans la Cordillère Blanche](images/blog/peru2.jpg)
+^*Laguna 69 dans la Cordillère Blanche*
 
 Départ de l'hébergement à 04:30–05:00, retour à Huaraz vers 18:00–19:00.
 Presque six heures de route au total : ce n'est pas si loin, mais les routes sont difficiles. Je recommande de dormir au moins sur l'un des trajets.
@@ -149,6 +151,7 @@ Les bus de nuit pour **Trujillo** partent vers 22:00. Le trajet dure environ hui
 ## Jour 6 : Trujillo {#jour-6}
 
 ![Centre historique de Trujillo](images/blog/peru3.jpg)
+^*Centre historique de Trujillo*
 
 Passez la matinée dans le centre colonial : **Plaza de Armas**, la cathédrale jaune, **Jirón Pizarro**, les façades et cours autour de **Casa Urquiaga** et **Palacio Iturregui**.
 Le centre se parcourt en une **boucle de 2–3 km**. Les maisons peintes et les balcons valent la visite si vous aimez l'architecture coloniale.
@@ -209,6 +212,7 @@ J'ai dormi au Paracas Backpackers House, l'une des deux grandes auberges. Je n'e
 ## Jour 10 : Paracas {#jour-10}
 
 ![Côte de la réserve nationale de Paracas](images/blog/peru4.jpg)
+^*Côte de la réserve nationale de Paracas*
 
 Prenez le bateau du matin depuis **Muelle El Chaco** pour les **îles Ballestas**. Les départs habituels sont à **08:00 et 10:00**, pour environ **deux heures**. Le bateau passe devant l'immense géoglyphe du **Candelabro**, puis s'approche des arches et corniches rocheuses des îles, où l'on peut voir otaries, oiseaux marins et manchots de Humboldt. On reste à bord.
 
@@ -253,6 +257,7 @@ J'ai dormi au Nanasqa Hostel. Je me suis saoulé le soir de mon arrivée, alors 
 ## Jour 12 : Nazca {#jour-12}
 
 ![Les lignes de Nazca vues d'avion](images/blog/peru5.jpg)
+^*Les lignes de Nazca vues d'avion*
 
 Ce jour-là, j'ai pris un vol au-dessus des **lignes de Nazca**.
 
@@ -281,6 +286,7 @@ Comptez une heure sur place. L'entrée coûte 10 soles (2,60€) et couvre aussi
 Autres arrêts à Nazca : les belvédères qui permettent de voir les lignes depuis le sol. C'est sympa d'avoir plusieurs perspectives, mais l'un des itinéraires traverse un bidonville.
 
 ![Un détour dans la périphérie de Nazca](images/blog/peruExtra.jpg)
+^*Un détour dans la périphérie de Nazca*
 
 Vous voyez ? Je me suis perdu à pied dans les bidonvilles en périphérie de Nazca, en revenant d'un point de vue sur les lignes, ou quelque chose comme ça.
 Les gens m'ont fait boire du vin, et j'ai dû rentrer à l'hôtel encore plus ivre que la veille.
@@ -293,6 +299,7 @@ Le trajet coûte environ 100 soles (26€) et dure neuf heures. Encore une longu
 ## Jour 13 : Arequipa {#jour-13}
 
 ![Monastère Santa Catalina à Arequipa](images/blog/peru6.jpg)
+^*Monastère Santa Catalina à Arequipa*
 
 Depuis le **Terminal Terrestre ou le Terrapuerto d'Arequipa**, prenez un bus urbain vers le centre historique.
 J'ai déposé mes sacs à mon auberge, le Flying Dog Hostel. Faites de même, reposez-vous un peu et préparez-vous : Arequipa est magnifique et mérite plusieurs jours !
@@ -323,6 +330,7 @@ Elle n'a pas aimé la Ruta del Sillar non plus : son groupe avait passé telleme
 ## Jours 14 et 15 : canyon de Colca {#jours-14-15}
 
 ![Paysages autour d'Arequipa](images/blog/peru7.jpg)
+^*Paysages autour d'Arequipa*
 
 J'ai fait Colca en une excursion de deux jours depuis Arequipa, avec une nuit dans l'oasis au fond du canyon.
 
@@ -394,6 +402,7 @@ La dernière approche d'**Aguas Calientes** varie selon les circuits de cinq jou
 [Ce trek de cinq jours du Salkantay au Machu Picchu (lien affilié)](https://www.getyourguide.com/cusco-l359/cusco-salkantay-trek-to-machu-picchu-5d4n-trekking-t839000/?partner_id=H1N6CGH&utm_medium=online_publisher) annonce l'itinéraire par Humantay, le col et Llactapata, à partir de 343€. Le train retour est en supplément dans l'option la moins chère. L'offre indique aussi un droit d'accès Mollepata/Humantay de 20 soles (5,10€).
 
 ![Machu Picchu](images/blog/peru8.jpg)
+^*Machu Picchu*
 
 Le lendemain matin, je suis entré au **Machu Picchu** avec la réservation comprise dans mon trek. Mais ça n'a pas été simple : réveil très matinal, environ **une heure de marche** jusqu'au départ des milliers de marches, puis **une heure à une heure et demie** pour les monter. Après plusieurs jours de randonnée, ça fait mal. Et attention aux chiens : ils montaient aussi, pour ce qui ressemblait à un club de bagarre canine. Vraiment étrange.
 
@@ -438,6 +447,7 @@ Prenez le bus de nuit du **Terminal Terrestre de Cusco** pour **Puerto Maldonado
 ## Jours 25 à 27 : Amazonie depuis Puerto Maldonado {#jours-25-27}
 
 ![Trajet en bateau près de Puerto Maldonado](images/blog/peru9.jpg)
+^*Trajet en bateau près de Puerto Maldonado*
 
 > Mon séjour en Amazonie était un seul circuit de trois jours réservé en ligne. L'opérateur a pris le groupe à Puerto Maldonado, puis nous a conduits au lodge par la route et en bateau.
 
@@ -462,6 +472,7 @@ Pour **Puno**, Transportes Reyna annonce un départ à **19:00** depuis son poin
 ## Jour 28 : Amantani {#jour-28}
 
 ![Lac Titicaca](images/blog/peru10.jpg)
+^*Lac Titicaca*
 
 Depuis **Juliaca**, j'ai traversé le **lac Titicaca** jusqu'à **Amantani**. Une famille péruvienne rencontrée en Amazonie m'avait invité chez elle : l'une des meilleures étapes du voyage.
 

@@ -14,6 +14,7 @@ draft: true
 Operational transport details and fare examples were checked in August 2026 where stated.
 
 ![Al Boraq at Tangier Ville](https://commons.wikimedia.org/wiki/Special:Redirect/file/22.11.24%20Tanger-Ville%201208%20%2854166318289%29.jpg)
+^*Al Boraq at Tangier Ville*
 
 ## Main booking sources
 

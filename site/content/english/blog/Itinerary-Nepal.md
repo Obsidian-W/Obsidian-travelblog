@@ -56,6 +56,7 @@ Finish at the **Garden of Dreams**, just east of Thamel, for its ponds, pavilion
 ## Day 2: Bhaktapur
 
 ![A brick courtyard in the Kathmandu Valley](images/blog/nepal2.jpg)
+^*A brick courtyard in the Kathmandu Valley*
 
 Take a Bhaktapur-bound local bus from **Bagbazar**, east of Ratna Park in central Kathmandu. The journey takes around **an hour**.
 
@@ -73,6 +74,7 @@ For the following morning's **Nagarkot** sunrise, take the local bus from **Kama
 ## Day 3: Kathmandu and Nagarkot
 
 ![Hills and fields in the Kathmandu Valley](images/blog/nepal4.jpg)
+^*Hills and fields in the Kathmandu Valley*
 
 Walk to a Nagarkot viewpoint before sunrise, then take the local bus back through Bhaktapur to Kathmandu. On a clear morning, the Himalayan panorama appears beyond the Kathmandu Valley.
 
@@ -85,6 +87,7 @@ Walk about two kilometres southwest to **Pashupatinath**. The temple complex ext
 ## Day 4: Patan
 
 ![Temples in the Kathmandu Valley](images/blog/nepal3.jpg)
+^*Temples in the Kathmandu Valley*
 
 From **Ratna Park bus stop**, take a microbus marked **Patan Dhoka**. From **Patan Dhoka**, walk through the old town to **Patan Durbar Square**, around a kilometre away.
 
@@ -94,6 +97,7 @@ Visit the royal square, including the stone **Krishna Mandir**, and **Patan Muse
 ## Day 5: Lumbini
 
 ![A golden Buddha statue at Lumbini](images/blog/nepal5.jpg)
+^*A golden Buddha statue at Lumbini*
 
 Take a **morning bus from Kathmandu to Bhairahawa/Siddharthanagar**, the transport hub for Lumbini. Allow roughly **ten to twelve hours including the Lumbini connection**. Long-distance services leave **Gongabu New Bus Park**; tourist-bus departure points depend on the operator.
 

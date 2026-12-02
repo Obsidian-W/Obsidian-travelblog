@@ -34,6 +34,7 @@ Je ne recommande pas.
 ## Jour 1 Dubaï {#jour-1}
 
 ![Al Fahidi à Dubaï](images/blog/uae2.jpg)
+^*Al Fahidi à Dubaï*
 
 J’ai pris le transfert depuis l’aéroport d’Abu Dhabi directement vers Dubaï. Le matin, prenez la Green Line jusqu’à **Sharaf DG** et entrez dans le quartier historique d’Al Fahidi. Continuez entre les maisons à tours à vent jusqu’au souk textile et à **Bur Dubai Abra Station**. La ligne CR1 traverse Dubai Creek vers Deira Old Souq ; le tarif vérifié en septembre 2026 était de **1 AED en espèces**. En face, le souk aux épices et le souk de l’or sont l’un à côté de l’autre. [Dubai RTA publie les lignes d’abra et les horaires](https://rta.ae/wps/portal/rta/ae/home/promotion/new-marine-routes-abra).
 
@@ -50,10 +51,12 @@ Gardez la fin d’après-midi et la soirée pour une sortie dans le désert rés
 Je voulais surtout sortir de la ville et voir des dunes : aller au Moyen-Orient sans voir le désert aurait été dommage.
 
 ![Sortie dans le désert près de Dubaï](images/blog/uae1.jpg)
+^*Sortie dans le désert près de Dubaï*
 
 ## Jour 2 Abu Dhabi {#jour-2}
 
 ![Grande mosquée Sheikh Zayed](images/blog/uae3.jpg)
+^*Grande mosquée Sheikh Zayed*
 
 Prenez le E100 depuis Al Ghubaiba ou le E101 depuis Ibn Battuta jusqu’à **Abu Dhabi Central Bus Station**. Ce sont les bus inter-émirats ; [Abu Dhabi Mobility liste les lignes E100, E101 et E102 sur l’axe Dubaï](https://admobility.gov.ae/en/inter-emirates-services). Je suis arrivé vers midi.
 

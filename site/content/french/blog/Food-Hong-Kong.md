@@ -14,6 +14,7 @@ draft: true
 ## Dim sum et bases cantonaises
 
 ![Dim sum à Hong Kong](https://commons.wikimedia.org/wiki/Special:Redirect/file/Dim%20Sum%20Breakfast.jpg)
+^*Dim sum à Hong Kong*
 
 Le **yum cha** désigne le moment du thé ; les **dim sum** sont les petits plats qui l'accompagnent. La cuisine cantonaise est l'une de mes préférées.
 
@@ -36,6 +37,7 @@ La cuisine est simple, copieuse et abordable. Les tables partagées et le servic
 ## Dai pai dong et cooked-food markets
 
 ![Dai pai dong à Hong Kong](https://commons.wikimedia.org/wiki/Special:Redirect/file/Sing%20Kee%20Dai%20Pai%20Dong%20in%20Central%20Hong%20Kong.jpg)
+^*Dai pai dong à Hong Kong*
 
 Les **dai pai dong** sont des échoppes de cuisine en plein air. On y trouve notamment calamars au sel et au poivre, palourdes à la sauce de haricots noirs, légumes sautés et plats en terre cuite.
 

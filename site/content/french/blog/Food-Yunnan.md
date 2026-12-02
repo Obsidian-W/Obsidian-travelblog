@@ -14,6 +14,7 @@ draft: true
 ## Nouilles de riz, thé et champignons autour de Kunming
 
 ![Nouilles qui traversent le pont](https://commons.wikimedia.org/wiki/Special:Redirect/file/Crossing%20the%20Bridge%20Noodle%20at%20Qian%20Xiang%20Yuan.jpg)
+^*Nouilles qui traversent le pont*
 
 Kunming réunit plusieurs cuisines du Yunnan : nouilles de riz, poulet en marmite vapeur, spécialités dai, fondues de champignons et thé Pu'er.
 
@@ -28,6 +29,7 @@ Les **gâteaux aux fleurs** sont des pâtisseries feuilletées à la confiture d
 ## Cuisine bai autour de Dali et Xizhou
 
 ![Fromage rubing du Yunnan](https://commons.wikimedia.org/wiki/Special:Redirect/file/Rubing%20Goats%20Cheese%20of%20Yunnan%20China.jpg)
+^*Fromage rubing du Yunnan*
 
 Le **rubing** est un fromage de chèvre ferme, souvent frit ou grillé, au goût doux. Le **rushan** se prépare avec du lait de vache : le caillé est étiré en fines feuilles, séché sur des supports de bambou, puis grillé.
 

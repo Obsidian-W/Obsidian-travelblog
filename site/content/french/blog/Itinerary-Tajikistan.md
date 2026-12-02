@@ -36,6 +36,7 @@ Côté architecture et cuisine, les pays voisins font mieux. Si vous êtes dans 
 ## Jour 1 Lac Karakul {#jour-1}
 
 ![Lac Karakul](images/blog/pamir2.jpg)
+^*Lac Karakul*
 
 Après une matinée de route depuis le pic Lénine, nous avons franchi la frontière puis rejoint le **lac Karakul**, vers [**3 900 m**](https://mfa.tj/en/berlin/view/9082/karakul-lake).
 
@@ -52,6 +53,7 @@ Arrêt près d'un étang transparent plein de poissons, puis **Alichur**, où vi
 ## Jour 3 Langar et Wakhan {#jour-3}
 
 ![Vallée du Wakhan](images/blog/pamir3.jpg)
+^*Vallée du Wakhan*
 
 Départ d'**Alichur** pour **Langar**, près de la frontière afghane. En route, arrêt à un lac d'altitude et **trois heures de randonnée**, jusqu'à environ **4 800 m**, parmi marmottes et fleurs sauvages.
 
@@ -62,6 +64,7 @@ La maison d'hôtes de Langar avait de l'eau chaude et de l'électricité, rares 
 ## Jour 4 Yamchun {#jour-4}
 
 ![Forteresse de Yamchun](images/blog/pamir4.jpg)
+^*Forteresse de Yamchun*
 
 Vers **Khorog**, arrêt à la **forteresse de Yamchun**, dont les ruines dominent le Wakhan et l'Afghanistan.
 
@@ -78,6 +81,7 @@ Sur place, lessive et repos. À part se reposer et regarder l'Afghanistan de loi
 ## Jour 6 Douchanbé {#jour-6}
 
 ![Vers Douchanbé](images/blog/pamir5.jpg)
+^*Vers Douchanbé*
 
 La dernière journée comprend un belvédère sur l'Afghanistan, la **forteresse de Hulbuk** et son petit musée, puis le **réservoir de Nurek**. Les chauffeurs ont continué à bon rythme : arrivée vers **16 h** à **Douchanbé**, avec enfin une connexion Internet.
 
@@ -88,6 +92,7 @@ C'est peut-être mieux à moto, comme beaucoup le font ; cela participe sans dou
 ## Jour 7 Panjakent {#jour-7}
 
 ![Panjakent](images/blog/penjakent.jpg)
+^*Panjakent*
 
 Depuis **Douchanbé**, comptez **quatre à cinq heures en voiture** jusqu'à **Panjakent**, près de l'Ouzbékistan.
 
@@ -104,6 +109,7 @@ C'est pratique avant de rejoindre l'Ouzbékistan. J'ai surtout suivi d'autres vo
 ## Jour 9 Vers Khujand {#jour-9}
 
 ![Khujand](images/blog/khujand.jpg)
+^*Khujand*
 
 Taxi partagé de **Panjakent à Khujand**, environ **quatre heures**.
 

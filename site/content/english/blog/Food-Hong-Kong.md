@@ -16,6 +16,7 @@ Cantonese cuisine is one of my favourites, especially the dumplings and pastries
 ## Yum cha and dim sum
 
 ![Dim sum in Hong Kong](https://commons.wikimedia.org/wiki/Special:Redirect/file/Dim%20Sum%20Breakfast.jpg)
+^*Dim sum in Hong Kong*
 
 **Yum cha** means going to drink tea, while **dim sum** are the small dishes served with it.
 
@@ -63,6 +64,7 @@ Shared tables and fast service are common in cha chaan teng.
 ## Dai pai dong
 
 ![Dai pai dong in Hong Kong](https://commons.wikimedia.org/wiki/Special:Redirect/file/Sing%20Kee%20Dai%20Pai%20Dong%20in%20Central%20Hong%20Kong.jpg)
+^*Dai pai dong in Hong Kong*
 
 The name **dai pai dong** refers to the large licence displayed by open-air food stalls. Very few traditional licences remain, although many indoor businesses now use the name and imitate the informal setting.
 

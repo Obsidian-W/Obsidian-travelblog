@@ -70,6 +70,7 @@ Le bus de nuit arrive au terminal accessible à pied depuis le centre. Déposez 
 ## Jour 8 San Cristóbal {#etape-8}
 
 ![Mole dans le sud du Mexique](images/blog/mexico6.jpg)
+^*Mole dans le sud du Mexique*
 
 J'ai suivi un **cours de cuisine et d'histoire**, formidable pour découvrir à la fois la nourriture et le passé de la ville.
 
@@ -80,6 +81,7 @@ Bus de nuit pour Palenque après le cours.
 ## Jour 9 Palenque {#etape-9}
 
 ![Site archéologique de Palenque](images/blog/mexico4.jpg)
+^*Site archéologique de Palenque*
 
 À l'arrivée, prenez un colectivo **Ruinas** pour la zone archéologique. Du **temple des Inscriptions** et du Palais, traversez le groupe cérémoniel principal puis suivez les sentiers forestiers vers les petits édifices et cascades du site.
 
@@ -98,6 +100,7 @@ Visitez **Plaza Grande**, la cathédrale et **Casa de Montejo**, puis les rues a
 ## Jour 12 Izamal {#etape-12}
 
 ![Rues jaunes d'Izamal](images/blog/mexico5.jpg)
+^*Rues jaunes d'Izamal*
 
 Bus matinal depuis Mérida. Visitez le **couvent San Antonio de Padua**, le centre jaune et la pyramide **Kinich Kakmó** pour la vue.
 

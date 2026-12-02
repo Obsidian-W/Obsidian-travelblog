@@ -63,6 +63,7 @@ Kigali can also be access by land from Tanzania, but due to a lack of experience
 ## Day 2 Kigali
 
 ![kigali](images/blog/rwanda2.jpg)
+^*kigali*
 
 Visit the **Genocide Memorial**, check a cafe or eat some Rolex (Rolled eggs) and the see the conference center. 
 
@@ -91,6 +92,7 @@ Otherwise, walking around town isn't that bad.
 ## Day 4 Volcanoes National Park
 
 ![Volcanoes](images/blog/rwanda1.jpg)
+^*Volcanoes*
 
 Gorilla trekking if your budget allows and you want to support wildlife or...
 See them for less by doing the Mount Bisoke caldera day hike.

@@ -73,6 +73,7 @@ Delhi airport is nice, easy to access and easy to navigate!
 ---
 
 ![More from India](images/blog/india5.jpg)
+^*More from India*
 
 ## Male vs Female Schism
 
@@ -166,6 +167,7 @@ Students are fun, but be careful, when in group, many will try to get pictures w
 ---
 
 ![More from India](images/blog/india3.jpg)
+^*More from India*
 
 ## Note about trains
 

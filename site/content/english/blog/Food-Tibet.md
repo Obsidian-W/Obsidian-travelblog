@@ -14,6 +14,7 @@ draft: false
 ## Barley, dairy and meat
 
 ![Tibetan butter tea](https://commons.wikimedia.org/wiki/Special:Redirect/file/Tibetan%20butter%20tea.jpg)
+^*Tibetan butter tea*
 
 Roasted barley, butter tea, dumplings, noodle soups and yak or mutton form much of the Tibetan menu. In Lhasa, these sit alongside Sichuan dishes and other Chinese cooking; the smaller towns on the Everest road have a narrower choice.
 

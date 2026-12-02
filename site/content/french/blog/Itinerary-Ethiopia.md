@@ -110,6 +110,7 @@ Si tu restes plus longtemps, vois les **bains de Fasilides** et l’**église De
 ## Jour 3 Entrée dans les monts Simien {#jour-3}
 
 ![Babouins géladas](images/blog/eth5.jpg)
+^*Babouins géladas*
 
 Départ tôt de Gondar avec un tout petit groupe. Il faut **un guide et un garde armé** pour entrer.
 
@@ -145,6 +146,7 @@ Trois heures de route jusqu'à **Bahir Dar**, ville aisée au bord du **lac Tana
 ## Jour 7 Chutes du Nil Bleu et lac Tana {#jour-7}
 
 ![Chutes du Nil Bleu](images/blog/eth3.jpg)
+^*Chutes du Nil Bleu*
 
 Bus matinal et randonnée boueuse aux **chutes du Nil Bleu** : même dans la boue de juillet, c'était beau.
 
@@ -159,6 +161,7 @@ Une journée entière de bus jusqu'à **Lalibela**, via **Gashena**. Pars tôt :
 ## Jour 9 Lalibela {#jour-9}
 
 ![Églises de Lalibela](images/blog/eth4.jpg)
+^*Églises de Lalibela*
 
 Les **églises taillées dans la roche** sont impressionnantes. À mon arrivée, l'entrée était passée de **50 à 100 $**, avec le guide en supplément, **5 à 50 $** selon le prêtre. Cette avidité m'a dégoûté.
 
@@ -235,6 +238,7 @@ J'avais réservé localement. [Ce circuit de quatre jours dans la vallée de l'O
 ## Jour 15 Dorze {#jour-15}
 
 ![Miju au marché](images/blog/eth7.jpg)
+^*Miju au marché*
 
 Visite des **Dorze**, verre avec le roi, démonstrations de cuisine et dégustation de plats et d'alcool. La route depuis Arba Minch et l'organisation des étapes avec le guide remplissent aussi la journée. Dors près de la route du lendemain plutôt que de revenir à Arba Minch.
 
@@ -247,6 +251,7 @@ Avec mon guide, nous utilisions des motos. Le transport fait partie de la journ�
 ## Jour 17 Mursi et Konso {#jour-17}
 
 ![Communauté de la vallée de l'Omo](images/blog/eth8.jpg)
+^*Communauté de la vallée de l'Omo*
 
 Sur ces deux dernières journées, nous avons rencontré les **Hamar**, **Mursi** et **Konso**, chacun avec ses coutumes, sa beauté et sa dignité. Peut-être d'autres aussi : j'ai oublié certains noms.
 

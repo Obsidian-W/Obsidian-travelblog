@@ -30,6 +30,7 @@ Worth-o-meter (score must be between 0 and 10):
 ## Day X1: Lorem Ipsum
 
 ![a library in Shenzhen](images/blog/szlib.jpg)
+^*a library in Shenzhen*
 
 ### Morning
 

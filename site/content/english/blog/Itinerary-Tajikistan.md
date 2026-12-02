@@ -61,6 +61,7 @@ There are permit checkpoints along the route, including on the descent towards t
 ## Day 1 Karakul Lake
 
 ![Trip](images/blog/pamir2.jpg)
+^*Trip*
 
 After a morning drive from Peak Lenin, we reached the border then went on to **Karakul Lake**, at around [**3 900 m**](https://mfa.tj/en/berlin/view/9082/karakul-lake).
 
@@ -88,6 +89,7 @@ Locals invited us to join a football game. We also tried **yak-milk ice cream**,
 ## Day 3 Langar & Wakhan Valley
 
 ![Trip](images/blog/pamir3.jpg)
+^*Trip*
 
 We left **Alichur** for **Langar**, near the Afghan border.
 
@@ -104,6 +106,7 @@ Our guesthouse in Langar had hot water and electricity, which had been rare duri
 ## Day 4 Yamchun Fortress
 
 ![Trip](images/blog/pamir4.jpg)
+^*Trip*
 
 The drive towards **Khorog** included **Yamchun Fortress**, the ruins above the Wakhan Valley. From the walls you can see across the valley and towards Afghanistan.
 
@@ -132,6 +135,7 @@ A bit boring.
 ## Day 6 Dushanbe
 
 ![Trip](images/blog/pamir5.jpg)
+^*Trip*
 
 The final drive to **Dushanbe** included short stops at a viewpoint over Afghanistan, **Hulbuk Fortress** and its small museum, then **Nurek Reservoir**.
 
@@ -153,6 +157,7 @@ For an evening walk, **Rudaki Avenue**, the **Ismoili Somoni monument on Dousti 
 ## Day 7 Panjakent
 
 ![Trip](images/blog/penjakent.jpg)
+^*Trip*
 
 From **Dushanbe**, continue to **Panjakent**, near the Uzbek border. The road journey takes roughly **4–5 hours** by car.
 
@@ -186,6 +191,7 @@ I mostly followed other people here before heading to Khujand.
 ## Day 9 Road to Khujand
 
 ![Trip](images/blog/khujand.jpg)
+^*Trip*
 
 I took a shared taxi from **Panjakent to Khujand**, around **four hours**.
 

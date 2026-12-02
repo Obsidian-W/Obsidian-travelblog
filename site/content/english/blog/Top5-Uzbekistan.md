@@ -16,6 +16,7 @@ Uzbekistan's fast trains make it possible to move between Samarkand, Bukhara and
 ## 1. See the Registan and Timurid Samarkand
 
 ![Registan in Samarkand](https://commons.wikimedia.org/wiki/Special:Redirect/file/Registan%20square%20Samarkand.jpg)
+^*Registan in Samarkand*
 
 Samarkand deserves its reputation, but the Registan is not the whole city. I found Shah-i-Zinda more memorable: a narrow procession of blue mausoleums rather than one large square. The Registan light show adds lasers and theatrical effects to the medieval architecture.
 
@@ -26,6 +27,7 @@ Tashkent-Samarkand is the easiest high-speed rail segment. Book early for Afrosi
 ## 2. Walk Bukhara's old city slowly
 
 ![Kalyan Minaret in Bukhara](https://commons.wikimedia.org/wiki/Special:Redirect/file/Kalyan%20Minaret%20in%20Bukhara.jpg)
+^*Kalyan Minaret in Bukhara*
 
 Bukhara's principal monuments form a continuous walking route. Walk from Lyabi-Hauz through the trading domes to Poi-Kalyan, with the minaret visible repeatedly above the roofs. The historic centre is calmer and more compact than Samarkand.
 
@@ -36,6 +38,7 @@ The station is at **Kagan**, outside Bukhara. Build in the taxi transfer rather 
 ## 3. Stay inside or near Khiva's Ichan-Kala
 
 ![Ichan-Kala in Khiva](https://commons.wikimedia.org/wiki/Special:Redirect/file/Khiva%20Itchan%20Kala.JPG)
+^*Ichan-Kala in Khiva*
 
 Khiva can feel heavily staged during the busiest hours because the main sights sit inside one compact walled area. Staying overnight makes it possible to walk the mud-brick lanes before or after the day-trip groups arrive.
 
@@ -46,6 +49,7 @@ Rail access has improved, but check Uzbekistan Railways for the live route. Some
 ## 4. Use Tashkent for the metro, Chorsu and Soviet-modern city
 
 ![Tashkent metro](https://commons.wikimedia.org/wiki/Special:Redirect/file/Tashkent%20Metro%2C%20Kosmonavtlar%20Station.jpeg)
+^*Tashkent metro*
 
 Tashkent has enormous boulevards, Soviet mosaics, landscaped parks and elaborately decorated metro stations. Chorsu Bazaar provides a busier contrast to the manicured centre.
 
@@ -56,6 +60,7 @@ Tashkent is also a practical place to arrange SIM cards, cash, train tickets and
 ## 5. Go to Nukus for the Savitsky Museum
 
 ![Savitsky Museum collection in Nukus](https://commons.wikimedia.org/wiki/Special:Redirect/file/S%C3%B3zana%2C%20wall%20embroidery%2C%201970%E2%80%9380.jpg)
+^*Savitsky Museum collection in Nukus*
 
 The Savitsky Museum is the main reason to travel beyond Khiva to Nukus. Its Soviet avant-garde collection survived partly because it was far from Moscow's attention. Muynak and its ship cemetery require another long road journey.
 

@@ -27,6 +27,7 @@ draft: false
 ## Fes medina food and traditional restaurants
 
 ![Ghriba](https://commons.wikimedia.org/wiki/Special:Redirect/file/Ghoriyba%20aux%20amandes.jpg)
+^*Ghriba*
 
 Fes cooking leans into sweet-savoury combinations. **Pastilla** combines pigeon or chicken with crisp warqa pastry, almonds, sugar and cinnamon.
 

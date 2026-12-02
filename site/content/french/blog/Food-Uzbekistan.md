@@ -14,6 +14,7 @@ draft: true
 ## Plov
 
 ![Plov ouzbek](https://commons.wikimedia.org/wiki/Special:Redirect/file/Plov.jpg)
+^*Plov ouzbek*
 
 Le **plov** est du riz cuit dans un *kazan* avec viande, oignons, carottes et beaucoup de gras. On peut ajouter pois chiches, raisins, ail ou œufs de caille. Le riz reste brillant, avec des grains séparés.
 

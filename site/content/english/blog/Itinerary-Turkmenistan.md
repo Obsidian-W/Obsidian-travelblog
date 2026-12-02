@@ -68,6 +68,7 @@ And here are some tips by the way
 ## Day 1 Konye
 
 ![Darvaza and I](images/blog/turkmenistan3.jpg)
+^*Darvaza and I*
 
 First thing first, find your way in the country.
 I started from Uzbekistan. The logical road used to be UZ-TM-IR
@@ -113,6 +114,7 @@ Nice isn't it?
 ## Day 2 Darvaza
 
 ![Darvaza](images/blog/turkmenistan4.jpg)
+^*Darvaza*
 
 > This is a bit mixed with the previous day, sorry.
 
@@ -137,6 +139,7 @@ how many hands, said hi to everyone and well... just enjoyed the city by myself
 ## Day 3 Ashgabat
 
 ![Night in Ashgabat](images/blog/turkmenistan.jpg)
+^*Night in Ashgabat*
 
 Depending on you tour, you may have more time to have an in depth visit of Ashgabat.
 I think it's worth it.

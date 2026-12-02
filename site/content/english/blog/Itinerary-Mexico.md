@@ -67,6 +67,7 @@ Take an intercity bus from **Mexico City's TAPO terminal to Puebla CAPU**, aroun
 ## Day 5: Oaxaca
 
 ![A colourful street in Oaxaca](images/blog/mexico1.jpg)
+^*A colourful street in Oaxaca*
 
 Take a direct **ADO bus from Puebla CAPU to Oaxaca's first-class terminal**, around **five hours**. Begin at **Santo Domingo**, including the cultural museum and botanical-garden complex, then walk through the centre to Mercado Benito Juárez and **Mercado 20 de Noviembre**. Return through the Zócalo after dark.
 
@@ -85,6 +86,7 @@ The **OCC terminal** is south of the historic centre, roughly **0:15–0:20 on f
 ## Day 8: San Cristobal
 
 ![Mole in southern Mexico](images/blog/mexico6.jpg)
+^*Mole in southern Mexico*
 
 I took a cooking and history class here. It was awesome and covered both the food and the history of the city.
 
@@ -96,6 +98,7 @@ Take an overnight **OCC/ADO bus from San Cristóbal to Palenque**, around **eigh
 ## Day 9: Palenque
 
 ![Palenque archaeological site](images/blog/mexico4.jpg)
+^*Palenque archaeological site*
 
 After arriving in Palenque, take a colectivo marked **Ruinas** towards the archaeological zone. Walk from the **Temple of the Inscriptions** and the Palace through the main ceremonial group, then follow the forest paths past the smaller structures and waterfalls inside the site.
 
@@ -114,6 +117,7 @@ Visit **Plaza Grande**, the cathedral and **Casa de Montejo**, then walk through
 ## Day 12: Izamal
 
 ![The yellow streets of Izamal](images/blog/mexico5.jpg)
+^*The yellow streets of Izamal*
 
 Take the morning bus from **Mérida's Noreste terminal to Izamal**, around **1:30**. Visit the **Convent of San Antonio de Padua**, walk through the yellow centre and climb the Kinich Kakmó pyramid for the view over town.
 
@@ -127,6 +131,7 @@ Walk from Valladolid's main square along the **Calzada de los Frailes** to the C
 ## Day 14: Chichen Itza
 
 ![El Castillo at Chichén Itzá](images/blog/mexico3.jpg)
+^*El Castillo at Chichén Itzá*
 
 Take a morning bus or colectivo from **Valladolid to Chichén Itzá**, around **an hour**. Walk from El Castillo to the Great Ball Court, Temple of the Warriors and observatory before the exposed paths become hotter and busier.
 
@@ -151,6 +156,7 @@ Take the direct bus from **Tulum to Cancún's central terminal**, around **2:30�
 ### Oaxaca: another two days
 
 ![The mineral terraces at Hierve el Agua](images/blog/mexico2.jpg)
+^*The mineral terraces at Hierve el Agua*
 
 Add a day east of Oaxaca for **Mitla** and **Hierve el Agua**. Mitla's palace walls have intricate stone mosaics; farther into the hills, Hierve el Agua's mineral terraces overlook the dry valleys below.
 

@@ -14,6 +14,7 @@ draft: true
 ## Comment fonctionnent les repas tibétains
 
 ![Thé au beurre tibétain](https://commons.wikimedia.org/wiki/Special:Redirect/file/Tibetan%20butter%20tea.jpg)
+^*Thé au beurre tibétain*
 
 Orge grillée, thé au beurre, raviolis, soupes de nouilles et viande de yak ou de mouton composent une bonne partie du menu tibétain. À Lhassa, ils côtoient les plats du Sichuan et d'autres cuisines chinoises ; les petites villes sur la route de l'Everest offrent moins de choix.
 

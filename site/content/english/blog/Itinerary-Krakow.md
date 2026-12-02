@@ -34,6 +34,7 @@ Some links below are **affiliate links**. I may earn a commission if you book th
 ## Day 1: Krakow
 
 ![Central Krakow](images/blog/krakow3.jpg)
+^*Central Krakow*
 
 Walk from the **Barbican** through **St Florian's Gate** and Floriańska Street to **Rynek Główny**. **St Mary's Basilica** faces the square, with its unequal towers and the carved wooden altarpiece inside. The **Cloth Hall** runs across the middle of the square, with shops beneath the arcades. Cross the square to Grodzka and follow the old royal route past the churches of Saints Peter and Paul and Saint Andrew to **Wawel Castle**.
 
@@ -52,6 +53,7 @@ Continue to **Oskar Schindler's Factory** on Lipowa Street. Its main exhibition 
 ## Day 3: Auschwitz
 
 ![Auschwitz-Birkenau Memorial](images/blog/krakow2.jpg)
+^*Auschwitz-Birkenau Memorial*
 
 Take a morning train from **Kraków Główny** to **Oświęcim**. The train takes around **1:05–1:30**. The memorial entrance at 55 Więźniów Oświęcimia Street is about 20 minutes on foot from the railway station; local buses also stop outside it.
 
@@ -62,6 +64,7 @@ Return to Krakow by train or direct bus after the visit.
 ## Day 4: Wieliczka
 
 ![Wieliczka Salt Mine](images/blog/krakow1.jpg)
+^*Wieliczka Salt Mine*
 
 
 Take the **SKA1 suburban train** from **Kraków Główny** to **Wieliczka Rynek-Kopalnia**, roughly **0:25**. The Daniłowicz Shaft entrance is approximately ten minutes on foot from the terminus. [Wieliczka visits with transport from Krakow are also available (affiliate link)](https://www.getyourguide.com/wieliczka-salt-mine-l4139/?partner_id=H1N6CGH&utm_medium=online_publisher).

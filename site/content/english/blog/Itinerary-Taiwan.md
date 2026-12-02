@@ -1,15 +1,21 @@
 ---
 date: "2020-01-08"
-title: "around two weeks in Taiwan"
+title: "Around two weeks in Taiwan"
 description: "Twelve days by train and bus through Taipei, the north-east coast, Hualien, Taroko, Kaohsiung, Taichung and Sun Moon Lake."
 image: "images/blog/taiwan.jpg"
 itinerary_map: "/images/itineraries/taiwan.svg"
 categories: ["Itinerary", "East Asia", "Taiwan"]
 continents: ["Asia"]
-draft: true
+draft: false
 ---
 
-Thirteen days trip around Formosa Island, the whole Taiwan loop. A nice two weeks filled with activities.
+This trip is for thirteen days around Formosa Island, the whole Taiwan loop.
+
+> I tried to make it around two weeks filled with activities, my exact itinerary was 10 days, I recommend 12 to 14.
+> I build the itinerary for 12, with options to add days.
+
+Anyway, here goes my favourite country
+
 
 {{< worth-o-meter score="9.5" >}}
 I fucking love Taiwan. One of the best place to visit in this world.
@@ -91,8 +97,8 @@ For the evening, take public transport to **Songshan Station** and visit **Raohe
 
 ## Day 3: Yangmingshan National Park
 
-![A themed Taiwan Railways train](images/blog/taiwan0.jpg)
-^*A themed Taiwan Railways train*
+![Yangmingshan](images/blog/taiwan0.jpg)
+^*Yangmingshan*
 
 Taipei is surrounded by mountains, and **Yangmingshan National Park** is an easy day trip by public transport. I would absolutely keep a day for it: This makes for a nice hike in volcanic and flowery landscapes right outside of the city, finally a soft ground to walk on.
 
@@ -114,8 +120,8 @@ If you have time in the evening, I recommend some rest, 3 days of walking puts a
 
 ## Day 4: Jiufen and Houtong
 
-![A themed Taiwan Railways train](images/blog/taiwan1.jpg)
-^*A themed Taiwan Railways train*
+![A Hello Kitty train](images/blog/taiwan1.jpg)
+^*A Hello Kitty train*
 
 Take a **TRA train from Taipei to Ruifang**, roughly an hour depending on the service. Ruifang is the useful railway junction for this part of the north-east coast.
 

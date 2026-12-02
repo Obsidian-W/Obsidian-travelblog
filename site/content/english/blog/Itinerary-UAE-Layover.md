@@ -36,6 +36,7 @@ Not recommended.
 ## Day 1: Dubai
 
 ![Al Fahidi in Dubai](images/blog/uae2.jpg)
+^*Al Fahidi in Dubai*
 
 Since I landed rather early in the day (A bit before noon), I had a fair bit of time.
 So, upon arrival, I took the bus from Abu Dhabi straight to Dubai.
@@ -59,10 +60,12 @@ Check that the hotel lies inside its pickup area before booking.
 I did it so I could go outside of the city and see some dunes; It would have been a shame to go to the middle east and not see the desert.
 
 ![Desert trip outside Dubai](images/blog/uae1.jpg)
+^*Desert trip outside Dubai*
 
 ## Day 2: Abu Dhabi
 
 ![Sheikh Zayed Grand Mosque](images/blog/uae3.jpg)
+^*Sheikh Zayed Grand Mosque*
 
 Take the E100 from Al Ghubaiba or the E101 from Ibn Battuta to **Abu Dhabi Central Bus Station**. Both are inter-emirate buses; [Abu Dhabi Mobility lists E100, E101 and E102 on the Dubai route](https://admobility.gov.ae/en/inter-emirates-services). 
 

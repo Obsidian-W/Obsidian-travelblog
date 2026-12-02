@@ -52,6 +52,7 @@ S'ils ne sont pas disponibles, [ce circuit de trois jours en jeep avec camping d
 ## Jour 2 Torysh et Sherkala {#jour-2}
 
 ![Paysages du Mangystau](images/blog/mangystau3.jpg)
+^*Paysages du Mangystau*
 
 Nous sommes partis tôt d'Aktau en 4×4, entre les immeubles et les puits de pétrole de la périphérie. Après la pluie, la steppe était étonnamment verte. Chameaux, dromadaires, chevaux et chèvres s'y promenaient librement.
 
@@ -62,6 +63,7 @@ Puis **Sherkala**, une grande montagne isolée, avec les vestiges d'un village m
 ## Jour 3 Plateau de Bozjyra {#jour-3}
 
 ![Plateau de Bozjyra](images/blog/mangystau.jpg)
+^*Plateau de Bozjyra*
 
 Nous avons plié les tentes et traversé le **plateau d'Oust-Ourt**, en passant par des villages du désert et une ville pétrolière avant **Bozjyra**.
 
@@ -74,6 +76,7 @@ La pluie et le vent nous ont ensuite obligés à déplacer le camp vers un endro
 ## Jour 4 Canyon Tiramisu et Boktu {#jour-4}
 
 ![Canyon Tiramisu](images/blog/mangystau2.jpg)
+^*Canyon Tiramisu*
 
 Au **canyon Tiramisu**, les strates blanches et brunes traversent les falaises. Là aussi, beaucoup de fossiles. Nous avons fait un détour par le **mont Boktu**, avec des mirages au-dessus du désert brûlant.
 
@@ -82,6 +85,7 @@ Retour à **Aktau** en fin de journée.
 ## Jour 5 Arrivée à Astana {#jour-5}
 
 ![Astana](images/blog/astana.jpg)
+^*Astana*
 
 J'ai pris un vol tôt le matin pour **Astana**. Le train aurait été beaucoup trop long !
 
@@ -102,6 +106,7 @@ Le **bus 12** figure parmi les lignes desservant la Grande Mosquée sur [Visit A
 ## Jour 7 Aqmola et Alzhir {#jour-7}
 
 ![Mémorial d'Alzhir](images/blog/aqmola.jpg)
+^*Mémorial d'Alzhir*
 
 J'ai trouvé le bus avec Yandex et rejoint Aqmola en une heure environ.
 
@@ -116,6 +121,7 @@ Billets sur le site des [chemins de fer du Kazakhstan](https://bilet.railways.kz
 ## Jour 8 Almaty {#jour-8}
 
 ![Almaty](images/blog/almaty.jpg)
+^*Almaty*
 
 Arrivée à **Almaty**, une ville historique qui n'a pas vraiment conservé son histoire.
 
@@ -130,6 +136,7 @@ La ville me rappelle Grenoble, le Chicago français, sans la délinquance. C'est
 ## Jour 9 Grand lac d'Almaty {#jour-9}
 
 ![Grand lac d'Almaty](images/blog/almaty2.jpg)
+^*Grand lac d'Almaty*
 
 Je suis parti avec un ami vers le **Grand lac d'Almaty**, un peu tard à cause de retards.
 
@@ -142,6 +149,7 @@ Au coucher du soleil, le paysage était spectaculaire. Enfin un bon point !
 ## Jour 10 Canyons et lacs {#jour-10}
 
 ![Lacs et canyons près d'Almaty](images/blog/almaty3.jpg)
+^*Lacs et canyons près d'Almaty*
 
 Réservez l'un des nombreux circuits d'Almaty vers **Kolsai**, **Kaindy** et le **canyon de Charyn**.
 

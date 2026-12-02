@@ -26,6 +26,7 @@ Cette information de visa correspond à mon voyage de 2020, pas à un guide de d
 ## Jour 1 Place Rouge {#jour-1}
 
 ![Musée historique d’État à côté de la place Rouge](images/blog/moscow2.jpg)
+^*Musée historique d’État à côté de la place Rouge*
 
 Prenez le métro jusqu’à **Okhotny Ryad** et entrez sur la place Rouge à côté du musée historique d’État. Faites le tour de la place en passant devant le mausolée de Lénine, le mur du Kremlin, la cathédrale Saint-Basile et GUM.
 
@@ -36,6 +37,7 @@ Entrez dans **GUM**, même sans vouloir acheter quoi que ce soit. Les galeries f
 ## Jour 2 Centre de Moscou {#jour-2}
 
 ![Lumières d’hiver à Moscou](images/blog/moscow3.jpg)
+^*Lumières d’hiver à Moscou*
 
 Utilisez la ligne circulaire Koltsevaya pour les stations de métro. Une suite compacte : **Komsomolskaya**, **Novoslobodskaya**, **Kievskaya** et **Park Kultury**. Les trains tournent en boucle, donc il n’y a pas de grand détour.
 
@@ -46,6 +48,7 @@ Marchez dans Old Arbat, puis continuez vers la **cathédrale du Christ-Sauveur**
 ## Jour 3 Kolomenskoïe {#jour-3}
 
 ![Kolomenskoïe en hiver](images/blog/moscow1.jpg)
+^*Kolomenskoïe en hiver*
 
 Prenez la ligne 2 du métro jusqu’à **Kashirskaya** pour le **palais du tsar Alexis Mikhaïlovitch**, reconstruit en bois. Le palais est à l’extrémité sud de Kolomenskoïe, pas à côté de la station Kolomenskaya.
 

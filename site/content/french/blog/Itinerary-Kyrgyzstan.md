@@ -39,6 +39,7 @@ Cela dit, un climat rude a façonné des hommes rudes : faites attention.
 ## Jour 1 Bichkek {#jour-1}
 
 ![Bichkek](images/blog/bishkek.jpg)
+^*Bichkek*
 
 Bichkek est plate, étendue et assez peu inspirante. Une partie de son petit centre était encore en travaux.
 
@@ -57,6 +58,7 @@ J'ai trouvé le bus sur Yandex. Le **bus 1** dessert le parc ; son itinéraire u
 ## Jour 3 Kyzart à Song-Kul {#jour-3}
 
 ![Song-Kul](images/blog/songkul1.jpg)
+^*Song-Kul*
 
 Trois jours à **Song-Kul**, à cheval, en dormant dans des yourtes.
 
@@ -83,6 +85,7 @@ J'avais réservé mon trek séparément. [Ce voyage de trois jours à Song-Kul a
 ## Jour 6 Karakol {#jour-6}
 
 ![Karakol](images/blog/karakol.jpg)
+^*Karakol*
 
 **Karakol** se trouve entre le **lac Issyk-Kul** et le Tian Shan.
 
@@ -95,6 +98,7 @@ Les cafés accueillaient beaucoup de visiteurs russes et européens. Avec plus d
 ## Jour 7 Jeti-Ögüz {#jour-7}
 
 ![Jeti-Ögüz](images/blog/karakol2.jpg)
+^*Jeti-Ögüz*
 
 Le dimanche, commencez au **marché aux animaux** de Karakol : on y vend vaches, chevaux et moutons. Si ce n'est pas dimanche, consacrez davantage de temps aux belles randonnées de Jeti-Ögüz.
 
@@ -135,6 +139,7 @@ Toute la nuit, assis avec une famille de quatre personnes sur une seule rangée.
 ## Jour 10 Och et départ pour le Pamir {#jour-10}
 
 ![Départ vers le Pamir](images/blog/pamir1.jpg)
+^*Départ vers le Pamir*
 
 **Och** m'a semblé plus ouzbèke que Bichkek ou Karakol, mais étonnamment moderne : bubble tea, glaces, pizzas et bars. Certains quartiers étaient en reconstruction.
 

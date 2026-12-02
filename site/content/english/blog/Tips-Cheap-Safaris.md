@@ -61,6 +61,7 @@ Unless you worry a lot, then do what you want, but know that I'll earn a nice co
 ## Is a Safara worth It?
 
 ![Ngorongoro](images/blog/tanzania2.jpg)
+^*Ngorongoro*
 
 Absolutely. Even on a budget trip, you still see the same lions, elephants, giraffes, and endless savannahs as the people who paid ten times more.  
 The only difference: they're sipping wine in a lodge at night, and you're in a tent. For me, that trade-off is more than fine.

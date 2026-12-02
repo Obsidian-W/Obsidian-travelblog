@@ -48,6 +48,7 @@ Just a malus for being filled with male prostitutes and quite dirty.
 # Itinerary done quick
 
 ![Dreamy Zanzibar](images/blog/zanzibar.jpg)
+^*Dreamy Zanzibar*
 
 
 ## 🇹🇿 TANZANIA
@@ -79,6 +80,7 @@ Just a malus for being filled with male prostitutes and quite dirty.
 ## Day 1 Arrival in Arusha
 
 ![Arusha](images/blog/hk-center.jpg)
+^*Arusha*
 
 Most travelers land at **Kilimanjaro Airport** and reach **Arusha** by shuttle, some cross the border from Kenya
 (There are border transfer services, it last around 6 hours and it was an easy border. Be prepared to have a lot of people selling you stuff)
@@ -111,6 +113,7 @@ Welcome to Africa btw.
 ## Day 2 Arusha – Safari (Tarangire)
 
 ![Tarangire](images/blog/tanzania.jpg)
+^*Tarangire*
 
 I went on a three days safari with the local agency linked to the Arusha Backpackers hostel, (I don't remember the name),
 A Tunisian guy, Bessa - owner of the first hostel in Tunis helped me, out with the negotiations.
@@ -132,6 +135,7 @@ I slept in a tent in a camp, where I listened to Jambo Bwana for the first time.
 ## Day 3 Arusha – Safari (Ngorongoro)
 
 ![Ngorongorongorongoro](images/blog/tanzania2.jpg)
+^*Ngorongorongorongoro*
 
 Wake up before sunrise to enter the **Ngorongoro Crater**.  
 It's a long descent into a massive bowl of wildlife, in the coldest of morning.
@@ -351,6 +355,7 @@ But I had to waste a day here (So two days of transport wasted to See Kilwa, do 
 ## Day 17 Bagamoyo
 
 ![Kilwa](images/blog/bagamoyo.jpg)
+^*Kilwa*
 
 Short bus from Dar (1h 30 min).  
 **Bagamoyo** is a small coastal town with colonial buildings, it's like Lamu or Tanga:

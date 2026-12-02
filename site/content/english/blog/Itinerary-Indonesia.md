@@ -46,6 +46,7 @@ I hated Bali. The parts I saw were dirty and overwhelmed by overtourism, foreign
 ## Day 2: Ubud
 
 ![Goa Gajah near Ubud](images/blog/indo1.jpg)
+^*Goa Gajah near Ubud*
 
 Take a small-group excursion or arrange a driver from Ubud for **Goa Gajah** and **Tegenungan Waterfall**. At Goa Gajah, the cave entrance is carved as an enormous open mouth; the grounds also contain bathing pools and stone statues. Tegenungan lies farther south, with a stairway down to the waterfall and river.
 
@@ -54,6 +55,7 @@ Return via **Pura Samuan Tiga**, close to Goa Gajah, for its gateways and courty
 ## Day 3: Ubud
 
 ![A temple in Bali](images/blog/indo2.jpg)
+^*A temple in Bali*
 
 Spend the morning north of Ubud at **Tegallalang's rice terraces** and **Tirta Empul**, whose spring feeds the temple's purification pools.
 
@@ -62,6 +64,7 @@ Return to Ubud for the road transfer to **Gilimanuk**, arranged through the acco
 ## Day 4: Ijen
 
 ![Ijen crater](images/blog/indo4.jpg)
+^*Ijen crater*
 
 Use a hostel-arranged shared vehicle to **Paltuding**, the **Ijen** trailhead, before dawn. The path climbs around **3 km** through forest to the crater rim. Return to **Banyuwangi** after sunrise, then take a train from **Banyuwangi Kota or Ketapang to Probolinggo**, around **four to five hours**.
 
@@ -70,6 +73,7 @@ Continue from **Probolinggo's Bayuangga bus terminal** by minibus to **Cemoro La
 ## Day 5: Bromo
 
 ![Mount Bromo and its caldera](images/blog/indo3.jpg)
+^*Mount Bromo and its caldera*
 
 Leave before dawn for the sunrise viewpoint above **Mount Bromo**. Walk back through Cemoro Lawang, descend into the Sea of Sand and cross to the staircase at the crater rim. Return to **Probolinggo** after the hike and take an afternoon or evening train west to **Yogyakarta**, around **seven to eight hours**. Services arrive at **Yogyakarta/Tugu** or **Lempuyangan**, both near the centre.
 
@@ -80,6 +84,7 @@ Visit the **Kraton**, the sultan's palace, in the morning for its open pavilions
 ## Day 7: Borobudur
 
 ![Borobudur](images/blog/indo6.jpg)
+^*Borobudur*
 
 Take the bus from Jombor terminal towards **Borobudur**, or use a shared hostel transfer for the early entry slot. Book the [temple-structure ticket](https://ticket.borobudurpark.com/) to climb **Borobudur**; the grounds-only ticket does not include the monument. Its lower galleries carry carved Buddhist narratives, while the upper terraces are lined with bell-shaped stupas.
 
@@ -90,6 +95,7 @@ Visit **Pawon** and **Mendut** on the return towards Yogyakarta. Mendut's main c
 ## Day 8: Prambanan
 
 ![Prambanan](images/blog/indo5.jpg)
+^*Prambanan*
 
 Take **Trans Jogja bus 1A** from Malioboro to **Prambanan Terminal**, then walk to the temple entrance. The tallest temples are dedicated to Shiva, Vishnu and Brahma; reliefs around the galleries tell episodes of the Ramayana. Continue north inside the archaeological park to **Candi Sewu**, a Buddhist complex surrounded by rows of smaller ruined shrines. Back in Yogyakarta, use the remaining evening for the southern square and the food stalls around Malioboro.
 

@@ -16,6 +16,7 @@ These five experiences cover the harbour, the dense city centre, Cantonese food,
 ## 1. Ride the Star Ferry across Victoria Harbour
 
 ![Star Ferry on Victoria Harbour](https://commons.wikimedia.org/wiki/Special:Redirect/file/Star%20Ferry%20Hong%20Kong.%20%2814143932945%29.jpg)
+^*Star Ferry on Victoria Harbour*
 
 The **Star Ferry** crosses Victoria Harbour for a public-transport fare and gives clear views of Central, Wan Chai and Tsim Sha Tsui. A harbour cruise lasts longer and may include commentary or food and drinks, but is not necessary for the view.
 
@@ -26,6 +27,7 @@ The ferry is public transport, not only a viewpoint. Check the current pier and 
 ## 2. Walk the Peak Circle Walk
 
 ![The Peak view](https://commons.wikimedia.org/wiki/Special:Redirect/file/Hong%20Kong%20from%20Victoria%20Peak.jpg)
+^*The Peak view*
 
 Walking up from the Mid-Levels avoids the Peak Tram queue and provides changing harbour views along the route. I managed the climb after rolling my ankle on Lantau. The paid observation deck is optional because there are other viewpoints nearby.
 
@@ -36,6 +38,7 @@ The circle walk is paved, but the humidity can make it tiring. Check visibility 
 ## 3. Plan a Cantonese food day
 
 ![Dim sum](https://commons.wikimedia.org/wiki/Special:Redirect/file/Dim%20Sum%20Breakfast.jpg)
+^*Dim sum*
 
 One practical food-day route is dim sum in the morning, wonton noodles later, then a cha chaan teng or cooked-food centre. Staying within one or two neighbouring districts leaves more time to eat and less time in transit.
 
@@ -46,6 +49,7 @@ Go earlier for dim sum and expect shared tables in older places. Carry cash as a
 ## 4. Visit Big Buddha and Tai O on Lantau
 
 ![Tian Tan Buddha on Lantau](https://commons.wikimedia.org/wiki/Special:Redirect/file/Tian%20Tan%20Buddha%20by%20Beria.jpg)
+^*Tian Tan Buddha on Lantau*
 
 The bus from Tung Chung is a cheaper alternative to the cable car. Visit the Buddha and Po Lin, then continue to the Wisdom Path. Lantau Peak gave me the best island view of the trip and a rolled ankle that affected the next five days. Beyond the main attractions, this is mountain terrain.
 
@@ -56,6 +60,7 @@ The cable car is optional. Check whether it is operating, then choose between it
 ## 5. Hike Dragon's Back to Big Wave Bay
 
 ![Dragon's Back trail](https://commons.wikimedia.org/wiki/Special:Redirect/file/Dragon%27s%20Back%2C%20Hong%20Kong%2002.jpg)
+^*Dragon's Back trail*
 
 **Dragon's Back** is a ridge hike with sea views and a beach at the end. Bus 9 stops near the trailhead. The route is about 8 km, but humidity can make it considerably more tiring.
 

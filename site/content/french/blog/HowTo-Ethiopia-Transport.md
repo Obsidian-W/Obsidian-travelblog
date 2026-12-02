@@ -14,6 +14,7 @@ draft: true
 Les informations de transport et de sécurité ont été vérifiées en août 2026 lorsqu'elles sont mentionnées.
 
 ![Aéroport Addis Ababa Bole](https://commons.wikimedia.org/wiki/Special:Redirect/file/Addis%20Abeba-Bole.jpg)
+^*Aéroport Addis Ababa Bole*
 
 ## Logique générale
 

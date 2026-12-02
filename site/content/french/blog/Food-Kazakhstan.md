@@ -14,6 +14,7 @@ draft: true
 ## La base de la cuisine kazakhe
 
 ![Beshbarmak](https://commons.wikimedia.org/wiki/Special:Redirect/file/Beshbarmak.jpg)
+^*Beshbarmak*
 
 La cuisine kazakhe repose sur la viande, les produits laitiers, le blé et les traditions nomades. Attends-toi à du cheval, de l'agneau, du bœuf, des nouilles, de la pâte frite, du lait fermenté et du thé. Dans les villes, tu trouveras aussi des cuisines ouzbèke, ouïghoure, russe, coréenne et plus largement centrasiatique.
 

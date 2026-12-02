@@ -43,6 +43,7 @@ Nonetheless, a rough climate created rough men, so be careful around them.
 ## Day 1 Bishkek
 
 ![Trip](images/blog/bishkek.jpg)
+^*Trip*
 
 Bishkek is flat, wide, and rather uninspiring. The small centre was still under construction in parts.
 
@@ -65,6 +66,7 @@ I found the bus on Yandex. **Bus 1** serves the park; its city route now runs al
 ## Day 3 Kyzart to Song-Kul
 
 ![Trip](images/blog/songkul1.jpg)
+^*Trip*
 
 Three days at **Song-Kul**, on horseback, sleeping in yurts.
 
@@ -99,6 +101,7 @@ My trek was booked separately. [this three-day Song-Kul trip with a yurt stay an
 ## Day 6 Karakol
 
 ![Trip](images/blog/karakol.jpg)
+^*Trip*
 
 **Karakol** sits between **Lake Issyk-Kul** and the Tian Shan mountains.
 
@@ -113,6 +116,7 @@ The cafés had plenty of Russian and European visitors. There are also beaches o
 ## Day 7 Jeti-Ögüz
 
 ![Trip](images/blog/karakol2.jpg)
+^*Trip*
 
 On a Sunday, begin at Karakol's **animal market**. Cows, horses and sheep are brought in and traded there.
 
@@ -166,6 +170,7 @@ I arrived the following morning.
 ## Day 10 Osh & Pamir Highway Start
 
 ![Trip](images/blog/pamir1.jpg)
+^*Trip*
 
 **Osh** felt more Uzbek than Bishkek or Karakol, but surprisingly modern: bubble tea, ice cream, pizza and bars. Parts of the city were under reconstruction.
 

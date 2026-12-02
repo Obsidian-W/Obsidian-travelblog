@@ -61,8 +61,10 @@ Et, juste parce que j'en ai envie, une deuxième préface :
 ## Jour 1 : Arrivée à Bakou, Azerbaïdjan {#jour-1}
 
 ![La vieille ville de Bakou et les Flame Towers](images/blog/azer1.jpg)
+^*La vieille ville de Bakou et les Flame Towers*
 
 ![Des céramiques dans la vieille ville de Bakou](images/blog/azer2.jpg)
+^*Des céramiques dans la vieille ville de Bakou*
 
 Je suis en réalité arrivé la veille, mais il faisait nuit, donc ça ne compte pas. Je suis allé directement dans le centre après un vol depuis la France avec une escale à Kiev — une autre époque, avant que le monde commence à partir en poussière.
 
@@ -83,6 +85,7 @@ La place des Fontaines et la rue Nizami s'insèrent naturellement dans cette pro
 ## Jour 2 : Bakou {#jour-2}
 
 ![La mosquée Heydar](images/blog/azer3.jpg)
+^*La mosquée Heydar*
 
 Le deuxième jour est consacré à la partie moderne de Bakou. Les distances sont plus importantes et vous allez davantage abuser du métro.
 
@@ -109,6 +112,7 @@ L'itinéraire exact varie, mais [cette excursion à Qobustan, aux volcans de bou
 ## Jour 4 : Xinaliq {#jour-4}
 
 ![La route vers Xinaliq](images/blog/azer4.jpg)
+^*La route vers Xinaliq*
 
 Si vous aimez les excursions, prenez un circuit passant par Quba avant de monter jusqu'à **Xınalıq**, l'un des villages les plus élevés d'Azerbaïdjan.
 
@@ -126,6 +130,7 @@ Préparez-vous à une très longue journée.
 ## Jour 5 : Sheki {#jour-5}
 
 ![Le palais des Khans de Sheki](images/blog/azer6.jpg)
+^*Le palais des Khans de Sheki*
 
 Depuis la **gare routière internationale de Bakou**, prenez un bus direct jusqu'à la gare routière centrale de Sheki. Le trajet dure environ six à sept heures. Achetez le billet à la gare ou via son service de réservation et vérifiez l'heure de départ.
 
@@ -139,6 +144,7 @@ Une fois à Sheki, passez le reste de la journée dans le centre historique, au 
 ## Jour 6 : Kish {#jour-6}
 
 ![Un repas avec Tim en Azerbaïdjan](images/blog/azer5.jpg)
+^*Un repas avec Tim en Azerbaïdjan*
 
 Prenez une marchroutka depuis le centre de Sheki jusqu'à **Kish**, à environ 15 à 25 minutes. Visitez l'ancienne église albanaise, puis continuez à pied vers la **forteresse de Galarsan-Gorarsan**. Prévoyez plusieurs heures, prenez de l'eau et rentrez à Sheki en marchroutka ; elles étaient nombreuses de ce côté.
 
@@ -150,6 +156,7 @@ Prenez une marchroutka depuis le centre de Sheki jusqu'à **Kish**, à environ 1
 ## Jour 7 : Sighnaghi {#jour-7}
 
 ![Sighnaghi](images/blog/georgia1.jpg)
+^*Sighnaghi*
 
 En 2019, j'ai pris un bus de Sheki jusqu'à la frontière. Là, j'en ai trouvé un autre pour Sighnaghi, qui continuait ensuite vers Tbilissi. Je suis simplement descendu là où je voulais.
 
@@ -167,6 +174,7 @@ Le bus ou la marchroutka vers Tbilissi prend environ deux heures et demie. J'ai 
 ## Jour 8 : Vieille ville de Tbilissi {#jour-8}
 
 ![Tbilissi vue d'en haut](images/blog/georgia2.jpg)
+^*Tbilissi vue d'en haut*
 
 Commencez à **Freedom Square**, puis entrez dans la vieille ville par ses ruelles pentues et ses maisons à balcons en bois. Ne manquez pas la **tour de l'horloge du théâtre Gabriadze** ! C'est l'un des plus jolis endroits de la ville, juste à côté de la rivière.
 
@@ -196,6 +204,7 @@ Avec plus de temps, prenez la ligne 1 du métro jusqu'à **Ghrmaghele**, sortez 
 ## Jour 10 : Excursion à Gori {#jour-10}
 
 ![Uplistsikhe](images/blog/georgia3.jpg)
+^*Uplistsikhe*
 
 Visitez Gori pour sa forteresse et le musée Staline, construit autour de sa maison, puis faites le détour essentiel par la ville troglodyte d'**Uplistsikhe**.
 
@@ -213,8 +222,10 @@ Uplistsikhe a été le meilleur moment de la journée : c'était amusant à parc
 ## Jour 11 : Stepantsminda et le mont Kazbegi {#jour-11}
 
 ![Ananuri sur la route militaire géorgienne](images/blog/georgia4.jpg)
+^*Ananuri sur la route militaire géorgienne*
 
 ![L'église de la Trinité de Guerguéti sous le mont Kazbegi](images/blog/georgia5.jpg)
+^*L'église de la Trinité de Guerguéti sous le mont Kazbegi*
 
 C'était une excursion guidée depuis Tbilissi le long de la route militaire géorgienne, avec des arrêts à Ananuri, Gudauri, Stepantsminda et l'église de la Trinité de Guerguéti sous le mont Kazbegi.
 
@@ -245,6 +256,7 @@ Personnellement, je suis rentré à Tbilissi assez tôt pour aller à un autre d
 ## Jour 13 : Alaverdi, Haghpat et Sanahin {#jour-13}
 
 ![Un monastère au-dessus d'Alaverdi](images/blog/armenia1.jpg)
+^*Un monastère au-dessus d'Alaverdi*
 
 Passez en Arménie et installez-vous à **Alaverdi** pour visiter les monastères de Haghpat et Sanahin, classés à l'UNESCO.
 
@@ -264,8 +276,10 @@ Je recommande de dormir à Alaverdi : le passage depuis la Géorgie est lent.
 ## Jour 14 : Erevan {#jour-14}
 
 ![Erevan depuis la Cascade](images/blog/armenia3.jpg)
+^*Erevan depuis la Cascade*
 
 ![La cathédrale Saint-Grégoire-l'Illuminateur](images/blog/armenia2.jpg)
+^*La cathédrale Saint-Grégoire-l'Illuminateur*
 
 Prenez une marchroutka d'Alaverdi à Erevan. Vérifiez le point et l'heure de départ la veille, car cette liaison n'a pas d'horaire en ligne fiable. Comptez toute la matinée, voire le début d'après-midi. Sérieusement.
 
@@ -280,6 +294,7 @@ Le centre se parcourt facilement à pied. L'**Opéra** et la place de la Libert�
 ## Jour 15 : Encore Erevan {#jour-15}
 
 ![Le Matenadaran à Erevan](images/blog/armenia4.jpg)
+^*Le Matenadaran à Erevan*
 
 Passez une autre journée à découvrir Erevan. Je recommande la cathédrale d'**Etchmiadzin**. Pour une fois, j'ai partagé un taxi avec une amie chinoise ; au retour, des habitants nous ont aidés à trouver le bus. Nous avons aussi incrusté un mariage. Bons souvenirs.
 

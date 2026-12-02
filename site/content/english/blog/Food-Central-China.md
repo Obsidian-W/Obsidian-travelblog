@@ -30,6 +30,7 @@ Rabbit appears in other forms too. **Cold dressed rabbit / 凉拌兔丁** is cho
 #### Mapo tofu
 
 ![Mapo tofu in Chengdu](https://upload.wikimedia.org/wikipedia/commons/0/02/Chen_Mapo_tofu_20260512.jpg)
+^*Mapo tofu in Chengdu*
 *Photo: [Suicasmo, CC0](https://commons.wikimedia.org/wiki/File:Chen_Mapo_tofu_20260512.jpg).*
 
 **Mápó dòufu / 麻婆豆腐** combines soft tofu with fermented chilli-bean paste, Sichuan pepper and minced beef or pork. It arrives in a red sauce, with rice ordered alongside. The pepper's tingling sensation remains distinct from the chilli heat.
@@ -41,6 +42,7 @@ Mapo tofu is usually a meat dish despite the tofu base.
 #### Dandan noodles, sweet-water noodles and wontons
 
 ![Dandan noodles](https://upload.wikimedia.org/wikipedia/commons/0/03/Dan_dan_mian%2C_dan_dan_noodles%2C_makaron_dandan.jpg)
+^*Dandan noodles*
 *Photo: [MOs810](https://commons.wikimedia.org/wiki/File:Dan_dan_mian,_dan_dan_noodles,_makaron_dandan.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).*
 
 **Dàndànmiàn / 担担面** are wheat noodles with a savoury, spicy dressing, commonly minced pork and preserved vegetables. Some versions have very little liquid, with the dressing underneath the noodles. Portions are often small, around **10–20 RMB (1,25–2,50€)**.
@@ -84,6 +86,7 @@ The [Sichuan Cuisine Museum's tasting and cooking options — affiliate link](ht
 #### Hotpot, chuanchuan and individual bowls
 
 ![Chongqing hotpot](https://upload.wikimedia.org/wikipedia/commons/1/11/Chongqing_hotpot.1.jpg)
+^*Chongqing hotpot*
 *Photo: [Hawyih, public domain](https://commons.wikimedia.org/wiki/File:Chongqing_hotpot.1.jpg).*
 
 **Huǒguō / 火锅** centres on simmering broth at the table, with ingredients ordered on separate plates. The classic Chongqing red broth commonly uses beef fat, dried chillies and Sichuan pepper. Sliced beef, tripe, duck intestine, mushrooms, tofu and vegetables are among the choices.
@@ -111,6 +114,7 @@ I found **Bayi food street** far too loud and busy. In **Ciqikou**, vendors offe
 #### Fish head with chopped chillies
 
 ![Hunan steamed fish head with chopped chillies](https://upload.wikimedia.org/wikipedia/commons/1/12/Hunan_cuisine%2C_steamed_fish_head_in_chili_sauce.jpg)
+^*Hunan steamed fish head with chopped chillies*
 *Photo: [Wikimedia Commons, CC0](https://commons.wikimedia.org/wiki/File:Hunan_cuisine,_steamed_fish_head_in_chili_sauce.jpg).*
 
 **Duòjiāo yútóu / 剁椒鱼头** is steamed fish head covered in chopped preserved chillies. The sauce is salty, sour and hot, with small pieces of meat around the cheeks and bones. Noodles are often ordered afterwards to mix into the sauce.

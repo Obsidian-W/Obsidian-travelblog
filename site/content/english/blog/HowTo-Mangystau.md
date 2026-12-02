@@ -68,6 +68,7 @@ They even managed to accommodate food allergies, which is nice!
 ---
 
 ![A pic from the guide](images/blog/redmaya.jpg)
+^*A pic from the guide*
 
 ## Sights & Walking
 

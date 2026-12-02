@@ -38,8 +38,10 @@ Azerbaijan is a must do, yet remains a hidden gem. One of the rare country where
 ## Day 1 Arriving in Baku
 
 ![Baku old city and the Flame Towers](images/blog/azer1.jpg)
+^*Baku old city and the Flame Towers*
 
 ![Ceramics in Baku old city](images/blog/azer2.jpg)
+^*Ceramics in Baku old city*
 
 I actually arrived the night before, after flying through Kyiv from France, but it was night, so it doesn't count. Treat this as a fresh first day and adapt it to your own arrival.
 
@@ -56,6 +58,7 @@ Continue to the Carpet Museum and Mini-Venice in the afternoon, then walk along 
 ## Day 2 Modern Baku
 
 ![Heydar Mosque](images/blog/azer3.jpg)
+^*Heydar Mosque*
 
 Day 2 is for the newer side of Baku. You will cover more distance and use the metro much more than on the first day.
 
@@ -79,6 +82,7 @@ The guide led us through the petroglyphs, let us play with the mud, then extende
 ## Day 4 Xinaliq
 
 ![The road to Xinaliq](images/blog/azer4.jpg)
+^*The road to Xinaliq*
 
 Take a tour through Quba and into the mountains to **Xınalıq**, one of Azerbaijan's highest villages. It is hard to visit independently, so a tour is recommended. The exact one I used no longer exists, but [this Quba and Khinaliq village tour (affiliate link)](https://www.getyourguide.com/fr-fr/baku-l1408/from-baku-quba-and-khinaliq-village-tour-t373435/?partner_id=H1N6CGH&utm_medium=online_publisher) is close to it.
 
@@ -90,6 +94,7 @@ Be prepared for a very long day. I loved its side-quest nature. We crossed mount
 ## Day 5 Sheki
 
 ![The Palace of the Sheki Khans](images/blog/azer6.jpg)
+^*The Palace of the Sheki Khans*
 
 From Baku International Bus Terminal, take a direct bus to Sheki's central station. The road journey takes roughly six to seven hours. Buy your ticket at the station or through its booking service and check the departure time in advance.
 
@@ -103,6 +108,7 @@ Once in Sheki, spend the rest of the day exploring its historic centre, the **Pa
 ## Day 6 Kish
 
 ![A meal with Tim in Azerbaijan](images/blog/azer5.jpg)
+^*A meal with Tim in Azerbaijan*
 
 Take a local marshrutka from central Sheki to Kish, around 15 to 25 minutes away. Visit the old Albanian church, then continue on foot towards **Galarsan-Gorarsan Fortress**. Allow several hours for the return hike, take water and return to Sheki by marshrutka.
 

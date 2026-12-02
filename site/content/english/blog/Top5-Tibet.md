@@ -18,6 +18,7 @@ Foreign travellers need permits, an authorised agency, a guide and an approved r
 ## 1. Visit the Potala Palace
 
 ![Potala Palace in Lhasa](https://commons.wikimedia.org/wiki/Special:Redirect/file/20140505%20Potala%20Palace.jpg)
+^*Potala Palace in Lhasa*
 
 The Potala uses timed entry and security checks, followed by many stairs through the complex. Allow enough time for the entrance procedures and the climb.
 
@@ -26,6 +27,7 @@ Give it half a day, plus time outside for viewpoints and photos. Do not schedule
 ## 2. Walk Jokhang Temple and the Barkhor circuit
 
 ![Jokhang Temple in Lhasa](https://commons.wikimedia.org/wiki/Special:Redirect/file/Jokhang%20Temple%20frontal%20view.jpg)
+^*Jokhang Temple in Lhasa*
 
 Jokhang and Barkhor are active religious and commercial areas, with pilgrims prostrating, prayer wheels, tea houses, shops and a heavy police presence. Follow the direction of the walking circuit rather than moving against the crowd.
 
@@ -34,6 +36,7 @@ Give it half a day. Go slowly; Lhasa is already high enough that rushing makes t
 ## 3. Visit Sera or Drepung Monastery
 
 ![Sera Monastery](https://commons.wikimedia.org/wiki/Special:Redirect/file/IMG%201143%20Lhasa%20Sera.jpg)
+^*Sera Monastery*
 
 Sera is known for its public monastic debates. Drepung is larger, climbs the hillside and gives a broader sense of a monastic complex. Visiting both in one day can be tiring at Lhasa's altitude.
 
@@ -42,6 +45,7 @@ Give it half a day for one monastery, or a full day if combining both at a calm 
 ## 4. Drive the Yamdrok Lake and Gyantse route
 
 ![Yamdrok Lake](https://commons.wikimedia.org/wiki/Special:Redirect/file/4%2C250m%20Yamdrok%20Tso%20Tibet%20China%20%E8%A5%BF%E8%97%8F%20%E7%BE%8A%E5%8D%93%E9%9B%8D%E6%B9%96%20-%20panoramio.jpg)
+^*Yamdrok Lake*
 
 The road to Gyantse passes high viewpoints, Yamdrok's blue water and long sections of open plateau. Some viewpoints also have souvenir stalls and animals posed for paid photographs.
 
@@ -50,6 +54,7 @@ The arranged drive from Lhasa to Shigatse takes a full day with stops. Bring lay
 ## 5. Add Tibet-side Everest Base Camp only if conditions fit
 
 ![Rongbuk and Everest area](https://commons.wikimedia.org/wiki/Special:Redirect/file/Rongbuk%20Monastery%20Everest.jpg)
+^*Rongbuk and Everest area*
 
 Everest requires a long drive through several checkpoints after Shigatse, and cloud can completely obscure the mountain. The high passes and Rongbuk landscape are therefore a significant part of the visit.
 

@@ -97,6 +97,7 @@ After that we went to the Olgas, saw wild horses on the way, then to a camping f
 ## Day 4: Kings Canyon
 
 ![Kata Tjuta](images/blog/australia1.jpg)
+^*Kata Tjuta*
 
 The last day of the tour was for the **Kings Canyon Rim Walk**. The steep climb at the start is the hardest part, after that, you walk between sandstone domes and along the canyon, with a detour down to the **Garden of Eden**.
 
@@ -118,6 +119,7 @@ over three days.
 ## Day 5: Darwin
 
 ![Flooded woodland after the heavy rain](images/blog/australia3.jpg)
+^*Flooded woodland after the heavy rain*
 
 Take a flight from **Alice Springs** to **Darwin**, only around two hours.
 I recommend doing it here, as Alice Springs doesn't yield that much more things to do. I flew in the morning, as most flights leave at that time.
@@ -131,6 +133,7 @@ Honestly, that should fill the whole afternoon, the city is quite large afterall
 ## Day 6: Kakadu National Park (Day 1)
 
 ![A crocodile in Darwin](images/blog/australia2.jpg)
+^*A crocodile in Darwin*
 
 > My day trip to Kakadu was cancelled because of heavy rain. I stayed in Darwin and visited the **Museum and Art Gallery of the Northern Territory**, the **George Brown Darwin Botanic Gardens** and **Crocosaurus Cove** instead.
 > Since it's an itinerary, I'm going with what I was supposed to do.

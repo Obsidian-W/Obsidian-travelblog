@@ -86,6 +86,7 @@ Elle résume les outils et astuces qui font souvent la différence, surtout lors
 - **Politique/Militaire :** Évitez les sujets sensibles, faites la queue fermement et ne prenez jamais de photos d'installations gouvernementales, policières ou militaires.
 
 ![Safari](images/blog/tanzania.jpg)
+^*Safari*
 
 ---
 Commentaires?

@@ -14,6 +14,7 @@ draft: true
 Operational transport details were checked in August 2026 where stated.
 
 ![Astana Nurly Jol railway station](https://commons.wikimedia.org/wiki/Special:Redirect/file/Astana%20Nurly%20Jol%202018.jpg)
+^*Astana Nurly Jol railway station*
 
 ## Main transport logic
 

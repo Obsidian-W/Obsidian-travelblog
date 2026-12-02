@@ -14,6 +14,7 @@ draft: true
 Les informations de transport et exemples de tarifs ont été vérifiés en août 2026 lorsqu'ils sont mentionnés.
 
 ![Al Boraq à Tanger Ville](https://commons.wikimedia.org/wiki/Special:Redirect/file/22.11.24%20Tanger-Ville%201208%20%2854166318289%29.jpg)
+^*Al Boraq à Tanger Ville*
 
 ## Sources principales de réservation
 

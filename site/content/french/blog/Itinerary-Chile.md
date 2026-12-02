@@ -68,8 +68,10 @@ Je dormais à Casa Voyage Hostel. L'auberge existe toujours, et on peut encore t
 ## Jour 2 : désert d'Atacama {#jour-2}
 
 ![Un arrêt imprévu pendant la sortie à vélo dans l'Atacama](images/blog/chileExtra.jpg)
+^*Un arrêt imprévu pendant la sortie à vélo dans l'Atacama*
 
 ![The Atacama Desert](images/blog/chile1.jpg)
+^*The Atacama Desert*
 
 Alors, pourquoi pas une journée à vélo ?
 On peut en louer partout, et c'est une façon sympa de découvrir cette région relativement plate !
@@ -232,6 +234,7 @@ Mon vol repartait de Santiago, d'où ce retour dans l'itinéraire.
 ## Jour 13 : Santiago {#jour-13}
 
 ![Santiago](images/blog/chile2.jpg)
+^*Santiago*
 
 > Je n'ai pas vraiment eu le temps de visiter : j'ai marché dans le centre, gravi une colline avec un jardin, et c'est tout.
 

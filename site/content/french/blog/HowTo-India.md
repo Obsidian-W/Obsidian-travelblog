@@ -72,6 +72,7 @@ L’aéroport de Delhi est agréable, facile d’accès et simple à parcourir !
 ---
 
 ![Autres images de l'Inde](images/blog/india5.jpg)
+^*Autres images de l'Inde*
 
 ## Le fossé entre hommes et femmes
 
@@ -165,6 +166,7 @@ Les étudiants sont amusants, mais fais attention : lorsqu’ils sont en groupe,
 ---
 
 ![Autres images de l'Inde](images/blog/india3.jpg)
+^*Autres images de l'Inde*
 
 ## Note sur les trains
 

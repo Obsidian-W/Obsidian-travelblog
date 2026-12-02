@@ -62,6 +62,7 @@ But Hong Kong and Macau do absolutely rise the score! So give it the focus. They
 
 
 ![a library in Shenzhen](images/blog/szlib.jpg)
+^*a library in Shenzhen*
 
 If you arrive in Shenzhen, I'm pretty sure you land in Bao'an.
 So what's the best place to visit on a first day?  
@@ -105,6 +106,7 @@ It's also an area with plenty of accommodation.
 The **train from Shenzhen to Hong Kong** arrives at **Hong Kong West Kowloon**, with departures from **Futian / 福田** and **Shenzhen North / Shenzhenbei / 深圳北**. Tickets are available through [MTR](https://www.highspeed.mtr.com.hk/en/trip-planner.html) or 12306. On the return towards mainland China, both immigration checks take place at West Kowloon before boarding.
 
 ![Central](images/blog/hk-center.jpg)
+^*Central*
 
 
 ### Morning
@@ -134,6 +136,7 @@ If it's not too late, or if you're not tired yet, see **Temple Street** on the w
 
 
 ![Lantau](images/blog/lantau.jpg)
+^*Lantau*
 
 
 ### Morning
@@ -191,6 +194,7 @@ If I were to be stranded one month in HK, I legit would never be bored!
 ## Day 5: Macau
 
 ![Macau](images/blog/macau.jpg)
+^*Macau*
 
 ### Morning
 
@@ -224,6 +228,7 @@ Don't hesitate to add a day to spread it out, I walked more than *20* kilometers
 ## Day 6: Guangzhou
 
 ![Guangzhou](images/blog/guangzhou.jpg)
+^*Guangzhou*
 
 
 ### Morning

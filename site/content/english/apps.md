@@ -6,7 +6,7 @@ translationKey: apps
 draft: false
 by_obsidian:
   - title: "Hoozik"
-    description: "Trouve facilement des musiciens et/ou des groupes de musiques proches de chez toi. Hoozik est l’application qui rend la recherche et la mise en contact plus facile que jamais."
+    description: "Easily find musicians and bands near you. Hoozik makes finding and connecting with them easier than ever."
     note: "Not originally mine, but I maintain it now. The current published version is stuck (so no update yet), the version on my phone is so much better - will update soon"
     icon: "images/apps/hoozik.webp"
     apple: "https://apps.apple.com/fr/app/hoozik/id6446491155"
@@ -18,7 +18,7 @@ by_obsidian:
     android: "https://play.google.com/store/apps/details?id=paris.obisidian.bonvoyage"
 participated:
   - title: "eion"
-    description: "eion, enfin une nouvelle plateforme exclusivement dédiée à l'art, à la culture et aux créateurs. Pas un autre réseau social."
+    description: "eion, finally a new platform dedicated exclusively to art, culture and creators. Not just another social network."
     note: "eion is a wonderful app I worked on it for a whole year, it's with pride that I display this app here."
     icon: "images/apps/eion.webp"
     apple: "https://apps.apple.com/fr/app/eion/id1473610331"

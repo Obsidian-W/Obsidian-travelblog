@@ -22,6 +22,7 @@ draft: true
 ## Jour 1 Sultanahmet {#etape-1}
 
 ![Sainte-Sophie](images/blog/istanbul2.jpg)
+^*Sainte-Sophie*
 
 J'avais une escale de **72 heures** à Istanbul.
 
@@ -36,6 +37,7 @@ L'après-midi, visitez le **palais de Topkapı**, derrière Sainte-Sophie. Les c
 ## Jour 2 Galata {#etape-2}
 
 ![Tour de Galata](images/blog/istanbul3.jpg)
+^*Tour de Galata*
 
 Prenez le T1 pour **Eminönü**, le **bazar aux épices** et la **Mosquée neuve**. Derrière le bazar, les rues commerçantes continuent vers la **mosquée Rüstem Pacha**, connue pour ses carreaux bleus d'İznik.
 

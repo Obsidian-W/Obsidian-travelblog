@@ -14,6 +14,7 @@ draft: false
 ## Injera and how meals work
 
 ![Injera in Ethiopia](https://commons.wikimedia.org/wiki/Special:Redirect/file/Eating%20Injera%2C%20Ethiopia%20%2814683490675%29.jpg)
+^*Injera in Ethiopia*
 
 Most Ethiopian meals are built around **injera**, the sour flatbread that works as plate, starch and utensil. Stews, vegetables and meat are served on top or beside it. Pieces of injera are used to pick up the stews.
 
@@ -83,6 +84,7 @@ I ate street food while exploring **Harar's old town**, and enjoyed the smell of
 ## Coffee and drinks
 
 ![Ethiopian coffee ceremony](https://commons.wikimedia.org/wiki/Special:Redirect/file/Ethiopian%20coffee%20ceremony%20-%20Addis%20Ababa.jpg)
+^*Ethiopian coffee ceremony*
 
 A traditional ceremony takes time: roasting, grinding, brewing in a jebena and serving small cups. You can get coffee pretty much everywhere, even the side of the road
 

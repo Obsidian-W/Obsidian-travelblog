@@ -16,6 +16,7 @@ draft: true
 Operational transport details were checked in August 2026, tried in March 2026.
 
 ![Hong Kong MTR](https://commons.wikimedia.org/wiki/Special:Redirect/file/MTR-train.jpg)
+^*Hong Kong MTR*
 
 ## Main transport logic
 

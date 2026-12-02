@@ -76,6 +76,7 @@ Of course, it's possible to extend that walk over the hills and more of the fore
 Honestly, I used that as a rest day. And I prepared my lunch for the next day, and so should you.
 
 ![The Tongariro Alpine Crossing](images/blog/nz1.jpg)
+^*The Tongariro Alpine Crossing*
 
 The following morning, take a shuttle to the **Tongariro Alpine Crossing**. [Dempsey Buses](https://dempseybuses.co.nz/tongariro-crossing/) runs return transport from Ohakune, listed from **90 NZD (45€)** per adult, dropping you at **Mangatepopo** and collecting you at **Ketetahi**. But the entrance is free in a way, you pay it with the shuttle.
 (So you cross one way, the bus finds you at the other. Convenient.)
@@ -140,6 +141,7 @@ Then, around 5PM I fnally dropped my luggage in Nelson. I had enough daytime lef
 ## Day 7: Abel Tasman
 
 ![The coast in Abel Tasman National Park](images/blog/nz2.jpg)
+^*The coast in Abel Tasman National Park*
 
 I hitchhiked from Nelson to **Abel Tasman**, and finding a lift was difficult, it took me the whole morning to get there.
 If you don't have your own car, you're toast. Or you have to be lucky enough to find a tour, so luck is a factor here, pray Fortuna. Bus do run, but good luck finding them.
@@ -180,6 +182,7 @@ Beware tho, it's quite expensive, not like the free hike.
 ## Days 10 and 11: Queenstown
 
 ![Queenstown and Lake Wakatipu](images/blog/nz3.jpg)
+^*Queenstown and Lake Wakatipu*
 
 The coach from Franz Josef to **Queenstown** takes about **8:30**, through **Haast Pass** and **Wānaka**.
 
@@ -190,6 +193,7 @@ This was a short visit for me, might be for you too, the trip is so long! One of
 Queenstown is a party town more than a hiking town (Wanaka is more hiking friendly, but it was too full, accomodation wise). I did party a bit, not my thing, but it's fun, life is very social around thre.
 
 ![Queenstown from above](images/blog/nz4.jpg)
+^*Queenstown from above*
 
 For a full day hiking, let's go with **Ben Lomond**. From the gondola base on **Brecon Street**, follow the **Tiki Trail**, then climb to the saddle and summit. The summit walk takes **6–8 hours return**. I walked all the way from the base and extended a bit around the area because it was so beautiful, the landscapes, the lakes... It was the prettiest place in the southern island, nothing else came close.
 

@@ -51,6 +51,7 @@ J'ai passé la nuit au Hostal Resto Bar Flor de mi Tierra.
 ## Jour 2 : La Paz {#jour-2}
 
 ![Un marché à La Paz](images/blog/bolivia1.jpg)
+^*Un marché à La Paz*
 
 Les bus pour La Paz partent du terminal de Copacabana. Le trajet dure environ quatre heures, traversée de Tiquina comprise. (Il m'a pris 3:30 d'après mes photos.)
 
@@ -181,6 +182,7 @@ Ils ont des tables de ping-pong. Ça compte. Et un jardin. J'ai adoré.
 ## Jours 7 et 8 : Sucre {#jours-7-8}
 
 ![Le centre de Sucre](images/blog/bolivia3.jpg)
+^*Le centre de Sucre*
 
 Honnêtement, Sucre est belle. Rien que marcher et profiter des bâtiments blancs est un plaisir.
 
@@ -220,6 +222,7 @@ Depuis la place, je suis descendu vers **San Francisco**. Sa terrasse donne sur 
 J'ai terminé à la **Casa Nacional de la Moneda**. Prévoyez du temps pour la visite guidée, ce n'est pas un simple bâtiment à voir de l'extérieur : elle couvre la monnaie coloniale, les machines qui frappaient les pièces, les peintures et l'histoire de l'argent extrait du Cerro Rico. Le circuit central est court sur une carte, mais les rues pavées raides et l'altitude de Potosí le ralentissent.
 
 ![Dans une mine de Potosí](images/blog/bolivia4.jpg)
+^*Dans une mine de Potosí*
 
 Le lendemain, j'ai fait une visite des mines du **Cerro Rico**. Elle a commencé au marché des mineurs, où l'on achète coca, alcool et dynamite pour les mineurs, puis a continué dans la montagne avec les vêtements de protection fournis par l'agence.
 À l'intérieur, le parcours passait par les galeries, les filons de minerai, les zones de travail et les figures d'**El Tío** gardées par les mineurs sous terre.
@@ -254,6 +257,7 @@ Je n'ai pas pris celui-ci, mais il est là pour la commodité (et pour financer 
 ## Jours 12, 13 et 14 : tour d'Uyuni - partie 2 {#jour-12}
 
 ![Incahuasi pendant le tour d'Uyuni](images/blog/bolivia5.jpg)
+^*Incahuasi pendant le tour d'Uyuni*
 
 La journée incluait les **Ojos de Agua Salada**, l'ancien hôtel de sel, les photos en perspective sur le salar et l'**île Incahuasi**.
 Incahuasi, avec ses cactus géants et sa vue sur le salar, est vraiment superbe.
@@ -270,6 +274,7 @@ Les nuits étaient très froides, pas vraiment confortables. Plus on s'enfonce d
 Le lendemain, nous sommes allés plus loin :
 
 ![Une lagune colorée pendant le tour d'Uyuni](images/blog/bolivia6.jpg)
+^*Une lagune colorée pendant le tour d'Uyuni*
 
 L'itinéraire a quitté le salar pour le haut désert de la **réserve Eduardo Avaroa**. Nous nous sommes arrêtés aux lagunes **Cañapa** et **Hedionda**, où les flamants se nourrissent près de la rive, puis avons traversé le **désert de Siloli** jusqu'à l'**Árbol de Piedra**, sculpté par le vent. Le dernier grand arrêt était la **Laguna Colorada** : son eau rouge, ses bords minéraux blancs et son immense population de flamants n'avaient rien à voir avec le salar blanc de la veille.
 

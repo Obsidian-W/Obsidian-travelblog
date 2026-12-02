@@ -15,6 +15,7 @@ Operational transport details were checked in August 2026.
 I traveled in July 2026.
 
 ![Afrosiyob train in Uzbekistan](https://commons.wikimedia.org/wiki/Special:Redirect/file/Afrosyab.jpg)
+^*Afrosiyob train in Uzbekistan*
 
 ## Main transport logic
 

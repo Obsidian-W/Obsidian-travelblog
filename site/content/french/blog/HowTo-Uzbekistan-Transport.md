@@ -14,6 +14,7 @@ draft: true
 Les informations de transport ont été vérifiées en août 2026 lorsqu'elles sont mentionnées.
 
 ![Train Afrosiyob en Ouzbékistan](https://commons.wikimedia.org/wiki/Special:Redirect/file/Afrosyab.jpg)
+^*Train Afrosiyob en Ouzbékistan*
 
 ## Logique générale
 

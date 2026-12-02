@@ -16,6 +16,7 @@ L'Ouzbékistan est le pays d'Asie centrale le plus simple à organiser en train.
 ## 1. Voir le Registan et Samarkand timouride
 
 ![Registan à Samarkand](https://commons.wikimedia.org/wiki/Special:Redirect/file/Registan%20square%20Samarkand.jpg)
+^*Registan à Samarkand*
 
 **Samarkand** est l'étape essentielle. Le noyau utile comprend **Registan**, **Gur-e Amir**, **Bibi-Khanym**, **Shah-i-Zinda**, **Siab Bazaar** et, si le temps le permet, le secteur d'Afrasiab.
 
@@ -26,6 +27,7 @@ Tashkent-Samarkand est le tronçon ferroviaire rapide le plus simple. Réserve t
 ## 2. Marcher lentement dans la vieille ville de Bukhara
 
 ![Minaret Kalyan à Bukhara](https://commons.wikimedia.org/wiki/Special:Redirect/file/Kalyan%20Minaret%20in%20Bukhara.jpg)
+^*Minaret Kalyan à Bukhara*
 
 **Bukhara** est la meilleure ville d'Ouzbékistan pour marcher. Le centre ancien permet de passer entre **Lyabi-Hauz**, **Poi-Kalyan**, coupoles marchandes, médersas, mosquées et ruelles sans transformer chaque monument en transfert.
 
@@ -36,6 +38,7 @@ La gare est à **Kagan**, hors de Bukhara. Il faut donc ajouter un trajet en tax
 ## 3. Dormir dans ou près d'Ichan-Kala à Khiva
 
 ![Ichan-Kala à Khiva](https://commons.wikimedia.org/wiki/Special:Redirect/file/Khiva%20Itchan%20Kala.JPG)
+^*Ichan-Kala à Khiva*
 
 **Khiva** est plus petite que Samarkand et Bukhara, mais **Ichan-Kala** est le centre historique muré le plus lisible du pays. La visite est compacte : portes, minarets, médersas, salles de palais et points de vue au coucher du soleil.
 
@@ -46,6 +49,7 @@ L'accès ferroviaire s'est amélioré, mais vérifie Uzbekistan Railways pour le
 ## 4. Utiliser Tashkent pour le métro, Chorsu et la ville soviéto-moderne
 
 ![Métro de Tashkent](https://commons.wikimedia.org/wiki/Special:Redirect/file/Tashkent%20Metro%2C%20Kosmonavtlar%20Station.jpeg)
+^*Métro de Tashkent*
 
 **Tashkent** n'est pas seulement une correspondance. Une bonne journée combine métro, **Chorsu Bazaar**, Khast-Imam, avenues soviéto-modernes et un musée si tu as le temps.
 
@@ -56,6 +60,7 @@ Tashkent est aussi l'endroit où régler carte SIM, espèces, billets de train e
 ## 5. Aller à Nukus pour le Savitsky Museum
 
 ![Collection du Savitsky Museum à Nukus](https://commons.wikimedia.org/wiki/Special:Redirect/file/S%C3%B3zana%2C%20wall%20embroidery%2C%201970%E2%80%9380.jpg)
+^*Collection du Savitsky Museum à Nukus*
 
 **Nukus** n'est pas dans tous les premiers voyages, mais c'est la meilleure raison de prolonger au-delà de la ligne Samarkand-Bukhara-Khiva. Le **Savitsky Museum** est l'intérêt principal, avec ses collections d'avant-garde russe et karakalpake loin de l'architecture de la Route de la Soie.
 

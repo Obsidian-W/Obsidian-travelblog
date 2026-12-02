@@ -25,6 +25,7 @@ J'ai réservé [exactement ce circuit Lhassa–Katmandou avec TibetVista](https:
 Les informations de transport et de permis ont été vérifiées en août 2026 lorsqu'elles sont mentionnées.
 
 ![Gare de Lhassa](https://commons.wikimedia.org/wiki/Special:Redirect/file/Lhasa%20train%20station.JPG)
+^*Gare de Lhassa*
 
 ## La règle qui décide de tout
 

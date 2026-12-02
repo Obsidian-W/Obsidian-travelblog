@@ -32,6 +32,7 @@ Some links below are **affiliate links**. I may earn a commission if you book th
 ## Day 1: Old Town
 
 ![The Powder Tower and Municipal House](images/blog/prague1.jpg)
+^*The Powder Tower and Municipal House*
 
 Start at the **Powder Tower** and Municipal House, then follow Celetná to **Old Town Square**. Visit the Old Town Hall and its tower before walking north into Josefov.
 
@@ -42,6 +43,7 @@ Continue towards **Klementinum** and **Charles Bridge**, cross to Kampa and retu
 ## Day 2: Prague Castle
 
 ![Prague from above](images/blog/prague2.jpg)
+^*Prague from above*
 
 Take tram 22 to **Pražský hrad** and enter the castle through the Second Courtyard. The main visitor circuit covers **St Vitus Cathedral**, the **Old Royal Palace**, **St George's Basilica** and **Golden Lane**. In the cathedral, look for the stained-glass windows and the decorated **St Wenceslas Chapel**. The Old Royal Palace contains **Vladislav Hall**, with its ribbed vaulting; Golden Lane is a row of small houses inside the fortifications. In September, the historical buildings are open from 09:00 to 17:00; Sunday entry to the cathedral begins at noon.
 
@@ -52,6 +54,7 @@ Leave through the eastern gate, pass the old castle steps and walk down through 
 ## Day 3: Troja
 
 ![Troja Chateau](images/blog/prague3.jpg)
+^*Troja Chateau*
 
 Take Metro C to **Nádraží Holešovice**, then bus 112 or 234 to **Zoo Praha–Troja**. Troja Chateau is beside the bus stop. The exterior staircase is covered in sculptures; inside, the large painted hall and ceiling depict the Habsburg dynasty. The rooms and formal garden take about **1:30**.
 

@@ -99,6 +99,7 @@ Après un détour interminable et une piste défoncée, j’ai enfin atteint **l
 On a visité le site de nuit pour profiter des flammes et du ciel étoilé.
 
 ![Darvaza et moi](images/blog/turkmenistan3.jpg)
+^*Darvaza et moi*
 
 Sympa, non ?
 
@@ -107,6 +108,7 @@ Sympa, non ?
 ## Jour 2 : Darvaza {#jour-2}
 
 ![Darvaza](images/blog/turkmenistan4.jpg)
+^*Darvaza*
 
 > Ce jour se mélange un peu avec le précédent, désolé 😅
 
@@ -135,6 +137,7 @@ Juste profité de la ville, à ma manière.
 ## Jour 3 : Achgabat {#jour-3}
 
 ![Achgabat de nuit](images/blog/turkmenistan.jpg)
+^*Achgabat de nuit*
 
 Selon ton circuit, tu auras peut-être plus de temps pour explorer la capitale.  
 Je te le conseille vivement.

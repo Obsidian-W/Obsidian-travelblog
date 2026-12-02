@@ -30,6 +30,7 @@ Pour un repas rapide, évite les restaurants avec une énorme carte multilingue 
 ## Médina de Fès et restaurants traditionnels
 
 ![Ghriba](https://commons.wikimedia.org/wiki/Special:Redirect/file/Ghoriyba%20aux%20amandes.jpg)
+^*Ghriba*
 
 Fès est l'étape la plus intéressante pour les pâtisseries, les produits conservés et les plats cuisinés plus classiques.
 

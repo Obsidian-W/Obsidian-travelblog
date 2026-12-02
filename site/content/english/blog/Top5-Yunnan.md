@@ -16,6 +16,7 @@ Yunnan's climate, food and culture change as the railway moves north. These five
 ## 1. Visit the Stone Forest at Shilin
 
 ![Stone Forest near Kunming](https://commons.wikimedia.org/wiki/Special:Redirect/file/Shilin%20stone%20forest.jpg)
+^*Stone Forest near Kunming*
 
 Shilin is a large field of limestone pillars crossed by walking paths. The main loop receives most tour groups, while the outer paths are generally quieter. Admission is expensive for a day trip, so allow enough time to explore beyond the busiest section.
 
@@ -26,6 +27,7 @@ Combining Shilin with a same-day train to Dali creates a long, rigid schedule. K
 ## 2. Use Dali for Lake Erhai and Bai villages
 
 ![Lake Erhai near Dali](https://commons.wikimedia.org/wiki/Special:Redirect/file/Erhai%20Lake%20Dali%2016.JPG)
+^*Lake Erhai near Dali*
 
 Dali Old Town is pleasant and full of cafes, but the surrounding area deserves time as well. Travel around Erhai toward Xizhou for Bai houses and street food, with views of the lake and Cangshan in clear weather.
 
@@ -36,6 +38,7 @@ Kunming to Dali is now straightforward by train. Check 12306 for the live timeta
 ## 3. Compare Lijiang Old Town with Baisha and Shuhe
 
 ![Lijiang Old Town](https://commons.wikimedia.org/wiki/Special:Redirect/file/Lijiang%20Old%20Town.jpg)
+^*Lijiang Old Town*
 
 Lijiang is beautiful and heavily commercial. Visit early, then continue to Baisha or Shuhe for quieter canals, wooden houses and fewer tour groups.
 
@@ -46,6 +49,7 @@ The old town is better early in the morning or after the tour groups thin out. B
 ## 4. Hike the Tiger Leaping Gorge high trail
 
 ![Tiger Leaping Gorge](https://commons.wikimedia.org/wiki/Special:Redirect/file/Tiger-leaping-gorge.jpg)
+^*Tiger Leaping Gorge*
 
 The Tiger Leaping Gorge high trail runs through steep switchbacks and guesthouse stops above the river. A one-day viewpoint visit only covers a small part of the area, while the usual hike includes a night in the gorge.
 
@@ -56,6 +60,7 @@ Check local conditions before committing. Rain, landslides, road works and guest
 ## 5. Continue to Shangri-La for Tibetan northwest Yunnan
 
 ![Songzanlin Monastery near Shangri-La](https://commons.wikimedia.org/wiki/Special:Redirect/file/Gandan%20Sumtseling%20Monastery.jpg)
+^*Songzanlin Monastery near Shangri-La*
 
 Shangri-La is colder and higher than the other stops in this route and has a strong Tibetan cultural presence. Dukezong was partly rebuilt after a fire, while Songzanlin stands above the lake outside town. The altitude can make its stairs tiring.
 

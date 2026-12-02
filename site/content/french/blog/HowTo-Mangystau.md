@@ -74,6 +74,7 @@ Nous avons aussi croisé deux fois des touristes russes perdus. Certains travers
 ---
 
 ![Photo du guide](images/blog/redmaya.jpg)
+^*Photo du guide*
 
 ## Paysages & Balades
 

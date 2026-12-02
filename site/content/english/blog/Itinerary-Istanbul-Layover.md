@@ -30,6 +30,7 @@ Some links below are **affiliate links**. I may earn a commission if you book th
 ## Day 1: Sultanahmet
 
 ![Hagia Sophia](images/blog/istanbul2.jpg)
+^*Hagia Sophia*
 
 I had a 72-hour layover in Istanbul.
 
@@ -46,6 +47,7 @@ Spend the afternoon at **Topkapı Palace**, behind Hagia Sophia. The courtyards 
 ## Day 2: Galata
 
 ![Galata Tower](images/blog/istanbul3.jpg)
+^*Galata Tower*
 
 Take the T1 tram to **Eminönü** for the **Spice Bazaar** and **New Mosque**. The shops continue into the streets behind the bazaar, towards **Rüstem Pasha Mosque**, known for its blue İznik tiles.
 

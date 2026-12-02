@@ -46,6 +46,7 @@ Zanzibar : je ne suis pas amateur de plage, mais celles-ci sont sublimes ! Priso
 # Itinéraire rapide
 
 ![Rêverie à Zanzibar](images/blog/zanzibar.jpg)
+^*Rêverie à Zanzibar*
 
 ## 🇹🇿 TANZANIE
 
@@ -100,6 +101,7 @@ Bienvenue en Afrique d’ailleurs.
 ## Jour 2 – Safari à Tarangire {#jour-2}
 
 ![Tarangire](images/blog/tanzania.jpg)
+^*Tarangire*
 
 J'avais réservé avec l'agence liée à **Arusha Backpackers**, dont j'ai oublié le nom. Bessa, un Tunisien propriétaire de la première auberge de Tunis, m'a aidé à négocier. C'est toujours mieux avec un ami.
 
@@ -116,6 +118,7 @@ Si t’as de la chance, tu vois déjà le *Big Five* dès le premier jour.
 ## Jour 3 – Safari à Ngorongoro {#jour-3}
 
 ![Ngorongoro](images/blog/tanzania2.jpg)
+^*Ngorongoro*
 
 Réveil avant le lever du soleil, descente dans le cratère.  
 Le brouillard était épais, la visibilité quasi nulle, mais les animaux étaient partout.  
@@ -168,6 +171,7 @@ J'ai dormi dans une nouvelle auberge au bord de la route, un peu au-dessus de la
 ## Jour 8 – Lushoto {#jour-8}
 
 ![Lushoto](images/blog/lushoto.jpg)
+^*Lushoto*
 
 Randonnée jusqu’au **Irente Viewpoint** : superbes vues, gamins rieurs, sentiers paisibles.  
 Toujours en convalescence mentale à ce moment du voyage.

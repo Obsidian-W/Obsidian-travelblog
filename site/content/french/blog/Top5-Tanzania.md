@@ -16,6 +16,7 @@ Cette sélection couvre la faune, l'histoire de la côte swahilie, les contrefor
 ## 1. Choisir une vraie route de safari dans le nord
 
 ![Gnous dans le parc national du Serengeti](https://commons.wikimedia.org/wiki/Special:Redirect/file/Wildebeest%20at%20Serengeti%20National%20Park%20in%20Tanzania.jpg)
+^*Gnous dans le parc national du Serengeti*
 
 Les parcs du nord sont l'option faune la plus solide pour un premier voyage en Tanzanie parce que plusieurs grandes zones de safari restent accessibles depuis Arusha. **Tarangire** sert pour les éléphants et les baobabs, **Lake Manyara** pour une journée de parc plus courte, **Ngorongoro Crater** pour une forte densité d'animaux dans une zone compacte, et **Serengeti** pour les grandes plaines.
 
@@ -28,6 +29,7 @@ La saison sèche est plus simple pour les pistes et l'observation, mais elle est
 ## 2. Marcher dans Stone Town avant les plages
 
 ![Stone Town, Zanzibar](https://commons.wikimedia.org/wiki/Special:Redirect/file/Zanzibar%20StoneTown.png)
+^*Stone Town, Zanzibar*
 
 Stone Town est le centre historique de Zanzibar et l'étape culturelle la plus utile de l'île. Les ruelles, le front de mer, Darajani market, le secteur du vieux fort et les rues aux portes sculptées se comprennent à pied, mais la chaleur et la circulation imposent un rythme lent.
 
@@ -38,6 +40,7 @@ Le ferry depuis Dar es Salaam est utile quand la mer et l'horaire conviennent. L
 ## 3. Faire une marche aux contreforts du Kilimandjaro
 
 ![Materuni Falls près de Moshi](https://commons.wikimedia.org/wiki/Special:Redirect/file/Materuni%20Falls%201.jpg)
+^*Materuni Falls près de Moshi*
 
 Les contreforts du Kilimandjaro conviennent aux voyageurs qui veulent voir le secteur sans s'engager dans l'ascension. Balades à la journée, visites de café, Materuni Falls et randonnées basses peuvent occuper un ou deux jours. L'ascension complète du Kilimandjaro est une expédition à part, avec permis, guides, porteurs et plusieurs jours en altitude.
 
@@ -48,6 +51,7 @@ La météo compte. Le sommet est souvent caché par les nuages, surtout plus tar
 ## 4. Randonner dans les monts Usambara
 
 ![Usambara Mountains](https://commons.wikimedia.org/wiki/Special:Redirect/file/Usambara%20Mountains%2C%20Tanzania.jpg)
+^*Usambara Mountains*
 
 Les **Usambara Mountains**, surtout autour de **Lushoto**, sont la pause randonnée la plus utile à petit budget. L'intérêt est simple : points de vue, villages, plantations et air plus frais. C'est moins cher qu'un safari et cela donne un autre rythme au voyage après plusieurs longues journées de route.
 
@@ -58,6 +62,7 @@ L'accès se fait par la route. Bus et minibus desservent la région, mais les ho
 ## 5. Faire l'effort d'aller à Kilwa Kisiwani
 
 ![Ruines de Kilwa Kisiwani](https://commons.wikimedia.org/wiki/Special:Redirect/file/Great%20mosque%20large%20prayer%20hall.jpg)
+^*Ruines de Kilwa Kisiwani*
 
 **Kilwa Kisiwani** et **Songo Mnara** sont des ruines de la côte swahilie classées par l'UNESCO, au sud de Dar es Salaam. Ce n'est pas une étape rapide, et c'est précisément pour cela qu'elle reste à part : moins de voyageurs y vont parce que la route et le bateau demandent de l'organisation.
 

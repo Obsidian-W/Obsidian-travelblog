@@ -206,6 +206,7 @@ Otherwise, there is nothing to see on the road, it's essentially a wasted day.
 ## Day 9 Lalibela
 
 ![Lalibela](images/blog/eth4.jpg)
+^*Lalibela*
 
 The fabled **rock-hewn churches** of Lalibela, twelve monolithic masterpieces carved directly into the mountain.  
 

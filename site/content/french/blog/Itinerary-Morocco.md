@@ -182,6 +182,7 @@ Chellah a été le principal point fort : de jolies ruines, des jardins, de vieu
 ## Jour 7 : Meknès et ses environs {#jour-7}
 
 ![Moulay Idriss](images/blog/morocco4.jpg)
+^*Moulay Idriss*
 
 Peu de gens vont jusqu'à Meknès ou y restent une nuit. Beaucoup d'excursions sont des visites à la journée faites à la va-vite.
 Je dirais que c'est une erreur ?
@@ -223,6 +224,7 @@ Pour éviter ces correspondances en transports publics, [cette excursion depuis 
 Le lendemain, j'ai visité **Bab Mansour**, me suis promené dans le centre de Meknès, puis j'ai pris le train pour **Fès**, ce qui ne prend qu'environ 40 minutes.
 
 ![Barbary macaques](images/blog/morocco5.jpg)
+^*Barbary macaques*
 
 Fès est probablement la ville la plus ennuyeuse du voyage. La médina est immense, bondée et il est extrêmement facile de s'y perdre, avec plein de personnages peu recommandables qui essaient de vous arnaquer. Astaghfullah.
 C'est impressionnant, mais ce n'est pas mon genre. 
@@ -258,6 +260,7 @@ Le meilleur tajine que j'ai mangé. Vraiment.
 ## Jour 10 : De Fès à Chefchaouen {#jour-10}
 
 ![Barbary macaques](images/blog/morocco6.jpg)
+^*Barbary macaques*
 
 J'ai pris un bus tôt le matin pour **Chefchaouen**. Le trajet a duré environ 5 heures.
 

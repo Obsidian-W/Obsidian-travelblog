@@ -58,6 +58,7 @@ They are my first recommendation. If they are unavailable, [this three-day Mangy
 ## Day 2 Torysh & Sherkala
 
 ![Trip](images/blog/mangystau3.jpg)
+^*Trip*
 
 We left Aktau early in a 4x4, passing the apartment blocks and oil wells on the edge of town. The steppe was surprisingly green after the rain, with camels, dromedaries, horses and goats roaming around.
 
@@ -70,6 +71,7 @@ Next came **Sherkala**, the large isolated mountain, with remains of a medieval 
 ## Day 3 Bozjyra Plateau
 
 ![Trip](images/blog/mangystau.jpg)
+^*Trip*
 
 We packed the tents and drove across the **Ustyurt Plateau**, passing desert villages and an oil town on the way to **Bozjyra**.
 
@@ -84,6 +86,7 @@ Later, rain and wind forced us to move the camp to a more sheltered spot beside 
 ## Day 4 Tiramisu Canyon & Boktu
 
 ![Trip](images/blog/mangystau2.jpg)
+^*Trip*
 
 At **Tiramisu Canyon**, the white and brown layers run across the cliffs. There were plenty of fossils here too. We then made a detour to **Boktu Mountain**, with mirages appearing over the hot desert.
 
@@ -94,6 +97,7 @@ After the visits, the tour returned to **Aktau** late in the day.
 ## Day 5 Arrival in Astana
 
 ![Trip](images/blog/astana.jpg)
+^*Trip*
 
 I took an early morning flight to **Astana**. The train would have been far too long!
 
@@ -118,6 +122,7 @@ For the Grand Mosque, **bus 12** is among the routes listed by [Visit Astana](ht
 ## Day 7 Aqmola & Alzhir
 
 ![Trip](images/blog/aqmola.jpg)
+^*Trip*
 
 I used Yandex to find the needed bus and made my way to Aqmola, it took around one hour.
 
@@ -134,6 +139,7 @@ Tickets are sold by [Kazakhstan Railways](https://bilet.railways.kz/).
 ## Day 8 Almaty City
 
 ![Trip](images/blog/almaty.jpg)
+^*Trip*
 
 Arrival in **Almaty**, a historical city that did not preserve its history.
 
@@ -152,6 +158,7 @@ It's a really nice city to spend some time in and to base yourself for hikes.
 ## Day 9 Big Almaty Lake
 
 ![Trip](images/blog/almaty2.jpg)
+^*Trip*
 
 I went to hike to **Big Almaty Lake** with a friend, starting a bit late due to delays.
 
@@ -166,6 +173,7 @@ At sunset, the scenery was spectacular, at least and at last, a good thing.
 ## Day 10 Canyons and Lakes
 
 ![Trip](images/blog/almaty3.jpg)
+^*Trip*
 
 Book one of the numerous tours from Almaty for **Kolsai**, **Kaindy** and **Charyn Canyon**.
 

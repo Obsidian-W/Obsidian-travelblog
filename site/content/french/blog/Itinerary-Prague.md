@@ -20,6 +20,7 @@ draft: true
 ## Jour 1 Vieille Ville {#jour-1}
 
 ![Tour Poudrière et Maison municipale](images/blog/prague1.jpg)
+^*Tour Poudrière et Maison municipale*
 
 Commencez à la **tour Poudrière** et à la Maison municipale, puis suivez Celetná jusqu’à **Old Town Square**. Visitez l’ancien hôtel de ville et sa tour avant de marcher vers Josefov.
 
@@ -30,6 +31,7 @@ Continuez par le Klementinum jusqu’au **pont Charles**, traversez vers Kampa, 
 ## Jour 2 Château de Prague {#jour-2}
 
 ![Prague vue d’en haut](images/blog/prague2.jpg)
+^*Prague vue d’en haut*
 
 Prenez le tram 22 jusqu’à **Pražský hrad** et entrez dans le château par la deuxième cour. Le circuit principal couvre **la cathédrale Saint-Guy**, l’ancien palais royal, la basilique Saint-Georges et la ruelle d’Or. En septembre, les bâtiments historiques ouvrent de 09:00 à 17:00 ; le dimanche, l’entrée dans la cathédrale commence à midi. [Le château de Prague publie les horaires saisonniers](https://www.hrad.cz/en/prague-castle-for-visitors/opening-hours).
 
@@ -38,6 +40,7 @@ Sortez par la porte est, passez les anciens escaliers du château et descendez p
 ## Jour 3 Troja {#jour-3}
 
 ![Château de Troja](images/blog/prague3.jpg)
+^*Château de Troja*
 
 Prenez le métro C jusqu’à **Nádraží Holešovice**, puis le bus 112 ou 234 vers **Zoo Praha-Troja**. Le château de Troja est à côté de l’arrêt. L’escalier peint, les salles principales et le jardin formel prennent environ 90 minutes.
 

@@ -14,6 +14,7 @@ draft: true
 Les informations de transport ont été vérifiées en août 2026 lorsqu'elles sont mentionnées.
 
 ![Gare de Kunming South](https://commons.wikimedia.org/wiki/Special:Redirect/file/Kunming%20South%20Railway%20Station.jpg)
+^*Gare de Kunming South*
 
 ## Logique générale
 

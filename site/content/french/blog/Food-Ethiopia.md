@@ -14,6 +14,7 @@ draft: true
 ## Injera et fonctionnement du repas
 
 ![Injera en Éthiopie](https://commons.wikimedia.org/wiki/Special:Redirect/file/Eating%20Injera%2C%20Ethiopia%20%2814683490675%29.jpg)
+^*Injera en Éthiopie*
 
 La plupart des repas éthiopiens tournent autour de **l'injera**, la galette acidulée qui sert à la fois d'assiette, de féculent et de couvert. Les ragoûts, légumes et viandes sont servis dessus ou à côté. On arrache un morceau d'injera avec la main droite pour attraper la nourriture.
 
@@ -70,6 +71,7 @@ Le **tej** est un hydromel éthiopien. Je n'en bois pas : je suis sikh et ne con
 ## Café et boissons
 
 ![Cérémonie du café éthiopien](https://commons.wikimedia.org/wiki/Special:Redirect/file/Ethiopian%20coffee%20ceremony%20-%20Addis%20Ababa.jpg)
+^*Cérémonie du café éthiopien*
 
 Une cérémonie du café comprend la torréfaction, la mouture et la préparation dans une **jebena**, puis le service en petites tasses.
 

@@ -108,6 +108,7 @@ They are my first recommendation. If they are unavailable, [this three-day Mangy
 ## Day 2 Torysh & Sherkala
 
 ![Trip](images/blog/mangystau3.jpg)
+^*Trip*
 
 We left Aktau early in a 4x4, passing the apartment blocks and oil wells on the edge of town. The steppe was surprisingly green after the rain, with camels, dromedaries, horses and goats roaming around.
 
@@ -120,6 +121,7 @@ Next came **Sherkala**, the large isolated mountain, with remains of a medieval 
 ## Day 3 Bozjyra Plateau
 
 ![Trip](images/blog/mangystau.jpg)
+^*Trip*
 
 We packed the tents and drove across the **Ustyurt Plateau**, passing desert villages and an oil town on the way to **Bozjyra**.
 
@@ -134,6 +136,7 @@ Later, rain and wind forced us to move the camp to a more sheltered spot beside 
 ## Day 4 Tiramisu Canyon & Boktu
 
 ![Trip](images/blog/mangystau2.jpg)
+^*Trip*
 
 At **Tiramisu Canyon**, the white and brown layers run across the cliffs. There were plenty of fossils here too. We then made a detour to **Boktu Mountain**, with mirages appearing over the hot desert.
 
@@ -144,6 +147,7 @@ After the visits, the tour returned to **Aktau** late in the day.
 ## Days 5 and 6 Astana
 
 ![Trip](images/blog/astana.jpg)
+^*Trip*
 
 I took an early morning flight to **Astana**. The train would have been far too long!
 
@@ -164,6 +168,7 @@ For the Grand Mosque, **bus 12** is among the routes listed by [Visit Astana](ht
 ## Day 7 Aqmola & Alzhir
 
 ![Trip](images/blog/aqmola.jpg)
+^*Trip*
 
 I used Yandex to find the needed bus and made my way to Aqmola, it took around one hour.
 
@@ -180,6 +185,7 @@ Tickets are sold by [Kazakhstan Railways](https://bilet.railways.kz/).
 ## Day 8 Almaty City
 
 ![Trip](images/blog/almaty.jpg)
+^*Trip*
 
 Arrival in **Almaty**, a historical city that did not preserve its history.
 
@@ -198,6 +204,7 @@ It's a really nice city to spend some time in and to base yourself for hikes.
 ## Day 9 Big Almaty Lake
 
 ![Trip](images/blog/almaty2.jpg)
+^*Trip*
 
 I went to hike to **Big Almaty Lake** with a friend, starting a bit late due to delays.
 
@@ -212,6 +219,7 @@ At sunset, the scenery was spectacular, at least and at last, a good thing.
 ## Day 10 Canyons and Lakes
 
 ![Trip](images/blog/almaty3.jpg)
+^*Trip*
 
 Book one of the numerous tours from Almaty for **Kolsai**, **Kaindy** and **Charyn Canyon**.
 
@@ -250,6 +258,7 @@ The ride took about **five hours**, including the border crossing. There were de
 ## Day 13 Bishkek
 
 ![Trip](images/blog/bishkek.jpg)
+^*Trip*
 
 Bishkek is flat, wide, and rather uninspiring. The small centre was still under construction in parts.
 
@@ -272,6 +281,7 @@ I found the bus on Yandex. **Bus 1** serves the park; its city route now runs al
 ## Days 15 to 17 Song-Kul
 
 ![Trip](images/blog/songkul1.jpg)
+^*Trip*
 
 Three days at **Song-Kul**, on horseback, sleeping in yurts.
 
@@ -294,6 +304,7 @@ My trek was booked separately. [this three-day Song-Kul trip with a yurt stay an
 ## Day 18 Karakol
 
 ![Trip](images/blog/karakol.jpg)
+^*Trip*
 
 **Karakol** sits between **Lake Issyk-Kul** and the Tian Shan mountains.
 
@@ -308,6 +319,7 @@ The cafés had plenty of Russian and European visitors. There are also beaches o
 ## Day 19 Jeti-Ögüz
 
 ![Trip](images/blog/karakol2.jpg)
+^*Trip*
 
 On a Sunday, begin at Karakol's **animal market**. Cows, horses and sheep are brought in and traded there.
 
@@ -361,6 +373,7 @@ I arrived the following morning.
 ## Day 22 Osh & Pamir Highway Start
 
 ![Trip](images/blog/pamir1.jpg)
+^*Trip*
 
 **Osh** felt more Uzbek than Bishkek or Karakol, but surprisingly modern: bubble tea, ice cream, pizza and bars. Parts of the city were under reconstruction.
 
@@ -387,6 +400,7 @@ Honestly, one of Kyrgyzstan's prettiest area.
 ## Day 25 Karakul Lake
 
 ![Trip](images/blog/pamir2.jpg)
+^*Trip*
 
 After a morning drive from Peak Lenin, we reached the border then went on to **Karakul Lake**, at around [**3 900 m**](https://mfa.tj/en/berlin/view/9082/karakul-lake).
 
@@ -414,6 +428,7 @@ Locals invited us to join a football game. We also tried **yak-milk ice cream**,
 ## Day 27 Langar & Wakhan Valley
 
 ![Trip](images/blog/pamir3.jpg)
+^*Trip*
 
 We left **Alichur** for **Langar**, near the Afghan border.
 
@@ -428,6 +443,7 @@ Our guesthouse in Langar had hot water and electricity, which had been rare duri
 ## Day 28 Yamchun Fortress
 
 ![Trip](images/blog/pamir4.jpg)
+^*Trip*
 
 The drive towards **Khorog** included **Yamchun Fortress**, the ruins above the Wakhan Valley. From the walls you can see across the valley and towards Afghanistan.
 
@@ -456,6 +472,7 @@ A bit boring.
 ## Day 30 Dushanbe
 
 ![Trip](images/blog/pamir5.jpg)
+^*Trip*
 
 The final drive to **Dushanbe** included short stops at a viewpoint over Afghanistan, **Hulbuk Fortress** and its small museum, then **Nurek Reservoir**.
 
@@ -473,6 +490,7 @@ Perhaps it's better on a motorbike, like many do. I guess it's part of the appea
 ## Days 31 and 32 Panjakent and the Seven Lakes
 
 ![Trip](images/blog/penjakent.jpg)
+^*Trip*
 
 From **Dushanbe**, continue to **Panjakent**, near the Uzbek border. The road journey takes roughly **4–5 hours** by car.
 
@@ -490,6 +508,7 @@ I mostly followed other people here before heading to Khujand.
 ## Days 33 and 34 Khujand
 
 ![Trip](images/blog/khujand.jpg)
+^*Trip*
 
 I took a shared taxi from **Panjakent to Khujand**, around **four hours**.
 
@@ -507,6 +526,7 @@ as a hill overlooking the city.
 ## Days 35 and 36 Tashkent
 
 ![Trip](images/blog/tashkent.jpg)
+^*Trip*
 
 The crossing from **Khujand** involved long queues in the sun on the Tajik side and a single building for passport control. The Uzbek side was faster. Then came a crowded marshrutka and several detours through the suburbs before reaching **Tashkent**.
 
@@ -523,6 +543,7 @@ Above ground, there are Soviet mosaics and large concrete buildings along the bo
 ## Days 37 and 38 Samarkand
 
 ![Trip](images/blog/samarkand.jpg)
+^*Trip*
 
 The morning bus from **Tashkent** reached **Samarkand** by early afternoon. Buses leave from **Tashkent Avtovokzal**, beside **Olmazor metro station** on Bunyodkor Avenue; the journey is roughly **4–5 hours**.
 
@@ -543,6 +564,7 @@ For **Samarkand–Bukhara**, daytime trains take roughly **1:30–3 hours**, dep
 ## Days 39 and 40 Bukhara
 
 ![Trip](images/blog/bukhara.jpg)
+^*Trip*
 
 Bukhara has narrow lanes, sand-coloured walls and courtyards between the mosques and madrassas.
 
@@ -561,6 +583,7 @@ Continue to **Khiva by train** from Kagan. Depending on the service, the journey
 ## Days 41 and 42 Khiva
 
 ![Trip](images/blog/khiva.jpg)
+^*Trip*
 
 The train crossed the steppe to **Khiva**. Inside the walls of **Ichan Kala**, the streets run between mud-brick houses, madrassas and tiled minarets.
 
@@ -577,6 +600,7 @@ From the rooftops and city walls, you can see over the houses to the minarets.
 ## Days 43 and 44 Nukus & Karakalpakstan
 
 ![Trip](images/blog/karakalpakstan.jpg)
+^*Trip*
 
 From **Khiva**, the drive north to **Nukus** takes roughly **3–4 hours**, about **200 km**.
 
@@ -639,12 +663,14 @@ We visited at night to see the beautiful flames and the stars.
 See the pictures:
 
 ![Darvaza and I](images/blog/turkmenistan3.jpg)
+^*Darvaza and I*
 
 Nice isn't it?
 
 ## Day 46 Darvaza
 
 ![Darvaza](images/blog/turkmenistan4.jpg)
+^*Darvaza*
 
 > This is a bit mixed with the previous day, sorry.
 
@@ -669,6 +695,7 @@ how many hands, said hi to everyone and well... just enjoyed the city by myself
 ## Day 47 Ashgabat
 
 ![Night in Ashgabat](images/blog/turkmenistan.jpg)
+^*Night in Ashgabat*
 
 Depending on you tour, you may have more time to have an in depth visit of Ashgabat.
 I think it's worth it.

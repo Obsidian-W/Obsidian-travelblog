@@ -64,6 +64,7 @@ Si tu préfères verrouiller le voyage à l'avance, fais-le ; les liens ci-dessu
 ## Est-ce qu'un safari vaut le coup ?
 
 ![Ngorongoro](images/blog/tanzania2.jpg)
+^*Ngorongoro*
 
 Clairement. Même sur un safari à petit budget, tu verras les **mêmes lions, éléphants, girafes et savanes infinies** que ceux qui ont payé dix fois plus.  
 La seule différence : eux boivent du vin dans un lodge, toi tu dors sous la tente.  

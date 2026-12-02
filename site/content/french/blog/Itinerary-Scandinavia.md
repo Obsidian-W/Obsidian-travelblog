@@ -29,6 +29,7 @@ draft: true
 ## Jour 1 Stockholm {#etape-1}
 
 ![Stockholm](images/blog/sweden1.jpg)
+^*Stockholm*
 
 Commencez à **Gamla Stan**, autour de Stortorget, du palais royal et de la cathédrale. Traversez vers Riddarholmen, longez l'eau jusqu'à l'hôtel de ville et revenez par Norrmalm. Le **métro Gamla stan** est à l'ouest de l'île. À **Stortorget**, les maisons de marchands colorées font face au musée Nobel ; les ruelles continuent au sud vers **Mårten Trotzigs gränd**.
 
@@ -47,6 +48,7 @@ Le **Musée nordique**, voisin, présente la vie quotidienne et les traditions s
 ## Jour 4 Uppsala {#etape-4}
 
 ![Uppsala](images/blog/sweden2.jpg)
+^*Uppsala*
 
 Train régional depuis Stockholm Central vers **Uppsala**. De la gare, marchez à la **cathédrale**, puis au **Gustavianum** et aux bâtiments universitaires. Continuez vers la colline du château et le jardin botanique. **Gamla Uppsala**, ses tumulus royaux et son musée sont hors du centre : prévoyez un bus local distinct. Revenez au centre avant le train pour Örebro.
 
@@ -57,6 +59,7 @@ Promenez-vous autour du **château d'Örebro**, sur une île du **Svartån**. Su
 ## Jour 6 Göteborg {#etape-6}
 
 ![Göteborg](images/blog/sweden3.jpg)
+^*Göteborg*
 
 Depuis la gare centrale, longez les canaux vers le musée de la ville et les vieilles rues de Kronhuset. Continuez dans **Haga** et montez à **Skansen Kronan**, puis rentrez en tramway. La montée part au-dessus de Haga : la tour de pierre domine maisons en bois, toits et port.
 
@@ -71,12 +74,15 @@ Train direct vers **Malmö**. Depuis la gare, passez par Stortorget et Lilla Tor
 ## Jour 9 Copenhague {#etape-9}
 
 ![Château de Rosenborg](images/blog/denmark1.jpg)
+^*Château de Rosenborg*
 
 Commencez au **château de Rosenborg**, avec appartements royaux et trésor, dont les joyaux de la Couronne. Traversez le **jardin du Roi** vers l'**église Frédéric** et **Amalienborg**, dont les quatre palais entourent une place octogonale. Longez le port jusqu'à **Nyhavn** puis traversez vers **Christianshavn** pour la soirée.
 
 ## Jour 10 Copenhague {#etape-10}
 
 ![Centre de Copenhague](images/blog/denmark2.jpg)
+^*Centre de Copenhague*
 ![Copenhague vue d'en haut](images/blog/denmark3.jpg)
+^*Copenhague vue d'en haut*
 
 Visitez **Christiansborg**, sur **Slotsholmen**. Les salles de réception comprennent la **Grande Salle**, avec ses tapisseries d'histoire danoise ; sous le palais subsistent les ruines des bâtiments précédents. Longez les canaux et le site de l'ancienne Bourse, puis continuez vers le Musée national et la place de l'Hôtel-de-Ville avant le départ.

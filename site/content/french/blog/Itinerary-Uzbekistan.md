@@ -33,6 +33,7 @@ Un rêve pour les amateurs d'architecture, et de plov ! Mon seul regret est le m
 ## Jour 1 Arrivée à Tachkent {#jour-1}
 
 ![Tachkent](images/blog/tashkent.jpg)
+^*Tachkent*
 
 Depuis **Khujand**, longues files au soleil côté tadjik et un seul bâtiment pour les passeports. Le côté ouzbek a été plus rapide, puis marchroutka bondée et détours en banlieue avant **Tachkent**.
 
@@ -49,6 +50,7 @@ En surface, mosaïques soviétiques et grands bâtiments de béton bordent les b
 ## Jour 3 Tachkent à Samarcande {#jour-3}
 
 ![Samarcande](images/blog/samarkand.jpg)
+^*Samarcande*
 
 Le bus matinal m'a déposé à **Samarcande** en début d'après-midi. Départ de **Tashkent Avtovokzal**, près du **métro Olmazor**, avenue Bunyodkor : environ **quatre à cinq heures**.
 
@@ -69,6 +71,7 @@ Le train **Samarcande–Boukhara** prend **une heure et demie à trois heures**,
 ## Jour 5 Vieille ville de Boukhara {#jour-5}
 
 ![Boukhara](images/blog/bukhara.jpg)
+^*Boukhara*
 
 Ruelles étroites, murs couleur sable et cours entre mosquées et médersas.
 
@@ -85,6 +88,7 @@ Le train pour **Khiva** part de Kagan : environ **3 h 20 à 5 h 40**, selon le s
 ## Jour 7 Vers Khiva {#jour-7}
 
 ![Khiva](images/blog/khiva.jpg)
+^*Khiva*
 
 Le train traverse la steppe jusqu'à **Khiva**. Dans les murs d'**Ichan Kala**, les rues passent entre maisons de terre, médersas et minarets carrelés.
 
@@ -99,6 +103,7 @@ Le **festival du Melon** animait les rues avec musique et défilés, tandis que 
 ## Jour 9 Nukus {#jour-9}
 
 ![Karakalpakstan](images/blog/karakalpakstan.jpg)
+^*Karakalpakstan*
 
 De **Khiva à Nukus**, comptez **trois à quatre heures de route**, environ **200 km**.
 

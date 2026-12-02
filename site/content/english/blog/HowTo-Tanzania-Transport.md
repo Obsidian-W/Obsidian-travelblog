@@ -14,6 +14,7 @@ draft: true
 Operational transport details were checked in August 2026 where stated.
 
 ![Dar es Salaam SGR station](https://commons.wikimedia.org/wiki/Special:Redirect/file/Dar%20es%20Salaam%20SGR%20station%20%2801%29.png)
+^*Dar es Salaam SGR station*
 
 ## Main transport logic
 

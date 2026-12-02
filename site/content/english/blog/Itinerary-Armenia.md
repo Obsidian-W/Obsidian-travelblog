@@ -38,6 +38,7 @@ It might have deserved more.
 ## Day 1 Alaverdi
 
 ![A monastery above Alaverdi](images/blog/armenia1.jpg)
+^*A monastery above Alaverdi*
 
 Cross into Armenia and base yourself in **Alaverdi** for the UNESCO-listed monasteries of Haghpat and Sanahin. From Tbilisi, take a Yerevan-bound bus and ask to stop in Alaverdi. You will probably be the only crazy person doing that, but UNESCO sites are worth it!
 
@@ -66,8 +67,10 @@ The next morning, travel from **Gyumri to Yerevan** by train, bus or marshrutka.
 ## Day 4 Yerevan
 
 ![Yerevan from the Cascade](images/blog/armenia3.jpg)
+^*Yerevan from the Cascade*
 
 ![Saint Gregory the Illuminator Cathedral](images/blog/armenia2.jpg)
+^*Saint Gregory the Illuminator Cathedral*
 
 Take the morning connection from Gyumri to Yerevan and keep the afternoon for the centre.
 
@@ -78,6 +81,7 @@ Start at **Republic Square**, walk north towards the Opera, then climb the **Cas
 ## Day 5 More Yerevan
 
 ![The Matenadaran in Yerevan](images/blog/armenia4.jpg)
+^*The Matenadaran in Yerevan*
 
 Visit **Etchmiadzin Cathedral**. I shared a taxi there with a Chinese friend, then locals helped us find the bus back. We also crashed a wedding. Fun times.
 

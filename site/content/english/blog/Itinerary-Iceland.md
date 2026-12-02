@@ -51,8 +51,10 @@ Continue to the old harbour and Grandi for the **Reykjavik Maritime Museum**, th
 ## Day 3: South Coast
 
 ![The path behind Seljalandsfoss](images/blog/iceland2.jpg)
+^*The path behind Seljalandsfoss*
 
 ![Ice floating across Jökulsárlón](images/blog/iceland1.jpg)
+^*Ice floating across Jökulsárlón*
 
 
 My booked day trip followed **Route 1** from Reykjavik past the South Coast waterfalls and black-sand beaches, all the way to **Jökulsárlón**.
@@ -72,8 +74,10 @@ The full excursion takes around **fourteen hours**, including the drive back to 
 ## Day 4: Landmannalaugar
 
 ![The rhyolite mountains around Landmannalaugar](images/blog/iceland4.jpg)
+^*The rhyolite mountains around Landmannalaugar*
 
 ![Volcanic terrain on the road through the Icelandic Highlands](images/blog/iceland3.jpg)
+^*Volcanic terrain on the road through the Icelandic Highlands*
 
 I booked Landmannalaugar online as another day trip from Reykjavik. The final section enters the Highlands, so the excursion uses a high-clearance bus or Super Jeep.
 
@@ -88,6 +92,7 @@ Summer departures from Reykjavik take most of the day. [This Landmannalaugar hik
 [This Golden Circle tour includes the classic stops and Kerið on its earlier departures (affiliate link)](https://www.getyourguide.com/reykjavik-l30/grand-golden-circle-tour-t67012/?partner_id=H1N6CGH&utm_medium=online_publisher).
 
 ![Gullfoss](images/blog/iceland5.jpg)
+^*Gullfoss*
 
 The Golden Circle day trip covered **Thingvellir**, **Geysir**, **Gullfoss** and **Kerið**.
 

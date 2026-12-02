@@ -54,8 +54,10 @@ The House of European History and Parliamentarium are the main visits around the
 ## Day 3: Ghent
 
 ![Central Ghent](images/blog/belgium1.jpg)
+^*Central Ghent*
 
 ![The old streets of Ghent](images/blog/belgium2.jpg)
+^*The old streets of Ghent*
 
 Take a direct **SNCB train from Brussels to Gent-Sint-Pieters**, around **0:35**, then **tram 1 or 3 to Kouter** and walk north into the centre.
 
@@ -74,6 +76,7 @@ Take the direct train from **Brugge back to Brussels**, around **an hour**, afte
 ## Day 5: Aachen
 
 ![Aachen Cathedral](images/blog/germany.jpg)
+^*Aachen Cathedral*
 
 Take the international train from Brussels to **Aachen**. Walk from Aachen Hauptbahnhof to the cathedral, treasury, Rathaus and old streets.
 
@@ -90,8 +93,10 @@ Continue uphill to **Lousberg**, on the northern edge of the centre. Paths wind 
 ## Day 7: Trier
 
 ![A street in Trier](images/blog/germany1.jpg)
+^*A street in Trier*
 
 ![Trier Cathedral](images/blog/germany2.jpg)
+^*Trier Cathedral*
 
 Take a morning train from **Aachen Hauptbahnhof to Trier Hauptbahnhof**, around **four hours including changes**. Connections run via **Cologne and Koblenz**, or via **Euskirchen**.
 
@@ -100,6 +105,7 @@ Walk from the **Porta Nigra** through **Hauptmarkt** to **Trier Cathedral** and 
 ## Day 8: Manternach
 
 ![The forest trail near Manternach](images/blog/luxembourg2.jpg)
+^*The forest trail near Manternach*
 
 From **Trier**, take the Luxembourg-bound regional train through **Wasserbillig** to **Manternach**.
 
@@ -108,6 +114,7 @@ The **Traumschleife Manternacher Fiels** starts at **A Wiewesch nature centre**,
 ## Day 9: Luxembourg
 
 ![Luxembourg City](images/blog/luxembourg.jpg)
+^*Luxembourg City*
 
 Walk from the upper city to the Chemin de la Corniche and descend into **Grund**, returning by lift. Continue around the cathedral and Place d'Armes.
 
@@ -116,6 +123,7 @@ Cross the Alzette below the old fortifications, then take the public lift back t
 ## Day 10: Luxembourg
 
 ![The fortifications of Luxembourg](images/blog/luxembourg1.jpg)
+^*The fortifications of Luxembourg*
 
 Visit the **Bock promontory and casemates**, the passages cut into the city's old defences. The openings look over the lower town and the Alzette valley.
 

@@ -33,6 +33,7 @@ I travelled through Georgia in 2019, between Azerbaijan and Armenia. This is the
 ## Day 1 Sighnaghi
 
 ![Sighnaghi](images/blog/georgia1.jpg)
+^*Sighnaghi*
 
 Back in 2019, I took a bus from Sheki to the border. From the border, I found a bus going to Sighnaghi that also continued onward to Tbilissi, which meant I could stop where I wanted.
 
@@ -50,6 +51,7 @@ The bus or marshrutka journey from Sighnaghi to Tbilissi takes about two and a h
 ## Day 2 Tbilisi old city
 
 ![Tbilisi from above](images/blog/georgia2.jpg)
+^*Tbilisi from above*
 
 Start at **Freedom Square** and walk into the old city through its steep lanes and wooden-balcony houses. Don't miss the **Gabriadze Theatre Clock Tower**! It is one of the city's prettiest spots and is close to the river.
 
@@ -79,6 +81,7 @@ With more time, take Metro Line 1 to **Ghrmaghele**, leave by the David Guramish
 ## Day 4 Gori and Uplistsikhe
 
 ![Uplistsikhe](images/blog/georgia3.jpg)
+^*Uplistsikhe*
 
 Visit Gori for its fortress and the Stalin Museum, built around Stalin's house, with an important side trip to the cave city of **Uplistsikhe**.
 
@@ -92,8 +95,10 @@ Marshrutkas leave from Didube Bus Station and take around two hours to reach Gor
 ## Day 5 Kazbegi
 
 ![Ananuri on the Georgian Military Highway](images/blog/georgia4.jpg)
+^*Ananuri on the Georgian Military Highway*
 
 ![Gergeti Trinity Church beneath Mount Kazbegi](images/blog/georgia5.jpg)
+^*Gergeti Trinity Church beneath Mount Kazbegi*
 
 I took [this Kazbegi, Gudauri, Gergeti and Ananuri tour (affiliate link)](https://www.getyourguide.com/en-gb/tbilisi-l1379/tbilisi-day-trip-to-kazbegi-gudauri-gergeti-and-ananuri-t196553/?partner_id=H1N6CGH&utm_medium=online_publisher). It follows the Georgian Military Highway, stopping at Ananuri, Gudauri, Stepantsminda and Gergeti Trinity Church beneath Mount Kazbegi, then returns to Tbilisi.
 

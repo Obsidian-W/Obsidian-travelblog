@@ -20,6 +20,7 @@ draft: true
 ## Jour 1 Cracovie {#jour-1}
 
 ![Centre de Cracovie](images/blog/krakow3.jpg)
+^*Centre de Cracovie*
 
 Marchez depuis la Barbacane par Floriańska Street jusqu’à **Rynek Główny**, la basilique Sainte-Marie et la Halle aux draps. Traversez la place vers Grodzka et suivez l’ancienne route royale devant les églises Saints-Pierre-et-Paul et Saint-André jusqu’au **château du Wawel**.
 
@@ -28,6 +29,7 @@ Visitez la cathédrale du Wawel et les cours du château, puis quittez la collin
 ## Jour 2 Auschwitz {#jour-2}
 
 ![Mémorial Auschwitz-Birkenau](images/blog/krakow2.jpg)
+^*Mémorial Auschwitz-Birkenau*
 
 Prenez un train le matin depuis **Kraków Główny** vers Oświęcim. L’entrée du mémorial, au 55 Więźniów Oświęcimia Street, est à environ 20 minutes à pied de la gare ; des bus locaux s’arrêtent aussi devant.
 
@@ -38,6 +40,7 @@ Retour à Cracovie en train ou en bus direct après la visite.
 ## Jour 3 Wieliczka {#jour-3}
 
 ![Mine de sel de Wieliczka](images/blog/krakow1.jpg)
+^*Mine de sel de Wieliczka*
 
 Prenez un train suburbain Koleje Małopolskie depuis Kraków Główny jusqu’à **Wieliczka Rynek-Kopalnia**. L’entrée du puits Daniłowicz est à environ dix minutes à pied du terminus.
 

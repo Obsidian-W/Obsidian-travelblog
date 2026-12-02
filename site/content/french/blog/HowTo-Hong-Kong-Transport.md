@@ -14,6 +14,7 @@ draft: true
 Les informations de transport ont été vérifiées en août 2026 lorsqu'elles sont mentionnées.
 
 ![MTR de Hong Kong](https://commons.wikimedia.org/wiki/Special:Redirect/file/MTR-train.jpg)
+^*MTR de Hong Kong*
 
 ## Logique générale
 

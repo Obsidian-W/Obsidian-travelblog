@@ -79,6 +79,7 @@ Le climat plus frais et les vues sur les montagnes en font un endroit agréable 
 ## Jour 4 Parc national des Volcans {#jour-4}
 
 ![Parc national des Volcans](images/blog/rwanda1.jpg)
+^*Parc national des Volcans*
 
 Le trek des gorilles est une option si ton budget le permet et si tu souhaites soutenir la protection de la faune. Sinon, la **randonnée du mont Bisoke**, jusqu'à sa caldeira, coûte moins cher. Un voyageur rencontré sur place avait vu des gorilles la veille ; moi non. Ce n'est donc jamais garanti, mais la randonnée était un moment fort.
 

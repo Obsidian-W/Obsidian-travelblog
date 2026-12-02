@@ -16,6 +16,7 @@ Cette sélection reste volontairement prudente. L'Éthiopie a des sites historiq
 ## 1. Utiliser Addis Ababa pour les musées, Entoto et le café
 
 ![National Museum of Ethiopia à Addis Ababa](https://commons.wikimedia.org/wiki/Special:Redirect/file/Ethiopian%20National%20Museum%20in%20Addis%20Ababa.jpg)
+^*National Museum of Ethiopia à Addis Ababa*
 
 Addis Ababa peut occuper une ou deux journées avec le **National Museum**, **Holy Trinity Cathedral**, **Meskel Square**, **Entoto** par temps clair, un repas éthiopien et une cérémonie du café. C'est aussi le principal point de départ pour réévaluer la sécurité et les transports avant de partir en région.
 
@@ -24,6 +25,7 @@ Prévois un ou deux jours. Ne cale pas une correspondance serrée vers une régi
 ## 2. Visiter les églises rupestres de Lalibela
 
 ![Bet Giyorgis à Lalibela](https://commons.wikimedia.org/wiki/Special:Redirect/file/Bet%20Gyorgis%20Lalibela.jpg)
+^*Bet Giyorgis à Lalibela*
 
 Lalibela est l'étape historique la plus forte d'Éthiopie. Les églises sont taillées dans la roche et restent des lieux religieux actifs, pas seulement des monuments. Les groupes nord et sud demandent une visite lente ; **Bet Giyorgis** mérite son propre temps au lieu d'une simple photo finale.
 
@@ -34,6 +36,7 @@ Lalibela se trouve dans la région Amhara, concernée par de forts avertissement
 ## 3. Faire un trek dans les Simien Mountains
 
 ![Simien Mountains](https://commons.wikimedia.org/wiki/Special:Redirect/file/Simien%20Mountains%20National%20Park%2C%20Ethiopian%20Highlands%20%2831999800214%29.jpg)
+^*Simien Mountains*
 
 Les Simien Mountains sont la principale zone de trek d'Éthiopie : escarpements, geladas, météo froide d'altitude et grands points de vue quand les nuages le permettent. Une visite courte peut se faire en un ou deux jours ; les treks plus longs demandent plus d'organisation, du matériel de camping et une bonne tolérance à l'altitude.
 
@@ -44,6 +47,7 @@ Les randonnées indépendantes ne sont pas adaptées aux contraintes actuelles d
 ## 4. Associer les châteaux de Gondar aux monastères de Lake Tana
 
 ![Fasil Ghebbi à Gondar](https://commons.wikimedia.org/wiki/Special:Redirect/file/ET%20Gondar%20asv2018-02%20img11%20Fasil%20Ghebbi.jpg)
+^*Fasil Ghebbi à Gondar*
 
 **Gondar** est l'étape historique la plus lisible, avec **Fasil Ghebbi**, les églises et l'accès aux Simiens. **Bahir Dar** sert mieux pour Lake Tana, le secteur des Blue Nile Falls et les sorties en bateau vers les monastères. Les deux lieux couvrent des aspects différents des hauts plateaux du nord au lieu de répéter le même type de visite.
 
@@ -54,6 +58,7 @@ Comme Lalibela, cette route se trouve dans la région Amhara. En 2026, les princ
 ## 5. Passer du temps dans Harar Jugol
 
 ![Harar Jugol](https://commons.wikimedia.org/wiki/Special:Redirect/file/Harar%20Jugol%2C%20Ethiopia%20%2814419898066%29.jpg)
+^*Harar Jugol*
 
 Harar donne une autre lecture de l'Éthiopie que les hauts plateaux du nord : vieille ville fortifiée, héritage islamique, marchés, ruelles étroites et tradition de nourrissage des hyènes autour de la ville. C'est l'une des étapes culturelles les plus distinctives du pays quand l'accès est réaliste.
 

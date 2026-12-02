@@ -92,12 +92,14 @@ I booked the next three Cordillera Blanca day trips through the hostel for about
 ## Day 3: Pastoruri Glacier
 
 ![Pastoruri Glacier in the Cordillera Blanca](images/blog/peru1.jpg)
+^*Pastoruri Glacier in the Cordillera Blanca*
 
 Take the hostel minibus south for **Pastoruri Glacier**. The drive crosses the high plateau and stops among the giant **puya raimondii** plants before the final walk from the car park. The glacier trail rises above **5 000 m**. The full excursion takes around **eight to nine hours**, including the road stops and return to Huaraz.
 
 ## Day 4: Laguna 69
 
 ![Laguna 69 in the Cordillera Blanca](images/blog/peru2.jpg)
+^*Laguna 69 in the Cordillera Blanca*
 
 Leave before dawn in the hostel minibus for the **Laguna 69** trailhead in Huascarán National Park. The path climbs past waterfalls and a broad glacial valley before the final steep section to the turquoise lake. Allow **five to six hours for the 14 km hike**, plus roughly **three hours on the road each way**. [A Laguna 69 day trip from Huaraz is available here (affiliate link)](https://www.getyourguide.com/huaraz-l360/huaraz-full-day-laguna-69-views-of-laguna-llanganuco-t829310/?partner_id=H1N6CGH&utm_medium=online_publisher).
 
@@ -108,6 +110,7 @@ Take the third hostel excursion to **Laguna Parón**. Walk beside the lake and c
 ## Day 6: Trujillo
 
 ![Historic central Trujillo](images/blog/peru3.jpg)
+^*Historic central Trujillo*
 
 After arriving in **Trujillo**, walk around **Plaza de Armas**, the cathedral and coloured colonial façades. In the afternoon, take a combi towards **Moche** or a local tour to the **Huacas del Sol y de la Luna**. Allow around **two to three hours** for the museum and archaeological visit, plus the road connection. The painted walls inside Huaca de la Luna are the main reason to come.
 
@@ -122,6 +125,7 @@ After the night bus, spend the morning at **Museo Larco** in **Pueblo Libre**. I
 ## Day 9: Paracas
 
 ![The coast of Paracas National Reserve](images/blog/peru4.jpg)
+^*The coast of Paracas National Reserve*
 
 Take the morning boat to the **Ballestas Islands**, then join a van through **Paracas National Reserve** for the peninsula cliffs, beaches and desert coast. [This Ballestas and reserve excursion combines the boat and road visits (affiliate link)](https://www.getyourguide.com/paracas-l32470/paracas-ballestas-islands-and-paracas-national-reserve-tour-t855974/?partner_id=H1N6CGH&utm_medium=online_publisher). The boat leaves **Muelle El Chaco** and takes around **two hours**; the reserve circuit adds roughly **three to four hours**.
 
@@ -132,7 +136,9 @@ Take a bus from **Paracas to Ica**, around **1:10**, then continue to **Huacachi
 ## Day 11: Nazca
 
 ![The Nazca Lines from the air](images/blog/peru5.jpg)
+^*The Nazca Lines from the air*
 ![A wrong turn through the outskirts of Nazca](images/blog/peruExtra.jpg)
+^*A wrong turn through the outskirts of Nazca*
 
 I took a flight over the **Nazca Lines**, then visited the **Cantalloc aqueducts**. Add the Antonini Archaeological Museum, the Chauchilla cemetery and the roadside observation tower if the flight time leaves enough of the day.
 
@@ -143,12 +149,14 @@ Take the night bus from **Nazca to Arequipa**, around **nine hours**.
 ## Day 12: Arequipa
 
 ![Santa Catalina Monastery in Arequipa](images/blog/peru6.jpg)
+^*Santa Catalina Monastery in Arequipa*
 
 Arrive in Arequipa after the night bus from Nazca. Walk around the white-stone **Plaza de Armas**, cathedral and **Church of the Company**, then spend the afternoon inside **Santa Catalina Monastery**.
 
 ## Day 13: Colca Canyon
 
 ![The landscape outside Arequipa](images/blog/peru7.jpg)
+^*The landscape outside Arequipa*
 
 Leave Arequipa early on the booked two-day trip. The agency vehicle handles the road through Chivay and the stop at **Cruz del Cóndor**, then the hiking part begins with the long descent into **Colca Canyon**. The trail drops towards the villages and the oasis at the bottom, where the group sleeps.
 
@@ -183,6 +191,7 @@ The final approach reaches **Hidroeléctrica**, then follows the railway beside 
 ## Day 21: Machu Picchu
 
 ![Machu Picchu](images/blog/peru8.jpg)
+^*Machu Picchu*
 
 Enter **Machu Picchu** using the reservation included in the five-day package. The stone terraces and roofless buildings fill the ridge above the Urubamba, with the higher mountain paths climbing above the citadel. After the visit, the road-return option involves walking back to **Hidroeléctrica** for the agency minibus to **Cusco**. Train returns run from **Aguas Calientes to Ollantaytambo**.
 
@@ -199,6 +208,7 @@ Take a night bus from **Cusco's Terminal Terrestre to Puerto Maldonado**, around
 ## Day 24: Puerto Maldonado
 
 ![Travelling by boat outside Puerto Maldonado](images/blog/peru9.jpg)
+^*Travelling by boat outside Puerto Maldonado*
 
 My **three-day Amazon trip** was booked online. The operator collected the group in Puerto Maldonado and transferred us by road and boat to the lodge. The first afternoon included **Monkey Island**, followed by a night walk to look for insects, frogs and tarantulas.
 
@@ -213,6 +223,7 @@ Finish the final lodge activity and return by boat and road to **Puerto Maldonad
 ## Day 27: Amantani
 
 ![Lake Titicaca](images/blog/peru10.jpg)
+^*Lake Titicaca*
 
 Continue from Juliaca to Puno and take the boat across Lake Titicaca to **Amantani**. I had met a Peruvian family during the Amazon trip and they invited me to their home on the island. It became one of the best side trips of the entire journey.
 
@@ -231,6 +242,7 @@ Take a late-afternoon bus from **Copacabana to La Paz**, around **four hours**. 
 ## Day 29: La Paz
 
 ![A market in La Paz](images/blog/bolivia1.jpg)
+^*A market in La Paz*
 
 Start at **Plaza Murillo**, then walk through Calle Jaén to San Francisco and the **Witches' Market**. Ride Mi Teleférico from the centre towards El Alto and change lines for the broad view across the valley. The cable-car network is also the easiest way to cross La Paz without spending the afternoon in traffic.
 
@@ -251,6 +263,7 @@ In **Torotoro**, register at the **national-park office**, where guides and grou
 ## Day 32: Torotoro
 
 ![The landscape around Torotoro](images/blog/bolivia2.jpg)
+^*The landscape around Torotoro*
 
 Join the guided **dinosaur-footprint and Vergel Canyon circuit**, around **five hours**. The route crosses exposed rock with fossilised tracks, follows the canyon rim, then descends towards the **El Vergel waterfalls** before climbing back out.
 
@@ -261,6 +274,7 @@ Take the guided **Umajalanta Cave** excursion, around **seven hours including th
 ## Day 34: Sucre
 
 ![Central Sucre](images/blog/bolivia3.jpg)
+^*Central Sucre*
 
 Leave Torotoro early for the **six-hour minibus to Cochabamba**, then continue towards **Sucre**. I took an afternoon minibus that left around **14:00** and reached Sucre around **21:00**. Larger overnight buses leave Cochabamba's **Terminal de Buses** around **21:00–21:30** and take roughly **eight to nine hours**.
 
@@ -275,6 +289,7 @@ Take a morning bus from **Sucre's main terminal to Potosí's Nueva Terminal**, r
 ## Day 37: Potosi
 
 ![Inside a mine in Potosi](images/blog/bolivia4.jpg)
+^*Inside a mine in Potosi*
 
 I joined a tour into the **Cerro Rico** mines. The agencies provide protective clothing and stop at the miners' market before driving up the mountain. Conditions underground are cramped, dusty and difficult, with miners working around the visiting groups.
 
@@ -287,12 +302,14 @@ My **four-day Uyuni trip** was booked online. The first day began at the train c
 ## Day 39: Uyuni tour
 
 ![Incahuasi during the Uyuni tour](images/blog/bolivia5.jpg)
+^*Incahuasi during the Uyuni tour*
 
 Continue across the salar in the tour vehicle towards **Incahuasi Island**, when water and seasonal conditions allow access. The cactus-covered island, salt polygons and distant volcanoes occupy most of the day before another remote overnight stop.
 
 ## Day 40: Uyuni tour
 
 ![A coloured lagoon on the Uyuni tour](images/blog/bolivia6.jpg)
+^*A coloured lagoon on the Uyuni tour*
 
 Cross the high-altitude desert in the same 4x4 through the stone formations and coloured lagoons of the Eduardo Avaroa reserve. This is the longest driving section, with stops for flamingos and the volcanic landscape between the lagoons.
 
@@ -313,8 +330,10 @@ Leave the luggage at the accommodation and walk around the adobe centre, **San P
 ## Day 43: Atacama Desert
 
 ![The Atacama Desert](images/blog/chile1.jpg)
+^*The Atacama Desert*
 
 ![A stop during the Atacama cycling trip](images/blog/chileExtra.jpg)
+^*A stop during the Atacama cycling trip*
 
 Leave before dawn by tour bus or minibus for **El Tatio**. The geyser field is more than 4,000 metres above sea level and the tours arrive during the coldest part of the morning, when the steam is most visible. Stops on the return vary between operators and may include the wetlands and small villages north of San Pedro.
 
@@ -323,6 +342,7 @@ Return to town for the afternoon. The Altiplanic Lagoons and Salar de Atacama re
 ## Day 44: Santiago
 
 ![Santiago](images/blog/chile2.jpg)
+^*Santiago*
 
 Take the booked shuttle from San Pedro to **Calama Airport**, then fly to Santiago. At Santiago airport, use an airport bus to **Pajaritos** or **Los Héroes** and continue by metro to the accommodation.
 

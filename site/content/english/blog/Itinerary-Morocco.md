@@ -178,6 +178,7 @@ I felt it that way, lol)
 ## Day 7: Meknes and its surroundings
 
 ![Moulay Idriss](images/blog/morocco4.jpg)
+^*Moulay Idriss*
 
 Few make it to Meknes or stay there for a night. Many trips are rushed day trips.
 I would say that it's a mistake?
@@ -217,6 +218,7 @@ Then, I had an evening walk in Meknes. Meknes is much calmer than Fes, and it is
 ## Day 8: Meknes to Fes
 
 ![Barbary macaques](images/blog/morocco5.jpg)
+^*Barbary macaques*
 
 I visited **Bab Mansour** and walked through central Meknes in the morning, then took the train to **Fes**, which only takes around 40 minutes.
 
@@ -255,6 +257,7 @@ Best Tajine I had. Really.
 ## Day 10: Fes to Chefchaouen
 
 ![Barbary macaques](images/blog/morocco6.jpg)
+^*Barbary macaques*
 
 I took an early morning bus to **Chefchaouen**. The journey took around 5 hours.
 

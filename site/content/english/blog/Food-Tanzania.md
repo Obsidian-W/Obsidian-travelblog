@@ -14,6 +14,7 @@ draft: false
 ## Ugali and everyday inland food
 
 ![Ugali](https://commons.wikimedia.org/wiki/Special:Redirect/file/Ugali%2020251129%20163844.jpg)
+^*Ugali*
 
 **Ugali** is a stiff maize-flour porridge with a mild flavour, served with beans, greens or meat sauce. It is eaten by hand with the sauce or other accompaniments.
 
@@ -42,6 +43,7 @@ Fish is served grilled or fried, with accompaniments such as rice, beans and coc
 On Zanzibar, I took a **spice-farm tour** and enjoyed the smells and samples. It was touristy, but worth the half day; I happened to be the only visitor on my tour.
 
 ![Spice market in Stone Town](https://commons.wikimedia.org/wiki/Special:Redirect/file/Spice%20Market%20in%20Stone%20town%20Zanzibar.JPG)
+^*Spice market in Stone Town*
 
 On Zanzibar, **pilau** and **biryani** are two ways of preparing spiced rice. Pilau cooks everything into the same seasoned broth. Biryani combines rice with a separately cooked, more heavily spiced meat or fish mixture.
 

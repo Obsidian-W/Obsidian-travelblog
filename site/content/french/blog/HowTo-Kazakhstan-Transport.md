@@ -14,6 +14,7 @@ draft: true
 Les informations de transport ont été vérifiées en août 2026 lorsqu'elles sont mentionnées.
 
 ![Gare Astana Nurly Jol](https://commons.wikimedia.org/wiki/Special:Redirect/file/Astana%20Nurly%20Jol%202018.jpg)
+^*Gare Astana Nurly Jol*
 
 ## Logique générale
 

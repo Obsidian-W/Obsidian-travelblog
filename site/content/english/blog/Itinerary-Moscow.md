@@ -32,6 +32,7 @@ I visited Moscow on a transit visa during a 72-hour layover in January 2020.
 ## Day 1: Red Square
 
 ![The State Historical Museum beside Red Square](images/blog/moscow2.jpg)
+^*The State Historical Museum beside Red Square*
 
 Take the metro to **Okhotny Ryad** and enter Red Square beside the State Historical Museum. Walk the square clockwise past Lenin's Mausoleum, the Kremlin wall, St Basil's Cathedral and GUM.
 
@@ -42,6 +43,7 @@ Go inside **GUM** for its glass-roofed galleries and bridges between the upper f
 ## Day 2: Central Moscow
 
 ![Winter lights in Moscow](images/blog/moscow3.jpg)
+^*Winter lights in Moscow*
 
 Use the **Koltsevaya Line** for the metro interiors: **Komsomolskaya** has mosaics and chandeliers beneath a yellow ceiling, **Novoslobodskaya** has stained-glass panels, and **Kievskaya** has mosaics framed by white arches. Continue to **Park Kultury** for the walk towards the centre.
 
@@ -52,6 +54,7 @@ Walk Old Arbat, then continue to the **Cathedral of Christ the Saviour** and the
 ## Day 3: Kolomenskoye
 
 ![Kolomenskoye in winter](images/blog/moscow1.jpg)
+^*Kolomenskoye in winter*
 
 Take Metro Line 2 to **Kashirskaya** for the reconstructed wooden **Palace of Tsar Alexei Mikhailovich**. The palace stands at the southern end of **Kolomenskoye**. The reconstruction combines wooden towers, steep roofs and painted rooms modelled on the seventeenth-century residence.
 

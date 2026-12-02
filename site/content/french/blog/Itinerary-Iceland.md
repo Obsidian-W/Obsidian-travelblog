@@ -45,8 +45,10 @@ Continuez vers le vieux port et Grandi pour le **Reykjavik Maritime Museum**, pu
 ## Jour 3 Côte sud {#jour-3}
 
 ![Le chemin derrière Seljalandsfoss](images/blog/iceland2.jpg)
+^*Le chemin derrière Seljalandsfoss*
 
 ![Glace flottant sur Jökulsárlón](images/blog/iceland1.jpg)
+^*Glace flottant sur Jökulsárlón*
 
 J’ai réservé cette journée en ligne depuis Reykjavik, avec prise en charge en ville au lieu de changer de logement. C’était la plus longue journée de route de la semaine : environ quatorze heures sur la Route 1, par les cascades et la côte de sable noir, avant d’atteindre **Jökulsárlón**. Une excursion classique sur la côte sud fait demi-tour vers Vík ; la réservation doit indiquer explicitement le lagon glaciaire.
 
@@ -63,8 +65,10 @@ Pour cette version longue, cherchez un tour qui liste explicitement Reynisfjara 
 ## Jour 4 Landmannalaugar {#jour-4}
 
 ![Montagnes de rhyolite autour de Landmannalaugar](images/blog/iceland4.jpg)
+^*Montagnes de rhyolite autour de Landmannalaugar*
 
 ![Terrain volcanique sur la route des Highlands islandais](images/blog/iceland3.jpg)
+^*Terrain volcanique sur la route des Highlands islandais*
 
 J’ai réservé Landmannalaugar en ligne comme autre excursion depuis Reykjavik. La dernière partie entre dans les Highlands, donc le tour utilise un bus à garde au sol élevée ou un Super Jeep.
 
@@ -75,6 +79,7 @@ La route d’accès est saisonnière et la météo peut annuler le départ. [Ce 
 ## Jour 5 Cercle d’Or {#jour-5}
 
 ![Gullfoss](images/blog/iceland5.jpg)
+^*Gullfoss*
 
 L’excursion du Cercle d’Or couvrait **Thingvellir**, **Geysir**, **Gullfoss** et **Kerið**.
 

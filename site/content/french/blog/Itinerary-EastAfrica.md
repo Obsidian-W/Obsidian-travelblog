@@ -52,6 +52,7 @@ L'Afrique de l'Est aurait pu faire mieux, mais les arnaques, le manque de sécur
 # Itinéraire rapide
 
 ![Rêverie à Zanzibar](images/blog/zanzibar.jpg)
+^*Rêverie à Zanzibar*
 
 ## 🇹🇿 TANZANIE
 
@@ -143,6 +144,7 @@ Bienvenue en Afrique d’ailleurs.
 ## Jour 2 – Safari à Tarangire {#jour-2}
 
 ![Tarangire](images/blog/tanzania.jpg)
+^*Tarangire*
 
 J'avais réservé avec l'agence liée à **Arusha Backpackers**, dont j'ai oublié le nom. Bessa, un Tunisien propriétaire de la première auberge de Tunis, m'a aidé à négocier. C'est toujours mieux avec un ami.
 
@@ -159,6 +161,7 @@ Si t’as de la chance, tu vois déjà le *Big Five* dès le premier jour.
 ## Jour 3 – Safari à Ngorongoro {#jour-3}
 
 ![Ngorongoro](images/blog/tanzania2.jpg)
+^*Ngorongoro*
 
 Réveil avant le lever du soleil, descente dans le cratère.  
 Le brouillard était épais, la visibilité quasi nulle, mais les animaux étaient partout.  
@@ -211,6 +214,7 @@ J'ai dormi dans une nouvelle auberge au bord de la route, un peu au-dessus de la
 ## Jour 8 – Lushoto {#jour-8}
 
 ![Lushoto](images/blog/lushoto.jpg)
+^*Lushoto*
 
 Randonnée jusqu’au **Irente Viewpoint** : superbes vues, gamins rieurs, sentiers paisibles.  
 Toujours en convalescence mentale à ce moment du voyage.
@@ -352,6 +356,7 @@ Pas de backpackers hostels ici : il faut improviser.
 ## Jour 19 – Mombasa {#jour-19}
 
 ![Mombasa](images/blog/mbasa.jpg)
+^*Mombasa*
 
 Visite du **Vieux Fort Jesus**, des ruelles arabes et portugaises du vieux centre, et balade sur le front de mer.  
 Ambiance Swahili, mélange d’épices, de chaleur, et de klaxons.  
@@ -424,6 +429,7 @@ J’ai passé deux nuits à **Acacia Villa Kampala**. À l’époque, la chambre
 ## Jour 24 – Kampala {#jour-24-kampala}
 
 ![Kampala](images/blog/kampala.jpg)
+^*Kampala*
 
 Deux options : partir à **Jinja** pour faire du rafting, ou, comme moi, explorer Kampala plus en profondeur.
 
@@ -450,6 +456,7 @@ Vers 19 h 30, après avoir mangé, j’ai poursuivi à moto vers les montagnes. 
 ## Jour 26 – Rwenzori (Jour 1) {#jour-26-rwenzori-jour-1}
 
 ![Rwenzori](images/blog/rwenzori.jpg)
+^*Rwenzori*
 
 Tu peux faire un trek ou choisir des itinéraires plus courts près du pied des montagnes. Sans tenter l’ascension complète, de beaux sentiers à la journée partent du **village de Ruboni**. Essaie tout de même de gagner assez d’altitude pour découvrir la végétation si particulière.
 
@@ -489,6 +496,7 @@ J’ai passé trois nuits à **Byoona Amagara** : nourriture excellente, livres 
 ## Jour 29 – Lac Bunyonyi {#jour-29-lac-bunyonyi-1}
 
 ![Bunyoni](images/blog/bunyoni.jpg)
+^*Bunyoni*
 
 Le **lac Bunyonyi** est calme, magnifique et parsemé de petites îles : l’endroit parfait pour se reposer, lire et nager après les jours précédents.
 
@@ -548,6 +556,7 @@ Le climat plus frais et les vues sur les montagnes en font un endroit agréable 
 ## Jour 34 Parc national des Volcans {#jour-34}
 
 ![Parc national des Volcans](images/blog/rwanda1.jpg)
+^*Parc national des Volcans*
 
 Le trek des gorilles est une option si ton budget le permet et si tu souhaites soutenir la protection de la faune. Sinon, la **randonnée du mont Bisoke**, jusqu'à sa caldeira, coûte moins cher. Un voyageur rencontré sur place avait vu des gorilles la veille ; moi non. Ce n'est donc jamais garanti, mais la randonnée était un moment fort.
 

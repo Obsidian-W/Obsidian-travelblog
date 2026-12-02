@@ -73,6 +73,7 @@ Avec un jour de plus, j’aurais aussi visité **Longmen**, le **lac Dian** et l
 ## Jour 2 : La Forêt de Pierre (Shilin) {#jour-2}
 
 ![Shilin](images/blog/yunnan1.jpg)
+^*Shilin*
 
 Départ le matin pour **Shilin**, la **Forêt de Pierre**, à 90 km au sud-est de Kunming.  
 
@@ -99,6 +100,7 @@ Le soir, je suis allé dans un des vieux quartiers de Kunming pour manger et me 
 ## Jour 3 : Dali {#jour-3}
 
 ![Dali](images/blog/yunnan3.jpg)
+^*Dali*
 
 Salvador ? Non, pas celui-là. Mais c’est encore mieux.
 
@@ -202,6 +204,7 @@ Des bus relient **Lijiang**, la gorge et **Shangri-La**, mais la logistique peut
 ## Jour 8 : Shangri-La {#jour-8}
 
 ![Shangri-la](images/blog/yunnan8.jpg)
+^*Shangri-la*
 
 Bus vers le nord jusqu’à **Shangri-La** (aussi appelée **Zhongdian**).  
 Comptez **4 à 5 heures** de trajet.  

@@ -31,6 +31,7 @@ Je ne recommande pas Manille comme destination. Je m’en suis servi comme hub p
 ## Jour 1 Manille {#jour-1}
 
 ![Bâtiment colonial à Manille](images/blog/philipines4.jpg)
+^*Bâtiment colonial à Manille*
 
 Entrez dans **Intramuros** côté Pasig River et visitez **Fort Santiago** en premier. Depuis le fort, la marche passe par Plaza Roma, Manila Cathedral, Plaza San Luis, San Agustin Church et Casa Manila, puis par le mur sud à Baluarte de San Diego. Le parcours fait environ trois kilomètres avant le temps dans les bâtiments.
 
@@ -43,6 +44,7 @@ Pour le trajet vers Banaue, **Coda Lines** part de son terminal à Cubao, Quezon
 ## Jour 2 Banaue {#jour-2}
 
 ![Rizières autour de Banaue](images/blog/philipines1.jpg)
+^*Rizières autour de Banaue*
 
 Arrivez tôt et laissez le sac à l’hébergement. Les quatre points de vue routiers au-dessus de **Banaue** se suivent sur la route vers Bontoc : **NFA Viewpoint**, **Dayanara Viewpoint**, **Banaue Main Viewpoint** et **Nungulunan Viewpoint**. Arrangez un aller-retour couvrant les quatre au Banaue Tourism Office, puis marchez dans le marché public et le centre.
 
@@ -79,7 +81,9 @@ Au port de Tagbilaran, le bus public Southern Star va à Panglao. Descendez à *
 ## Jour 8 Bohol {#jour-8}
 
 ![Chocolate Hills](images/blog/philipines2.jpg)
+^*Chocolate Hills*
 ![Côte autour de Bohol](images/blog/philipines3.jpg)
+^*Côte autour de Bohol*
 
 L’ordre utile pour un circuit campagne à Bohol est **Baclayon Church**, le **Philippine Tarsier Sanctuary à Corella**, la zone de Loboc et le **Chocolate Hills viewing complex à Carmen**. Mettre Carmen en dernier évite les allers-retours à travers l’île. Le point de vue s’atteint par plus de 200 marches depuis le parking.
 

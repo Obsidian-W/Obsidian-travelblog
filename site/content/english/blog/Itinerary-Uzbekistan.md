@@ -36,6 +36,7 @@ The only regret is lack of activities, after a while, things can get same-y. So 
 ## Day 1 Arrival in Tashkent
 
 ![Trip](images/blog/tashkent.jpg)
+^*Trip*
 
 The crossing from **Khujand** involved long queues in the sun on the Tajik side and a single building for passport control. The Uzbek side was faster. Then came a crowded marshrutka and several detours through the suburbs before reaching **Tashkent**.
 
@@ -56,6 +57,7 @@ Above ground, there are Soviet mosaics and large concrete buildings along the bo
 ## Day 3 Tashkent to Samarkand
 
 ![Trip](images/blog/samarkand.jpg)
+^*Trip*
 
 The morning bus from **Tashkent** reached **Samarkand** by early afternoon. Buses leave from **Tashkent Avtovokzal**, beside **Olmazor metro station** on Bunyodkor Avenue; the journey is roughly **4–5 hours**.
 
@@ -80,6 +82,7 @@ For **Samarkand–Bukhara**, daytime trains take roughly **1:30–3 hours**, dep
 ## Day 5 Bukhara old city
 
 ![Trip](images/blog/bukhara.jpg)
+^*Trip*
 
 Bukhara has narrow lanes, sand-coloured walls and courtyards between the mosques and madrassas.
 
@@ -102,6 +105,7 @@ The onward train to **Khiva** leaves from Kagan. Depending on the service, the j
 ## Day 7 Road to Khiva
 
 ![Trip](images/blog/khiva.jpg)
+^*Trip*
 
 The train crossed the steppe to **Khiva**. Inside the walls of **Ichan Kala**, the streets run between mud-brick houses, madrassas and tiled minarets.
 
@@ -122,6 +126,7 @@ From the rooftops and city walls, you can see over the houses to the minarets.
 ## Day 9 Nukus
 
 ![Trip](images/blog/karakalpakstan.jpg)
+^*Trip*
 
 From **Khiva**, the drive north to **Nukus** takes roughly **3–4 hours**, about **200 km**.
 

@@ -37,6 +37,7 @@ Some links below are **affiliate links**. I may earn a commission if you book th
 ## Day 1: Varanasi
 
 ![The ghats beside the Ganges in Varanasi](images/blog/india4.jpg)
+^*The ghats beside the Ganges in Varanasi*
 
 From Lumbini, take the local connection to **Bhairahawa/Siddharthanagar** and continue to the **Sonauli** border. Immigration is completed on foot: leave Nepal at Belahiya, cross the frontier and enter India at Sonauli.
 
@@ -61,8 +62,10 @@ Return to Varanasi in the afternoon, then take the overnight bus to **Agra**, ar
 ## Day 4: Agra
 
 ![The Taj Mahal](images/blog/india.jpg)
+^*The Taj Mahal*
 
 ![Courtyard inside Agra Fort](images/blog/india5.jpg)
+^*Courtyard inside Agra Fort*
 
 Visit the **Taj Mahal** first. The mausoleum stands at the far end of the garden beside the Yamuna, with carved marble screens and inlaid floral decoration inside. It is closed to sightseeing visits on Fridays. After the mausoleum, cross the centre to **Agra Fort** and follow the palaces along the eastern wall, where several rooms look back towards the Taj Mahal.
 
@@ -79,6 +82,7 @@ Finish at **Raj Ghat**, southeast of the fort, before returning by metro. A cycl
 ## Day 6: Delhi
 
 ![Qutb Minar in Delhi](images/blog/india2.jpg)
+^*Qutb Minar in Delhi*
 
 Start in Mehrauli at **Qutb Minar**. The tower is surrounded by the carved arcades of **Quwwat-ul-Islam Mosque**, the Iron Pillar and Iltutmish's tomb. Allow around two hours for the complex. The Yellow Line serves Qutab Minar station, about two kilometres from the entrance; the last stretch is a walk or local-bus ride.
 

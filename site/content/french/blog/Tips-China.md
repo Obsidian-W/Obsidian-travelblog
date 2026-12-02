@@ -90,6 +90,7 @@ Depuis que j’ai changé d’opérateur, j’ai dû dire adieu à ce petit priv
 Je ne veux même pas savoir ce qu’ils en font... *Insérer Larry.webp ici*
 
 ![Larry](images/blog/larry.webp)
+^*Larry*
 
 ---
 

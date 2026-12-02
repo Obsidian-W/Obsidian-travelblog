@@ -63,8 +63,10 @@ And, just because, a second preface:
 ## Day 1 Arriving in Baku, Azerbaijan
 
 ![Baku old city and the Flame Towers](images/blog/azer1.jpg)
+^*Baku old city and the Flame Towers*
 
 ![Ceramics in Baku old city](images/blog/azer2.jpg)
+^*Ceramics in Baku old city*
 
 I actually came the night before, but it was night, so it doesn't count.
 Went straight to the city center, after a flight through Kiev's airport (A different time... Before the world started turning to dust), from France it wasn't the quickest.
@@ -96,6 +98,7 @@ The fountain square and Nizami Street (Main thoroughfares near the old city) -> 
 ## Day 2 Baku
 
 ![Heydar Mosque](images/blog/azer3.jpg)
+^*Heydar Mosque*
 
 Day 2 is for the newer side of Baku. 
 You will cross more distances and abuse the subway system a bit more (I kept the first day compact, for this one you'll go farther and further).
@@ -125,6 +128,7 @@ The full trip takes roughly a day. But doing Gobustan only is half a day, so if 
 ## Day 4 Xinaliq
 
 ![The road to Xinaliq](images/blog/azer4.jpg)
+^*The road to Xinaliq*
 
 If you like day trips, why not take a tour through Quba and into the mountains to Xınalıq, one of Azerbaijan's highest villages?
 
@@ -144,6 +148,7 @@ Be prepared for a very long day.
 ## Day 5 Shaki
 
 ![The Palace of the Sheki Khans](images/blog/azer6.jpg)
+^*The Palace of the Sheki Khans*
 
 From Baku **International Bus Terminal** (I don't know why it was here in the first place), take a direct bus to Sheki's central bus station. The road journey is roughly 6 to 7 hours;
 Buy the ticket at the station or through the terminal's booking service and check the departure time in advance.
@@ -159,6 +164,7 @@ Then, once in Sheki spend the rest of the day exploring its historic centre and 
 ## Day 6 Kish
 
 ![A meal with Tim in Azerbaijan](images/blog/azer5.jpg)
+^*A meal with Tim in Azerbaijan*
 
 Take a local marshrutka from central Sheki to Kish, around 15 to 25 minutes away. Visit the old Albanian church, then continue on foot towards Galarsan-Gorarsan fortress.
 Allow several hours for the return hike and take water; return to Sheki by marshrutka (They were plentiful on this side)
@@ -171,6 +177,7 @@ Allow several hours for the return hike and take water; return to Sheki by marsh
 ## Day 7 Sighnaghi
 
 ![Sighnaghi](images/blog/georgia1.jpg)
+^*Sighnaghi*
 
 Back in 2019, I took a bus from Sheki to  the border.
 From the border, I found a bus going to Sighnaghi (that also continued onward to Tbilissi), which mean I stopped where I wanted.
@@ -193,6 +200,7 @@ To go to Tbilissi from Sighnaghi, the journey takes about 2 hours 30 minutes by 
 ## Day 8 Tbilissi old city
 
 ![Tbilissi from above](images/blog/georgia2.jpg)
+^*Tbilissi from above*
 
 Start at **Freedom Square** and walk into the old city through its steep lanes and wooden-balcony houses.
 
@@ -246,6 +254,7 @@ Get off at the **Cadet Corps** stop, then walk uphill for around 10 to 15 minute
 ## Day 10 Day trip to Gori
 
 ![Uplistsikhe](images/blog/georgia3.jpg)
+^*Uplistsikhe*
 
 Visit Gori for its fortress and Stalin Museum (Which is Stalin's house) with an important side trip to the cave city of Uplistsikhe.
 
@@ -266,8 +275,10 @@ I finished my day rather early due to me having another date.
 ## Day 11 Stephantsminda and Mount Kazbegi
 
 ![Ananuri on the Georgian Military Highway](images/blog/georgia4.jpg)
+^*Ananuri on the Georgian Military Highway*
 
 ![Gergeti Trinity Church beneath Mount Kazbegi](images/blog/georgia5.jpg)
+^*Gergeti Trinity Church beneath Mount Kazbegi*
 
 This was a guided day tour from Tbilissi along the Georgian Military Highway, stopping at Ananuri, Gudauri, Stephantsminda and Gergeti Trinity Church beneath Mount Kazbegi.
 
@@ -308,6 +319,7 @@ Personally, I returned to Tbilissi early enough to go on with yet another date.
 ## Day 13 Alaverdi: Haghpat and Sanahin
 
 ![A monastery above Alaverdi](images/blog/armenia1.jpg)
+^*A monastery above Alaverdi*
 
 Cross into Armenia and base yourself in Alaverdi to visit the UNESCO-listed monasteries of Haghpat and Sanahin.
 
@@ -332,8 +344,10 @@ I'd recommend spending the night in Alaverdi, the crossing from Georgia is slow
 ## Day 14 Yerevan
 
 ![Yerevan from the Cascade](images/blog/armenia3.jpg)
+^*Yerevan from the Cascade*
 
 ![Saint Gregory the Illuminator Cathedral](images/blog/armenia2.jpg)
+^*Saint Gregory the Illuminator Cathedral*
 
 Take a marshrutka from Alaverdi to Yerevan. Confirm the departure place and time in Alaverdi the day before, because this connection does not have a dependable online timetable. Allow most of the morning for the journey.
 (And even early afternoon, seriously!)
@@ -351,6 +365,7 @@ I also warmly recommend walking a bit more south to see the Saint Gregory Cathed
 ## Day 15 More Yerevan
 
 ![The Matenadaran in Yerevan](images/blog/armenia4.jpg)
+^*The Matenadaran in Yerevan*
 
 Spend another day discovering Yerevan, I recommend the Etchmiadzin monastery (I, for once, shared a taxi with a Chinese friend, I don't usually recommend taxis... On the way back, we found the bus (helped by locals))
 We also crashed a marriage. Fun times.

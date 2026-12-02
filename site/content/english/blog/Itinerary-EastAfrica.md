@@ -54,6 +54,7 @@ natural sights everywhere... But, it is not ready yet for tourism held back by i
 # Itinerary done quick
 
 ![Dreamy Zanzibar](images/blog/zanzibar.jpg)
+^*Dreamy Zanzibar*
 
 ## 🇹🇿 TANZANIA
 
@@ -118,6 +119,7 @@ natural sights everywhere... But, it is not ready yet for tourism held back by i
 ## Day 1 Arrival in Arusha
 
 ![Arusha](images/blog/hk-center.jpg)
+^*Arusha*
 
 Most travelers land at **Kilimanjaro Airport** and reach **Arusha** by shuttle, some cross the border from Kenya
 (There are border transfer services, it last around 6 hours and it was an easy border. Be prepared to have a lot of people selling you stuff)
@@ -151,6 +153,7 @@ Welcome to Africa btw.
 ## Day 2 Arusha – Safari (Tarangire)
 
 ![Tarangire](images/blog/tanzania.jpg)
+^*Tarangire*
 
 I went on a three days safari with the local agency linked to the Arusha Backpackers hostel, (I don't remember the name),
 A Tunisian guy, Bessa - owner of the first hostel in Tunis helped me, out with the negotiations.
@@ -172,6 +175,7 @@ I slept in a tent in a camp, where I listened to Jambo Bwana for the first time.
 ## Day 3 Arusha – Safari (Ngorongoro)
 
 ![Ngorongorongorongoro](images/blog/tanzania2.jpg)
+^*Ngorongorongorongoro*
 
 Wake up before sunrise to enter the **Ngorongoro Crater**.  
 It's a long descent into a massive bowl of wildlife, in the coldest of morning.
@@ -391,6 +395,7 @@ But I had to waste a day here (So two days of transport wasted to See Kilwa, do 
 ## Day 17 Bagamoyo
 
 ![Kilwa](images/blog/bagamoyo.jpg)
+^*Kilwa*
 
 Short bus from Dar (1h 30 min).  
 **Bagamoyo** is a small coastal town with colonial buildings, it's like Lamu or Tanga:
@@ -422,6 +427,7 @@ It was held by a nice lady.
 ## Day 19 Mombasa
 
 ![Mombasa Old Town](images/blog/mbasa.jpg)
+^*Mombasa Old Town*
 
 Explore **Fort Jesus**, the Old Town's narrow lanes, eat Swahili street food,
 see the thousands bats, the sculptures...
@@ -497,6 +503,7 @@ I stayed two nights at **Acacia Villa Kampala**. At the time, a private room was
 ## Day 24 Kampala
 
 ![Kampala](images/blog/kampala.jpg)
+^*Kampala*
 
 Two options: Go to Jinja for rafting.
 Or, like me, visit the city a bit more in depth.
@@ -526,6 +533,7 @@ At about 7:30 PM, after eating, I continued by motorbike into the mountains. The
 ## Day 26 Rwenzori Mountains
 
 ![Rwenzori](images/blog/rwenzori.jpg)
+^*Rwenzori*
 
 Trek or hike shorter routes near the base.  
 If you're not climbing fully, there are beautiful day trails around **Ruboni Village**.
@@ -573,6 +581,7 @@ I spent three nights at **Byoona Amagara**. The food was excellent, shared books
 ## Days 29–30 Lake Bunyonyi
 
 ![Bunyonyi](images/blog/bunyoni.jpg)
+^*Bunyonyi*
 
 Quiet, scenic, dotted with small islands.  
 A perfect spot to rest and read!
@@ -603,6 +612,7 @@ On the other side, many touts immediately offered transport. I took a large, alr
 ## Day 32 Kigali
 
 ![kigali](images/blog/rwanda2.jpg)
+^*kigali*
 
 Visit the **Genocide Memorial**, check a cafe or eat some Rolex (Rolled eggs) and the see the conference center.  
 
@@ -627,6 +637,7 @@ The cooler weather and mountain views make it a pleasant place to slow down. I u
 ## Day 34 Volcanoes NP
 
 ![Volcanoes](images/blog/rwanda1.jpg)
+^*Volcanoes*
 
 Gorilla trekking if your budget allows and you want to support wildlife or...
 See them for free by doing the caldera day hike.

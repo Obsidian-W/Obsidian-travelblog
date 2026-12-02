@@ -15,6 +15,7 @@ draft: false
 ## Plov
 
 ![Uzbek plov](https://commons.wikimedia.org/wiki/Special:Redirect/file/Plov.jpg)
+^*Uzbek plov*
 
 Uzbek **plov** is rice cooked in a *kazan* with meat, onions, carrots and plenty of fat. Chickpeas, raisins, garlic or quail eggs may also be added. The rice grains remain separate and glossy.
 

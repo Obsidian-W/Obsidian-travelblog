@@ -16,6 +16,7 @@ Cette sélection garde les grands contrastes du Yunnan : karst, vieilles villes,
 ## 1. Visiter la Forêt de Pierre de Shilin
 
 ![Forêt de Pierre près de Kunming](https://commons.wikimedia.org/wiki/Special:Redirect/file/Shilin%20stone%20forest.jpg)
+^*Forêt de Pierre près de Kunming*
 
 La **Forêt de Pierre** à Shilin est le paysage karstique le plus lisible près de Kunming et la grande excursion la plus simple du centre du Yunnan. Elle justifie de garder plus qu'une nuit de transfert à Kunming ; **Green Lake**, le **temple Yuantong** et la nourriture remplissent le reste du temps en ville.
 
@@ -26,6 +27,7 @@ Combiner Shilin avec un train pour Dali le même jour impose une journée longue
 ## 2. Utiliser Dali pour le lac Erhai et les villages bai
 
 ![Lac Erhai près de Dali](https://commons.wikimedia.org/wiki/Special:Redirect/file/Erhai%20Lake%20Dali%2016.JPG)
+^*Lac Erhai près de Dali*
 
 **Dali** fonctionne parce qu'elle combine une vieille ville facile, le **lac Erhai** et des villages bai. La vieille ville est confortable mais touristique ; la meilleure journée est souvent autour du lac, avec **Xizhou** comme village le plus intéressant.
 
@@ -36,6 +38,7 @@ Kunming-Dali est maintenant simple en train. Vérifie l'horaire en direct sur 12
 ## 3. Comparer Lijiang avec Baisha et Shuhe
 
 ![Vieille ville de Lijiang](https://commons.wikimedia.org/wiki/Special:Redirect/file/Lijiang%20Old%20Town.jpg)
+^*Vieille ville de Lijiang*
 
 **La vieille ville de Lijiang** est commerciale, mais elle reste l'un des paysages urbains les plus reconnaissables du Yunnan : canaux, maisons en bois et montagne en arrière-plan. **Baisha** et **Shuhe** équilibrent la visite parce qu'elles sont plus petites et plus faciles à gérer.
 
@@ -46,6 +49,7 @@ La vieille ville est meilleure tôt le matin ou quand les groupes se dispersent.
 ## 4. Randonner sur le sentier haut de la gorge du Saut du Tigre
 
 ![Gorge du Saut du Tigre](https://commons.wikimedia.org/wiki/Special:Redirect/file/Tiger-leaping-gorge.jpg)
+^*Gorge du Saut du Tigre*
 
 La **gorge du Saut du Tigre** est la principale raison d'ajouter une vraie journée de randonnée au nord-ouest du Yunnan. Le sentier haut donne des vues sur la gorge et le versant de la montagne du Dragon de Jade, et casse la succession de vieilles villes qui peut vite dominer le voyage.
 
@@ -56,6 +60,7 @@ Vérifie les conditions locales avant de partir. Pluie, glissements de terrain, 
 ## 5. Continuer vers Shangri-La et le nord-ouest tibétain
 
 ![Monastère Songzanlin près de Shangri-La](https://commons.wikimedia.org/wiki/Special:Redirect/file/Gandan%20Sumtseling%20Monastery.jpg)
+^*Monastère Songzanlin près de Shangri-La*
 
 **Shangri-La** est l'extrémité tibétaine du nord-ouest du Yunnan. Les principaux arrêts sont **Dukezong Old Town**, le **monastère Songzanlin** et les paysages de plateau autour. La région a sa propre culture frontalière tibétaine et ne relève pas du système de permis de la Région autonome du Tibet.
 

@@ -35,8 +35,10 @@ On ne pense pas souvent à l'Azerbaïdjan, mais il a tout : architecture, cuisin
 ## Jour 1 : Arrivée à Bakou {#jour-1}
 
 ![La vieille ville de Bakou et les Flame Towers](images/blog/azer1.jpg)
+^*La vieille ville de Bakou et les Flame Towers*
 
 ![Des céramiques dans la vieille ville de Bakou](images/blog/azer2.jpg)
+^*Des céramiques dans la vieille ville de Bakou*
 
 Je suis arrivé la veille après un vol depuis la France avec une escale à Kiev, mais il faisait nuit, donc ça ne compte pas. Considérez cette journée comme le vrai départ.
 
@@ -53,6 +55,7 @@ Continuez vers le musée du Tapis et la Petite Venise, puis marchez le long du f
 ## Jour 2 : Bakou {#jour-2}
 
 ![La mosquée Heydar](images/blog/azer3.jpg)
+^*La mosquée Heydar*
 
 Le deuxième jour est consacré à la partie moderne de Bakou. Les distances sont plus importantes et vous allez davantage utiliser le métro.
 
@@ -76,6 +79,7 @@ La guide nous a expliqué les pétroglyphes, nous a laissés jouer avec la boue,
 ## Jour 4 : Xinaliq {#jour-4}
 
 ![La route vers Xinaliq](images/blog/azer4.jpg)
+^*La route vers Xinaliq*
 
 Prenez une excursion passant par Quba avant de monter jusqu'à **Xınalıq**, l'un des villages les plus élevés d'Azerbaïdjan. Comme Qobustan, il est difficile à visiter indépendamment. L'excursion que j'avais réservée n'existe plus, mais [cette visite de Quba et de Khinaliq (lien affilié)](https://www.getyourguide.com/fr-fr/baku-l1408/from-baku-quba-and-khinaliq-village-tour-t373435/?partner_id=H1N6CGH&utm_medium=online_publisher) s'en approche.
 
@@ -87,6 +91,7 @@ Préparez-vous à une très longue journée. J'ai adoré son côté quête secon
 ## Jour 5 : Sheki {#jour-5}
 
 ![Le palais des Khans de Sheki](images/blog/azer6.jpg)
+^*Le palais des Khans de Sheki*
 
 Depuis la **gare routière internationale de Bakou**, prenez un bus direct jusqu'à la gare routière centrale de Sheki. Le trajet dure environ six à sept heures. Achetez le billet à la gare ou via son service de réservation et vérifiez l'heure de départ.
 
@@ -100,6 +105,7 @@ Passez le reste de la journée dans le centre historique, au **palais des Khans 
 ## Jour 6 : Kish {#jour-6}
 
 ![Un repas avec Tim en Azerbaïdjan](images/blog/azer5.jpg)
+^*Un repas avec Tim en Azerbaïdjan*
 
 Prenez une marchroutka depuis le centre de Sheki jusqu'à **Kish**, à environ 15 à 25 minutes. Visitez l'ancienne église albanaise, puis continuez à pied vers la **forteresse de Galarsan-Gorarsan**. Prévoyez plusieurs heures, prenez de l'eau et rentrez à Sheki en marchroutka.
 

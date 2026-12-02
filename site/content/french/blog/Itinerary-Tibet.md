@@ -66,6 +66,7 @@ J'étais malade à mon arrivée et je n'ai donc pas visité le palais de Norbuli
 ## Jour 2 Drepung et Sera {#jour-2}
 
 ![Un monastère](images/blog/tibet5.jpg)
+^*Un monastère*
 
 > Les monastères de Drepung et Sera.
 
@@ -87,6 +88,7 @@ Le palais du Potala est le chef-d'œuvre de Lhassa et du Tibet. À lui seul, il 
 J'y ai consacré toute la matinée. Je l'ai observé sous tous les angles, je suis monté jusqu'en haut et j'en ai vraiment profité. Entre-temps, j'avais complètement récupéré de ma maladie, qui venait probablement d'un mauvais repas.
 
 ![Potala](images/blog/tibet1.jpg)
+^*Potala*
 
 Après le Potala, je suis descendu vers la rue Barkhor pour visiter le dernier des trois grands monastères : le Jokhang. Il y a aussi quelques musées dans le quartier et un KFC caché dans un bâtiment d'apparence traditionnelle. À moins qu'il ne soit là depuis l'Antiquité, qui sait.
 
@@ -96,6 +98,7 @@ Après le Potala, je suis descendu vers la rue Barkhor pour visiter le dernier d
 ## Jour 4 Gyantse {#jour-4}
 
 ![Route tibétaine](images/blog/tibet3.jpg)
+^*Route tibétaine*
 
 Avec un guide, il est enfin possible de quitter la ville. Direction le camp de base de l'Everest !
 
@@ -110,6 +113,7 @@ Nous avons ensuite passé la nuit à Shigatse, où j'ai très bien mangé dans u
 ## Jour 5 Camp de base de l'Everest {#jour-5}
 
 ![Devant le camp de base de l'Everest](images/blog/tibet4.jpg)
+^*Devant le camp de base de l'Everest*
 
 Après une visite rapide du petit palais de Shigatse, intéressant bien qu'assez semblable à ceux de Lhassa, nous avons pris la longue route sinueuse vers le camp de base de l'Everest. Comptez environ sept heures sur une route de montagne. Elle est en bon état, heureusement, mais le trajet reste mémorable. Depuis que j'ai perdu une partie de mon équilibre, les transports me rendent malade.
 
@@ -133,6 +137,7 @@ Nous avons dépassé les champs d'orge, traversé le désert et les dunes, franc
 Le poste-frontière de **Gyirong–Rasuwagadhi**, emprunté pendant mon voyage, a été touché par une catastrophe liée à une coulée de boue le **26 août 2026**.
 
 ![La fameuse frontière de Gyirong](images/blog/nepalborder.jpg)
+^*La fameuse frontière de Gyirong*
 
 Dernier jour !
 

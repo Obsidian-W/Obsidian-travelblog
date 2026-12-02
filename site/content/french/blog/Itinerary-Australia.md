@@ -95,6 +95,7 @@ Ensuite, on est allés aux Olgas, on a vu des chevaux sauvages en route, puis re
 ## Jour 4 : Kings Canyon {#jour-4}
 
 ![Kata Tjuta](images/blog/australia1.jpg)
+^*Kata Tjuta*
 
 Le dernier jour du circuit était consacré au **Kings Canyon Rim Walk**. La montée raide du début est la partie la plus dure ; ensuite, on marche entre les dômes de grès et le long du canyon, avec un détour qui descend au **Garden of Eden**.
 
@@ -115,6 +116,7 @@ Le repos compte, surtout après près de 18 heures de route en trois jours.
 ## Jour 5 : Darwin {#jour-5}
 
 ![Forêt inondée après les fortes pluies](images/blog/australia3.jpg)
+^*Forêt inondée après les fortes pluies*
 
 Prends l'avion d'**Alice Springs** à **Darwin**, environ deux heures seulement.
 Je recommande de partir à ce moment-là : Alice Springs n'a pas tellement plus à offrir. J'ai volé le matin, comme la plupart des départs.
@@ -128,6 +130,7 @@ Franchement, ça devrait remplir tout l'après-midi, la ville est assez grande a
 ## Jour 6 : Parc national de Kakadu, première journée {#jour-6}
 
 ![Crocodile à Darwin](images/blog/australia2.jpg)
+^*Crocodile à Darwin*
 
 > Mon excursion d'une journée à Kakadu a été annulée à cause des fortes pluies. Je suis resté à Darwin et j'ai visité le **Museum and Art Gallery of the Northern Territory**, les **George Brown Darwin Botanic Gardens** et **Crocosaurus Cove** à la place.
 > Comme c'est un itinéraire, je garde ici ce que j'étais censé faire.

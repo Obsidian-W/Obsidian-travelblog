@@ -74,6 +74,12 @@ ul {
   }
 }
 
+@media (min-width: 992px) {
+  .section.article-section {
+    padding-top: 1rem;
+  }
+}
+
 .border-default {
   border-color: $border-color !important;
 }

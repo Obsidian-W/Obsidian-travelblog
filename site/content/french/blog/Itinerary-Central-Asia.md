@@ -115,6 +115,7 @@ S'ils ne sont pas disponibles, [ce circuit de trois jours en jeep avec camping d
 ## Jour 2 Torysh et Sherkala {#jour-2}
 
 ![Paysages du Mangystau](images/blog/mangystau3.jpg)
+^*Paysages du Mangystau*
 
 Nous sommes partis tôt d'Aktau en 4×4, entre les immeubles et les puits de pétrole de la périphérie. Après la pluie, la steppe était étonnamment verte. Chameaux, dromadaires, chevaux et chèvres s'y promenaient librement.
 
@@ -125,6 +126,7 @@ Puis **Sherkala**, une grande montagne isolée, avec les vestiges d'un village m
 ## Jour 3 Plateau de Bozjyra {#jour-3}
 
 ![Plateau de Bozjyra](images/blog/mangystau.jpg)
+^*Plateau de Bozjyra*
 
 Nous avons plié les tentes et traversé le **plateau d'Oust-Ourt**, en passant par des villages du désert et une ville pétrolière avant **Bozjyra**.
 
@@ -137,6 +139,7 @@ La pluie et le vent nous ont ensuite obligés à déplacer le camp vers un endro
 ## Jour 4 Canyon Tiramisu et Boktu {#jour-4}
 
 ![Canyon Tiramisu](images/blog/mangystau2.jpg)
+^*Canyon Tiramisu*
 
 Au **canyon Tiramisu**, les strates blanches et brunes traversent les falaises. Là aussi, beaucoup de fossiles. Nous avons fait un détour par le **mont Boktu**, avec des mirages au-dessus du désert brûlant.
 
@@ -145,6 +148,7 @@ Retour à **Aktau** en fin de journée.
 ## Jour 5 Arrivée à Astana {#jour-5}
 
 ![Astana](images/blog/astana.jpg)
+^*Astana*
 
 J'ai pris un vol tôt le matin pour **Astana**. Le train aurait été beaucoup trop long !
 
@@ -165,6 +169,7 @@ Le **bus 12** figure parmi les lignes desservant la Grande Mosquée sur [Visit A
 ## Jour 7 Aqmola et Alzhir {#jour-7}
 
 ![Mémorial d'Alzhir](images/blog/aqmola.jpg)
+^*Mémorial d'Alzhir*
 
 J'ai trouvé le bus avec Yandex et rejoint Aqmola en une heure environ.
 
@@ -179,6 +184,7 @@ Billets sur le site des [chemins de fer du Kazakhstan](https://bilet.railways.kz
 ## Jour 8 Almaty {#jour-8}
 
 ![Almaty](images/blog/almaty.jpg)
+^*Almaty*
 
 Arrivée à **Almaty**, une ville historique qui n'a pas vraiment conservé son histoire.
 
@@ -193,6 +199,7 @@ La ville me rappelle Grenoble, le Chicago français, sans la délinquance. C'est
 ## Jour 9 Grand lac d'Almaty {#jour-9}
 
 ![Grand lac d'Almaty](images/blog/almaty2.jpg)
+^*Grand lac d'Almaty*
 
 Je suis parti avec un ami vers le **Grand lac d'Almaty**, un peu tard à cause de retards.
 
@@ -205,6 +212,7 @@ Au coucher du soleil, le paysage était spectaculaire. Enfin un bon point !
 ## Jour 10 Canyons et lacs {#jour-10}
 
 ![Lacs et canyons près d'Almaty](images/blog/almaty3.jpg)
+^*Lacs et canyons près d'Almaty*
 
 Réservez l'un des nombreux circuits d'Almaty vers **Kolsai**, **Kaindy** et le **canyon de Charyn**.
 
@@ -239,6 +247,7 @@ Environ **cinq heures**, frontière comprise. Il y avait des départs tout au lo
 ## Jour 13 Bichkek {#jour-13}
 
 ![Bichkek](images/blog/bishkek.jpg)
+^*Bichkek*
 
 Bichkek est plate, étendue et assez peu inspirante. Une partie de son petit centre était encore en travaux.
 
@@ -257,6 +266,7 @@ J'ai trouvé le bus sur Yandex. Le **bus 1** dessert le parc ; son itinéraire u
 ## Jour 15 Kyzart à Song-Kul {#jour-15}
 
 ![Song-Kul](images/blog/songkul1.jpg)
+^*Song-Kul*
 
 Trois jours à **Song-Kul**, à cheval, en dormant dans des yourtes.
 
@@ -283,6 +293,7 @@ J'avais réservé mon trek séparément. [Ce voyage de trois jours à Song-Kul a
 ## Jour 18 Karakol {#jour-18}
 
 ![Karakol](images/blog/karakol.jpg)
+^*Karakol*
 
 **Karakol** se trouve entre le **lac Issyk-Kul** et le Tian Shan.
 
@@ -295,6 +306,7 @@ Les cafés accueillaient beaucoup de visiteurs russes et européens. Avec plus d
 ## Jour 19 Jeti-Ögüz {#jour-19}
 
 ![Jeti-Ögüz](images/blog/karakol2.jpg)
+^*Jeti-Ögüz*
 
 Le dimanche, commencez au **marché aux animaux** de Karakol : on y vend vaches, chevaux et moutons. Si ce n'est pas dimanche, consacrez davantage de temps aux belles randonnées de Jeti-Ögüz.
 
@@ -335,6 +347,7 @@ Toute la nuit, assis avec une famille de quatre personnes sur une seule rangée.
 ## Jour 22 Och et départ pour le Pamir {#jour-22}
 
 ![Départ vers le Pamir](images/blog/pamir1.jpg)
+^*Départ vers le Pamir*
 
 **Och** m'a semblé plus ouzbèke que Bichkek ou Karakol, mais étonnamment moderne : bubble tea, glaces, pizzas et bars. Certains quartiers étaient en reconstruction.
 
@@ -361,6 +374,7 @@ Honnêtement, l'un des plus beaux endroits du Kirghizistan.
 ## Jour 25 Lac Karakul {#jour-25}
 
 ![Lac Karakul](images/blog/pamir2.jpg)
+^*Lac Karakul*
 
 Après une matinée de route depuis le pic Lénine, nous avons franchi la frontière puis rejoint le **lac Karakul**, vers [**3 900 m**](https://mfa.tj/en/berlin/view/9082/karakul-lake).
 
@@ -377,6 +391,7 @@ Arrêt près d'un étang transparent plein de poissons, puis **Alichur**, où vi
 ## Jour 27 Langar et Wakhan {#jour-27}
 
 ![Vallée du Wakhan](images/blog/pamir3.jpg)
+^*Vallée du Wakhan*
 
 Départ d'**Alichur** pour **Langar**, près de la frontière afghane. En route, arrêt à un lac d'altitude et **trois heures de randonnée**, jusqu'à environ **4 800 m**, parmi marmottes et fleurs sauvages.
 
@@ -387,6 +402,7 @@ La maison d'hôtes de Langar avait de l'eau chaude et de l'électricité, rares 
 ## Jour 28 Yamchun {#jour-28}
 
 ![Forteresse de Yamchun](images/blog/pamir4.jpg)
+^*Forteresse de Yamchun*
 
 Vers **Khorog**, arrêt à la **forteresse de Yamchun**, dont les ruines dominent le Wakhan et l'Afghanistan.
 
@@ -403,6 +419,7 @@ Sur place, lessive et repos. À part se reposer et regarder l'Afghanistan de loi
 ## Jour 30 Douchanbé {#jour-30}
 
 ![Vers Douchanbé](images/blog/pamir5.jpg)
+^*Vers Douchanbé*
 
 La dernière journée comprend un belvédère sur l'Afghanistan, la **forteresse de Hulbuk** et son petit musée, puis le **réservoir de Nurek**. Les chauffeurs ont continué à bon rythme : arrivée vers **16 h** à **Douchanbé**, avec enfin une connexion Internet.
 
@@ -413,6 +430,7 @@ C'est peut-être mieux à moto, comme beaucoup le font ; cela participe sans dou
 ## Jour 31 Panjakent {#jour-31}
 
 ![Panjakent](images/blog/penjakent.jpg)
+^*Panjakent*
 
 Depuis **Douchanbé**, comptez **quatre à cinq heures en voiture** jusqu'à **Panjakent**, près de l'Ouzbékistan.
 
@@ -429,6 +447,7 @@ C'est pratique avant de rejoindre l'Ouzbékistan. J'ai surtout suivi d'autres vo
 ## Jour 33 Vers Khujand {#jour-33}
 
 ![Khujand](images/blog/khujand.jpg)
+^*Khujand*
 
 Taxi partagé de **Panjakent à Khujand**, environ **quatre heures**.
 
@@ -447,6 +466,7 @@ Vous trouverez un village reconstitué, un bâtiment rappelant ceux d'Ouzbékist
 ## Jour 35 Arrivée à Tachkent {#jour-35}
 
 ![Tachkent](images/blog/tashkent.jpg)
+^*Tachkent*
 
 Depuis **Khujand**, longues files au soleil côté tadjik et un seul bâtiment pour les passeports. Le côté ouzbek a été plus rapide, puis marchroutka bondée et détours en banlieue avant **Tachkent**.
 
@@ -463,6 +483,7 @@ En surface, mosaïques soviétiques et grands bâtiments de béton bordent les b
 ## Jour 37 Tachkent à Samarcande {#jour-37}
 
 ![Samarcande](images/blog/samarkand.jpg)
+^*Samarcande*
 
 Le bus matinal m'a déposé à **Samarcande** en début d'après-midi. Départ de **Tashkent Avtovokzal**, près du **métro Olmazor**, avenue Bunyodkor : environ **quatre à cinq heures**.
 
@@ -483,6 +504,7 @@ Le train **Samarcande–Boukhara** prend **une heure et demie à trois heures**,
 ## Jour 39 Vieille ville de Boukhara {#jour-39}
 
 ![Boukhara](images/blog/bukhara.jpg)
+^*Boukhara*
 
 Ruelles étroites, murs couleur sable et cours entre mosquées et médersas.
 
@@ -499,6 +521,7 @@ Le train pour **Khiva** part de Kagan : environ **3 h 20 à 5 h 40**, selon le s
 ## Jour 41 Vers Khiva {#jour-41}
 
 ![Khiva](images/blog/khiva.jpg)
+^*Khiva*
 
 Le train traverse la steppe jusqu'à **Khiva**. Dans les murs d'**Ichan Kala**, les rues passent entre maisons de terre, médersas et minarets carrelés.
 
@@ -513,6 +536,7 @@ Le **festival du Melon** animait les rues avec musique et défilés, tandis que 
 ## Jour 43 Nukus {#jour-43}
 
 ![Karakalpakstan](images/blog/karakalpakstan.jpg)
+^*Karakalpakstan*
 
 De **Khiva à Nukus**, comptez **trois à quatre heures de route**, environ **200 km**.
 
@@ -575,6 +599,7 @@ Après un détour interminable et une piste défoncée, j’ai enfin atteint **l
 On a visité le site de nuit pour profiter des flammes et du ciel étoilé.
 
 ![Darvaza et moi](images/blog/turkmenistan3.jpg)
+^*Darvaza et moi*
 
 Sympa, non ?
 
@@ -583,6 +608,7 @@ Sympa, non ?
 ## Jour 46 : Darvaza {#jour-46}
 
 ![Darvaza](images/blog/turkmenistan4.jpg)
+^*Darvaza*
 
 > Ce jour se mélange un peu avec le précédent, désolé 😅
 
@@ -611,6 +637,7 @@ Juste profité de la ville, à ma manière.
 ## Jour 47 : Achgabat {#jour-47}
 
 ![Achgabat de nuit](images/blog/turkmenistan.jpg)
+^*Achgabat de nuit*
 
 Selon ton circuit, tu auras peut-être plus de temps pour explorer la capitale.  
 Je te le conseille vivement.

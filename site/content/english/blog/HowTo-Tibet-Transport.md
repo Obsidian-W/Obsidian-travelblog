@@ -16,6 +16,7 @@ draft: true
 Operational transport and permit-related details were checked in August 2026 where stated.
 
 ![Lhasa railway station](https://commons.wikimedia.org/wiki/Special:Redirect/file/Lhasa%20train%20station.JPG)
+^*Lhasa railway station*
 
 ## Note: Chinese vs Indians vs the rest
 

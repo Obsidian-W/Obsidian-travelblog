@@ -4,7 +4,7 @@
 {{ if or (eq .Section "post") (eq .Section "posts") (eq .Section "blog") (eq .Section "blogs") (eq .Section "news") (eq
 .Section "categories") (eq .Section "tags") }}
 
-<section class="section bg-white">
+<section class="section article-section bg-white">
   <div class="container">
     <div class="row section pt-0">
       <div class="col-12 col-lg-9 mx-auto">
@@ -48,7 +48,7 @@
         {{ end }}
 
         <div class="content">
-          {{ .Content }}
+          {{ partial "blog-photo-captions.html" .Content }}
         </div>
         {{ if or (in .Params.categories "Morocco") (in .Params.categories "Maroc") }}
         <script type="text/plain" data-consent="ads" async src="https://tpwgts.com/content?currency=EUR&promo_id=4497&campaign_id=137&powered_by=true&amount=3&category=2&city_id=289&locale=en-US&shmarker=797834&trs=593193" charset="utf-8"></script>
