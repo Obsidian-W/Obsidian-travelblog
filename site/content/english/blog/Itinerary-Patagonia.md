@@ -149,7 +149,6 @@ Then I got invited by some youth for tea with honey. They smoked pot, prepared t
 ## Day 6 El Chalten day trip
 
 ![El Chalten](images/blog/patagonia4.jpg)
-
 ^ See my picture of El Chalten, I had a shitty weather indeed.
 
 I booked a full-day trip from El Calafate to **El Chaltén**.
