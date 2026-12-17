@@ -23,16 +23,22 @@ Chile is Looong, so while I started from Bolivia, you can also start from Argent
 I'd say that Chile is best as a continuation of another trip.
 Nonetheless, if it's not the case, don't be worried, I have something for more days than I did and ways to get a better progression with only one backtracking (Santiago is in the middle so you will have to!)
 
+{{< worth-o-meter score="7.5" >}}
+While not my favourite country, Chile has a little something that is magical. Perhaps its strong alternative cultures, its european roots the whole country keeps while in remote lands.
+And, ah this said remoteness, at times, it really feels like you're at the end of the world. The cities were the most disappointing part actually, the nature was what kept me going.
+Well worth two weeks, perhaps three if you focus on this loooong booooy.
+{{< /worth-o-meter >}}
+
 # Itinerary done quick
 
 ## Chile and Patagonia
 
 | Day | Destination | Notes |
 |:----:|:-----------:|:-----:|
-| Day 1 | [San Pedro de Atacama](#day-1-san-pedro-de-atacama) | Town, Valle de la Luna and sunset |
+| Day 1 | [San Pedro de Atacama](#day-1-san-pedro-de-atacama) | Town and adobe centre |
 | Day 2 | [Atacama Desert](#day-2-atacama-desert) | El Tatio, high-altitude lakes or salt flats |
 | Day 3 | [Valle de la Luna](#day-3-valle-de-la-luna) | Booked excursion from San Pedro |
-| Day 4 | [Santiago](#day-4-santiago) | Calama connection and first evening in Santiago |
+| Day 4 | [Santiago](#day-4-santiago-layover) | Calama connection and first evening in Santiago |
 | Day 5 | [Punta Arenas](#day-5-punta-arenas) | Strait of Magellan, centre and Cerro de la Cruz |
 | Day 6 | [Puerto Natales](#day-6-puerto-natales) | Museum, waterfront and old pier |
 | Day 7 | [Torres del Paine](#day-7-torres-del-paine) | Full-day photography tour |
@@ -40,7 +46,10 @@ Nonetheless, if it's not the case, don't be worried, I have something for more d
 | Day 9 | [El Calafate](#day-9-el-calafate) | Avenida del Libertador and Laguna Nimez |
 | Day 10 | [El Chalten](#day-10-el-chalten) | Road trip and winter hiking |
 | Day 11 | [Perito Moreno](#day-11-perito-moreno) | Glacier viewpoints |
-| Day 12 | [Punta Arenas](#day-12-punta-arenas) | Return through Puerto Natales |
+| Day 12 | [Punta Arenas](#day-12-back-to-punta-arenas) | Return through Puerto Natales |
+| Day 13 | [Santiago](#day-13-santiago) | La Moneda, Bellavista and Cerro San Cristóbal |
+| Day 14 | [Viña del Mar](#day-14-viña-del-mar) | Day trip to the coast and Valparaíso |
+| Day 15 | [Santiago](#day-15-santiagodeparture) | Last walk and departure |
 
 ## Day 1: San Pedro de Atacama
 
@@ -106,7 +115,7 @@ So the itinerary will do that.
 
 This will take most of a day, so this isn't easy by any mean.
 
-If you have time in Chile, you may not go to Patagonia straight away. You can stop in Santiago (See day XX), Viña del Mar, perhaps south to Puerto Montt.
+If you have time in Chile, you may not go to Patagonia straight away. You can stop in Santiago (See [Day 13](#day-13-santiago)), Viña del Mar, perhaps south to Puerto Montt.
 But for patagonia, you need to fly.
 
 

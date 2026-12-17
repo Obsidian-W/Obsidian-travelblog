@@ -34,6 +34,8 @@ Avant de plonger dans le récit, quelques considérations :
 - L’Éthiopie est chère et vaste  
 - Une guerre civile a éclaté autour de 2020, et le pays reste encore secoué  
 
+> **Sécurité, décembre 2026 :** le gouvernement britannique déconseille tout voyage dans la **région Amhara**, qui couvre Gondar, le Simien, Bahir Dar et Lalibela, en raison du conflit armé, avec notamment des attaques sur la route Addis-Abeba–Bahir Dar. Le Tigré et une partie de l'Afar font l'objet du même avis. L'assurance voyage peut ne pas couvrir les zones concernées.
+
 ---
 
 Note : cet article logistique peut aussi être utile  
@@ -277,6 +279,12 @@ J’ai dormi dans un hôtel immonde : pas d’eau, pas de toilettes, mais plein 
 ## Plus de temps ?
 
 Je remplacerais Bahir Dar par **Dalol**, ou je l'ajouterais avec davantage de temps, si les conditions permettent l'accès. Le problème de l'Éthiopie est l'état des routes : on repasse souvent par Addis, une ville que je n'ai pas aimée.
+
+**Dalol** et la **dépression du Danakil** se visitent en circuits de 2 à 4 jours, généralement depuis **Mekele** ou **Semera**, permis, 4x4 et escorte armée compris. Les circuits dépendent de la situation sécuritaire : en décembre 2026, le Tigré et une partie de l'Afar sont déconseillés.
+
+## Avec moins de jours
+
+Pour deux semaines, garde le circuit nord (jours 1 à 13 : Gondar, le Simien, Bahir Dar, Lalibela et Harar) et laisse de côté la vallée de l'Omo. Ou supprime Harar et son vol.
 
 ## Dernières pensées
 

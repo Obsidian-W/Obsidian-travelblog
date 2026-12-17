@@ -590,3 +590,19 @@ Dernier café, un peu de shopping ou simplement du repos avant le vol retour.
 Cet article existe surtout parce que j'ai pu l'extraire de mon grand itinéraire africain ; il ne prétend pas tout couvrir.
 
 ---
+
+## Plus de jours ?
+
+**Kilimandjaro** : je n'ai randonné qu'à son pied depuis Moshi. L'ascension prend **6 à 8 jours** selon la voie (Machame, Lemosho ou Marangu), à réserver auprès d'un opérateur à Moshi ou Arusha.
+
+**Lamu**, sur la côte nord du Kenya : une vieille ville swahilie, des boutres et presque aucune voiture. Prends un vol depuis Nairobi ou Mombasa jusqu'à Manda, puis le bateau pour traverser. Compte deux ou trois jours.
+
+## Avec moins de jours
+
+Prends un vol de **Dar es Salaam à Entebbe** au lieu de traverser le Kenya par la route. Ça supprime Mombasa et Nairobi (jours 18 à 22) et la longue route vers l'Ouganda.
+
+## Notes pratiques
+
+- **Visa** : l'**East Africa Tourist Visa** couvre le **Kenya, l'Ouganda et le Rwanda** (pas la Tanzanie) pour **100$**, 90 jours, entrées multiples entre les trois. Fais la demande sur le portail du pays par lequel tu entres en premier, et entre bien par ce pays.
+- **Fièvre jaune** : garde le certificat sur toi tout le voyage. L'Ouganda le contrôle à l'arrivée, et les frontières terrestres de la région le demandent.
+- **M-Pesa** : l'argent mobile est partout au Kenya et en Tanzanie. Avec une carte SIM locale enregistrée sur ton passeport, tu paies boutiques, bus et guesthouses depuis ton téléphone.

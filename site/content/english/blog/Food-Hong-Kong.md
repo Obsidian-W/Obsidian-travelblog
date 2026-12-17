@@ -103,11 +103,3 @@ I love them so much. Especially the one seasoned with cumin.
 ## Water
 
 The [Water Supplies Department](https://www.wsd.gov.hk/en/water-safety/water-safety-in-buildings/index.html) supplies safe drinking water, but a building's tanks and plumbing can affect its quality at the tap.
-
-## Sources
-
-- [Hong Kong Tourism Board: dim sum](https://www.discoverhongkong.com/eng/food-and-drink/a-beginner-s-guide-to-dim-sum-must-order-dishes.html).
-- [Hong Kong Tourism Board: cha chaan teng](https://www.discoverhongkong.com/eng/food-and-drink/must-visit-cha-chaan-tengs.html).
-- [Hong Kong Tourism Board: dai pai dong](https://www.discoverhongkong.com/eng/food-and-drink/must-visit-dai-pai-dongs.html).
-- [Hong Kong Talent Engage: local food](https://www.hkengage.gov.hk/en/essentials/living/hong-kong-must-try-foods).
-- [Hong Kong Tourism Board: Ho To Tai Noodle](https://www.discoverhongkong.com/eng/place-to-go/travel.guide-ho-to-tai-noodle.html).

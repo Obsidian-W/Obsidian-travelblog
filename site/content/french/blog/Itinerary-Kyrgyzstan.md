@@ -178,3 +178,7 @@ Och m'a été utile comme point de départ pour le Pamir. Sinon, je la sauterais
 On combine souvent le Kirghizistan et le Kazakhstan via Almaty. [Des travaux élargissent les portions chargées de la route Almaty–Bichkek](https://www.gov.kz/memleket/entities/transport/press/news/details/1260899?lang=ru).
 
 On entend parler d'une future liaison de deux heures : je connais le coin, ça prendra du temps. Beaucoup de temps. Mais la route est bien prévue.
+
+## Avec moins de jours
+
+Pour huit jours, arrêtez-vous à Karakol (jours 1 à 8) et revenez à Bichkek, sans Och ni le début de la route du Pamir.

@@ -123,7 +123,10 @@ Cet article existe surtout parce que j'ai pu l'extraire de mon grand itinéraire
 
 ## Jour X – Alternatives depuis Kigali {#jour-x}
 
-- Explorer le **Parc National du Nord**  
+**Parc national de Nyungwe**, au sud-ouest : suivi des chimpanzés et passerelle dans la canopée. Compte deux jours, c'est à environ 5 heures de route de Kigali.
+
+**Parc national de l'Akagera**, à l'est, c'est le parc de safari du Rwanda, à environ 2:30 heures de Kigali. Une journée suffit ; une nuit dans le parc donne plus de safaris.
+
 - Descendre au sud vers **Bujumbura** (Burundi)  
 - Partir au sud-est vers **la Tanzanie**  
 - Remonter au nord-ouest vers **l’Ouganda**  

@@ -215,3 +215,7 @@ Osh was useful to me because it is the main departure point for the Pamir Highwa
 Kyrgyzstan is often combined with Kazakhstan through Almaty. [Work is underway to widen busy sections of the Almaty–Bishkek road](https://www.gov.kz/memleket/entities/transport/press/news/details/1260899?lang=ru).
 
 You may hear predictions of a future two-hour connection: I know the place well, it will take time. A lot of time. But the road is indeed planned.
+
+## Fewer days?
+
+For eight days, stop in Karakol (Days 1–8) and go back to Bishkek, skipping Osh and the start of the Pamir Highway.

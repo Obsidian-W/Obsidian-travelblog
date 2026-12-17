@@ -143,15 +143,3 @@ Il est particulièrement associé au **Souss-Massa, autour d'Agadir et de Taroud
 On trouve aussi de l'amlou aux graines de courge : j'en achète dans une boutique marocaine à Rennes. Mon colocataire m'a expliqué que c'était peu courant, plutôt une nouveauté pour les jeunes.
 
 L'huile d'argan **alimentaire** a un goût grillé de noix. L'huile cosmétique est destinée à la peau et aux cheveux : vérifie l'étiquette avant d'en acheter pour la cuisine.
-
-## Sources consultées
-
-- [Office National Marocain du Tourisme - spécialités typiques du Maroc](https://visitmorocco.com/fr/informations-pratiques/d%C3%A9guster) : tanjia, rfissa, pastilla, ghriba, pâtisseries, boissons et plats principaux.
-- [Office National Marocain du Tourisme - gastronomie](https://www.visitmorocco.com/fr/decouvrir-le-maroc/gastronomie) : contexte régional, épices, plats et pâtisseries.
-- [Office National Marocain du Tourisme - shopping à Agadir-Taghazout](https://www.visitmorocco.com/fr/voyage/agadir-taghazout/shopping) : produits à base d'argan et contexte régional.
-
-### Autres sources
-
-- [Moroccan National Tourist Office - Food & Drinks](https://www.visitmorocco.com/en/travel-info/food-drinks)
-- [Moroccan National Tourist Office - Gastronomy](https://www.visitmorocco.com/en/discover-morocco/gastronomy)
-- [Moroccan National Tourist Office - Agadir-Taghazout shopping](https://www.visitmorocco.com/en/travel/agadir-taghazout/shopping)

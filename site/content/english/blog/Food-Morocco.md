@@ -93,9 +93,3 @@ Food is usually halal, which is a nice plus, unless you would rather eat Jhatka 
 ## What survives the journey home
 
 Amlou travels only in a properly sealed jar. Ghriba and cornes de gazelle need a rigid box. Sellou withstands pressure but needs a tightly sealed bag or container. Dates travel well when they are firm and boxed; very soft varieties are easily crushed in a warm backpack. (In France, dates are so inexpensive (and sometimes grown locally) so, for my fellow frenchmen, don't bother bringing this kind of dates.)
-
-## Source log
-
-- [Office National Marocain du Tourisme: food and drinks](https://www.visitmorocco.com/en/travel-info/food-drinks).
-- [Office National Marocain du Tourisme: gastronomy](https://www.visitmorocco.com/en/discover-morocco/gastronomy).
-- [Office National Marocain du Tourisme: Agadir-Taghazout](https://www.visitmorocco.com/en/travel/agadir-taghazout/shopping).

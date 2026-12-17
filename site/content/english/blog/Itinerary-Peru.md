@@ -165,7 +165,7 @@ It's 2–3 hours for the museum and archaeological visit, plus an hour or so of 
 
 Return to Trujillo for the night, well needed after so man night buses (and buses, lol)
 
-## Day 7 & 8: Chan Chan & Huanchaco
+## Day 7: Chan Chan
 
 Go west from Trujillo to **Chan Chan**, the adobe capital of the Chimú kingdom. Begin with the **site museum** for the model of the city and its ceramics, then continue to the **Nik An palace complex**.
 The tall earthen walls hide ceremonial plazas, corridors with fish and bird reliefs, lattice-like friezes and a large water reservoir.
@@ -551,3 +551,9 @@ For more hiking from **Huaraz**, the **Santa Cruz trek** adds **four days** thro
 **Cajamarca** adds **two or three days inland from Trujillo**. The centre has the **Cuarto del Rescate**, associated with Atahualpa’s captivity, and a walk up **Santa Apolonia** for views over the city. Outside town, **Cumbemayo** combines a walk among tall volcanic rock formations with a pre-Inca aqueduct cut into the stone. [This four-hour Cumbemayo tour (affiliate link)](https://www.getyourguide.com/es-es/cajamarca-l116362/cajamarca-explora-el-complejo-arqueologico-de-cumbemayo-t563029/?partner_id=H1N6CGH&utm_medium=online_publisher) starts from 30€, with entry and pickup near the Plaza de Armas included; its published schedule is approximately **09:00–13:00**. Another day allows time for the rock-cut burial niches at **Ventanillas de Otuzco** and the thermal baths at **Baños del Inca**. Buses from Trujillo to Cajamarca take roughly **7:00**; Línea lists departures between **10:00 and 22:55**.
 
 **Máncora and Punta Sal** add **two or three beach days farther north**. Máncora has surf schools, beachfront restaurants and a long sandy beach; **Las Pocitas**, south of town, extends the coastal walks. **Punta Sal**, about **23 km north of Máncora**, adds another broad sandy bay. The beaches have **no admission charge**. From Chiclayo, buses to Máncora take about **6:00**, with advertised fares from 45 soles (11,50€). This extends the coastal route through Chiclayo towards Tumbes and the Ecuadorian border.
+
+## Fewer days?
+
+**Three weeks:** drop the northern loop (Trujillo, Chan Chan and Huanchaco, Days 6–8) and go **Huaraz → Lima → Paracas**.
+
+**Two weeks:** **Lima → Paracas and Huacachina → Arequipa and Colca → Cusco and the Salkantay trek**, skipping Huaraz and the Amazon.

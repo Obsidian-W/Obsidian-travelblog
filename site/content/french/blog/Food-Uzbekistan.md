@@ -6,7 +6,7 @@ image: "https://commons.wikimedia.org/wiki/Special:Redirect/file/Plov.jpg"
 categories: ["Cuisine", "Ouzbékistan", "Asie centrale"]
 continents: ["Asie"]
 ai_generated: true
-draft: true
+draft: false
 ---
 
 > Note : cet article a été généré avec l'aide de l'IA, puis vérifié et édité à partir des sources listées en fin d'article.
@@ -29,8 +29,3 @@ Les **samsa à la courge** ont une farce plus douce et plus sucrée.
 Le **non** est un pain rond au tandir, marqué au centre avec un *chekich*. Le motif empêche le milieu de gonfler tandis que le bord monte. Le pain de Samarcande a une croûte ferme et une mie serrée. On trouve les miches locales au **Siab Bazaar**, avec fruits, noix et douceurs. À Tachkent, le **Chorsu Bazaar** vend aussi pain, fruits secs, noix et épices.
 
 Autres plats courants : **lagman**, nouilles avec viande et légumes ; **manti**, grands raviolis vapeur ; **shashlik**, brochettes grillées souvent composées de viande et de gras de mouton. Les brochettes sont généralement vendues à la pièce, avec pain, oignon et thé à part. Ces plats sont plus faciles à trouver toute la journée que le plov.
-
-## Sources consultées
-
-- [Uzbekistan: national cuisine](https://gov.uz/en/pages/national_foods).
-- [Uzbekistan Travel: Samarkand food and Siab Bazaar](https://uzbekistan.travel/en/i/samarkand/).

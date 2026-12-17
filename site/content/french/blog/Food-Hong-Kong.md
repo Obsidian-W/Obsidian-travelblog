@@ -70,11 +70,3 @@ Comme en Chine continentale, au Vietnam, au Cambodge et à Macao, on trouve des 
 ## Eau
 
 Le [Water Supplies Department](https://www.wsd.gov.hk/en/water-safety/water-safety-in-buildings/index.html) fournit une eau potable, mais les réservoirs et canalisations du bâtiment peuvent en affecter la qualité au robinet.
-
-## Sources consultées
-
-- [Hong Kong Tourism Board: dim sum](https://www.discoverhongkong.com/eng/food-and-drink/a-beginner-s-guide-to-dim-sum-must-order-dishes.html).
-- [Hong Kong Tourism Board: cha chaan teng](https://www.discoverhongkong.com/eng/food-and-drink/must-visit-cha-chaan-tengs.html).
-- [Hong Kong Tourism Board: dai pai dong](https://www.discoverhongkong.com/eng/food-and-drink/must-visit-dai-pai-dongs.html).
-- [Hong Kong Talent Engage: local food](https://www.hkengage.gov.hk/en/essentials/living/hong-kong-must-try-foods).
-- [Hong Kong Tourism Board: Ho To Tai Noodle](https://www.discoverhongkong.com/eng/place-to-go/travel.guide-ho-to-tai-noodle.html).

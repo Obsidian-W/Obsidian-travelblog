@@ -15,6 +15,12 @@ I travelled through Georgia in 2019, between Azerbaijan and Armenia. This is the
 
 > **Part of a larger journey:** This focused Georgia guide is adapted from my [complete Caucasus itinerary](/blog/itinerary-caucasus/). Use this page for the Georgia day-by-day detail; use the complete trip for the cross-border route through Azerbaijan, Georgia and Armenia.
 
+{{< worth-o-meter score="9" >}}
+Georgia is a lovely mountainous country, full of wonderful landscapes, food to die for, plenty of wine to drink and unique architecture.
+I'd really rate Georgia as a traveller's secret, a hidden gem worth a week or two of your time.
+Easily one of my favourite trip.
+{{< /worth-o-meter >}}
+
 # Itinerary done quick
 
 ## 🇬🇪 Georgia

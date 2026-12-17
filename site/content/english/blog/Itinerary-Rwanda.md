@@ -160,7 +160,11 @@ Use the last day for shopping, coffee, or just resting before your flight.
 
 ## More days? 
 
-- Visit the National park north (Nice for safaris, I've heard)
+**Nyungwe National Park**, in the south-west: chimpanzee tracking and the canopy walkway. Allow two days, it's about 5 hours by road from Kigali.
+
+**Akagera National Park**, in the east, is Rwanda's safari park, about 2:30 hours from Kigali. A day trip works; a night inside the park gives you more game drives.
+
+
 - Go further south to Bujumbura
 - Go south East to Tanzania
 - Go North West to Uganda

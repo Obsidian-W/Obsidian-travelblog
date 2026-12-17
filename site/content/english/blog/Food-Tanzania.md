@@ -62,8 +62,3 @@ I ate at **Forodhani Gardens** in Stone Town on my **2023 trip** and found it ov
 Tanzania grows coffee around Kilimanjaro and in other highland areas. Coffee-farm visits are available in the Chagga villages near Moshi.
 
 Fresh passion fruit, mango and tamarind juices are widely available, alongside drinks made from diluted syrup. Avocado juice is particularly thick and filling.
-
-## Source log
-
-- [Embassy of Tanzania: traditional foods](https://www.us.tzembassy.go.tz/tanzania/category/people-and-culture).
-- [Visit Tanzania: cultural tourism and coffee](https://www.visittanzania.org/experiences-in-tanzania/cultural-tourism/).

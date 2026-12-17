@@ -292,4 +292,10 @@ Here are a few ideas to stretch the trip!
 Add a day for the casinos in Macau or spend one more night in Guangzhou to have more leisure!
 You can also add a day in Hong Kong for hiking, it's a hiking paradise after all :)
 
+**Dragon's Back**, on Hong Kong Island, is the classic ridge hike: bus 9 from Shau Kei Wan MTR to To Tei Wan, then down to Big Wave Bay or Shek O beach. **Lamma Island** is the alternative: ferry from Central Pier 4 to Yung Shue Wan, walk across the island to Sok Kwu Wan, then take the ferry back.
+
+**Foshan** is a half day from Guangzhou on the Guangfo metro line. Get off at **Zumiao** for the **Ancestral Temple / 祖庙**, then walk through Lingnan Tiandi next door.
+
+**Kaiping Diaolou / 开平碉楼**, the UNESCO-listed fortified watchtowers, take a full day from Guangzhou: around 2–3 hours to Kaiping, then on to the village clusters of **Zili** and **Majianglong**.
+
 I heard Dongguan was also a city like by older men, apparently, it's sin city. Absolutely not my thing. I won't comment about that.

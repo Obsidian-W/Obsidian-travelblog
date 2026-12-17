@@ -413,6 +413,8 @@ Apparently, there are public bus near the tourist bus station, I didn't check, I
 After or instead of the Canyon, spend the evening around **Zhongnanmen Ancient City** and the riverfront, where the public streets are free, the sights pretty, ~take me down to Zhongnamen city~.
 Note: Once again food is offered from the various shops (Free meal of snacks)! Also, expect a lot of matcha stuff, it's produced massively around Tongren.
 
+For a short walk, start at **Zhongnan Gate / 中南门**, then follow the old streets past **Feishan Palace / 飞山宫**, the **Fanjing Academy / 梵净书院** and the **Confucian Temple / 府文庙**. Finish on the **Jinjiang / 锦江** riverfront, where the old town's lights reflect on the water after dark. The old town itself is small; with the river, allow about **1:30–2 hours**.
+
 ### Mount Fanjing / Fanjingshan
 
 To reach Fanjingshan from Tongren, use the **East Gate in Jiangkou** for the standard sightseeing-bus and cable-car route. Allow around **1:30–2 hours** by scheduled tourist coach and **60 RMB (7,5€)** each way. They start from the Tourist bus station, opposite of the train station (And a bit farther, it's really the opposite road).

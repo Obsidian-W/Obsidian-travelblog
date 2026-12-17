@@ -15,6 +15,12 @@ draft: false
 
 J'ai traversé la Géorgie en 2019, entre l'Azerbaïdjan et l'Arménie. Voici les six journées que j'ai réellement faites ; les idées à la fin correspondent aux étapes que j'avais prévues avant de devoir raccourcir le voyage.
 
+{{< worth-o-meter score="9" >}}
+La Géorgie est un adorable pays de montagnes, plein de paysages magnifiques, avec une cuisine à tomber, du vin à volonté et une architecture unique.
+Pour moi, la Géorgie est un vrai secret de voyageur, un trésor caché qui vaut une semaine ou deux de votre temps.
+Facilement l'un de mes voyages préférés.
+{{< /worth-o-meter >}}
+
 # L'itinéraire en bref
 
 ## 🇬🇪 Géorgie

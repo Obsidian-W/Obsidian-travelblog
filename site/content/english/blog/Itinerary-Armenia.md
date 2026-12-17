@@ -94,6 +94,8 @@ Afterwards I visited the **Matenadaran** manuscript museum and took care of my f
 
 My day was complicated but possible with a mix of public transport and taxis. I took a marshrutka to **Garni**, walked to the sites, returned to Garni for lunch, then went back to Yerevan. From there I joined friends and shared a taxi to **Khor Virap**, which took the rest of the afternoon.
 
+**Geghard Monastery**, partly carved into the cliff, is on the same road, about 10 km past Garni. Add it to the Garni half of the day. I didn't go; the day tour below includes it.
+
 For Khor Virap independently, take a marshrutka towards Ararat or Yeraskh from Yerevan's Southern Bus Station and ask for the junction. From there it is about four kilometres to the monastery. Check the route locally.
 
 [This Khor Virap, Garni and Geghard day tour (affiliate link)](https://www.getyourguide.com/yerevan-l1406/khor-virap-garni-geghard-azat-reservoir-day-trip-t255867/?partner_id=H1N6CGH&utm_medium=online_publisher) is a simpler guided alternative and adds several sites. I did not use that operator.
@@ -105,3 +107,7 @@ After Armenia, I flew home through Istanbul. You could instead continue overland
 If you have more days, there are many hiking opportunities through the country, but you could also go a bit more crazy and spend two or three days in the Artsakh Republic.
 
 > Note: This republic doesn't exist anymore, but, when I visited in 2019, it used to.
+
+## Fewer days?
+
+For four days, skip Gyumri (Days 2–3), as I did, and go straight from Alaverdi to Yerevan.

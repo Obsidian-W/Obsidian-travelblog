@@ -37,7 +37,7 @@ Le Xizang/Tibet est incroyable, mais les règles strictes et les permis compliqu
 
 # L'itinéraire en bref
 
-## (Insérez ici le drapeau de votre choix) Tibet
+## Tibet
 
 | Jour | Destination | Notes |
 |:----:|:-----------:|:-----:|
@@ -136,6 +136,8 @@ Nous avons dépassé les champs d'orge, traversé le désert et les dunes, franc
 
 Le poste-frontière de **Gyirong–Rasuwagadhi**, emprunté pendant mon voyage, a été touché par une catastrophe liée à une coulée de boue le **26 août 2026**.
 
+> En décembre 2026, le passage est fermé.
+
 ![La fameuse frontière de Gyirong](images/blog/nepalborder.jpg)
 ^*La fameuse frontière de Gyirong*
 
@@ -144,3 +146,13 @@ Dernier jour !
 Une journée assez amusante, à sa manière. Le poste-frontière chinois est très moderne, ponctuel, avec parade militaire et tout le reste. Côté népalais, l'ambiance est très différente : une petite maison en terre avec une seule entrée, un homme assis sur un tabouret qui remplit les documents à la main devant un tonneau, et des « routes » qui ressemblent surtout à des pistes boueuses. Passer d'un côté à l'autre donne l'impression de remonter trente ou quarante ans en arrière.
 
 Information importante : le trajet ne se résume pas à une longue piste boueuse et solitaire. Il traverse un très beau parc national, et notre chauffeur s'est arrêté plusieurs fois à d'excellents points de vue. Avec beaucoup de chance, vous pourrez peut-être même apercevoir un panda roux.
+
+## Notes pratiques
+
+- **Circuit** : j'ai payé environ **900€ tout compris** pour les sept jours avec TibetVista, de Lhassa à la frontière népalaise.
+- **Permis** : l'agence s'en occupe. Je suis entré en Chine sans visa et le permis a fonctionné avec ; ça a même simplifié les choses.
+- **Altitude** : je suis naturellement doué, aucun souci jusqu'à 5 000 m. J'ai fait des pompes devant l'Everest. Ma maladie à Lhassa venait de la nourriture, pas de l'altitude.
+
+## Avec moins de jours
+
+Pour trois jours, restez à Lhassa (jours 1 à 3) : Norbulingka, Drepung, Sera, le Potala, le Jokhang et le Barkhor. Un circuit limité à Lhassa est plus simple pour les permis.

@@ -71,8 +71,6 @@ Zanzibar : je ne suis pas amateur de plage, mais celles-ci sont sublimes ! Priso
 | Jour 17 | [Bagamoyo](#jour-17) | Dernier stop avant le Kenya |
 
 
-# Tanzanie
-
 ## Jour 1 – Arrivée à Arusha {#jour-1}
 
 La plupart des voyageurs arrivent à l’aéroport du **Kilimandjaro** et rejoignent **Arusha** en navette.  

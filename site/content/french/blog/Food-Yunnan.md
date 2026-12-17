@@ -52,9 +52,3 @@ On trouve aussi du **Lijiang baba**, pain plat cuit sur une plaque, des nouilles
 La **tsampa** est de la farine d'orge grillée, mélangée à du thé ou du thé au beurre. Les **momos** sont des raviolis farcis ; le **thukpa**, une soupe de nouilles. L'orge entre aussi dans des pains, bouillies et boissons alcoolisées.
 
 Le thé au beurre est salé et gras, servi à la tasse ou au thermos. La fondue de yak est un plat à partager.
-
-## Sources consultées
-
-- [Visit Colorful Yunnan: cross-bridge rice noodles](https://www.visityunnanchina.com/experiences/food/cross-bridge-rice-noodles).
-- [Visit Colorful Yunnan: regional dishes](https://www.visityunnanchina.com/plan-your-trip/travel-blog/feast-senses-savor-flavors-yunnan).
-- [Visit Colorful Yunnan: steam-pot chicken](https://www.visityunnanchina.com/node/73).

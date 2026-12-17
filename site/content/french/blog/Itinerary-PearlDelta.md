@@ -252,6 +252,12 @@ Trop de jours devant toi ?
 - Ou reste une nuit de plus à **Guangzhou** pour te reposer.  
 - Ou encore, un jour supplémentaire à **Hong Kong** pour randonner — c’est un vrai paradis pour ça !
 
+**Dragon's Back**, sur l'île de Hong Kong, c'est la randonnée de crête classique : bus 9 depuis le MTR Shau Kei Wan jusqu'à To Tei Wan, puis descente vers Big Wave Bay ou la plage de Shek O. **Lamma Island** est l'alternative : ferry depuis le Central Pier 4 jusqu'à Yung Shue Wan, traversée de l'île à pied jusqu'à Sok Kwu Wan, puis ferry retour.
+
+**Foshan** est à une demi-journée de Guangzhou par la ligne de métro Guangfo. Descends à **Zumiao** pour le **temple ancestral / 祖庙**, puis balade-toi dans Lingnan Tiandi juste à côté.
+
+**Kaiping Diaolou / 开平碉楼**, les tours fortifiées classées à l'UNESCO, demandent une journée complète depuis Guangzhou : environ 2 à 3 heures jusqu'à Kaiping, puis les villages de **Zili** et **Majianglong**.
+
 ---
 
 Commentaires ?

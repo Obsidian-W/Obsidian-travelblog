@@ -23,6 +23,12 @@ Si ce n'est pas votre cas, j'ai aussi des idées pour y passer plus de temps que
 
 > La partie qui demande un vol, c'est la Patagonie : difficile de la rejoindre par la route depuis le reste du Chili sans passer par l'Argentine.
 
+{{< worth-o-meter score="7.5" >}}
+Même si ce n'est pas mon pays préféré, le Chili a un petit quelque chose de magique. Peut-être ses cultures alternatives très présentes, ses racines européennes que tout le pays garde, même dans des terres reculées.
+Et ah, cet isolement : par moments, on a vraiment l'impression d'être au bout du monde. Les villes ont été la partie la plus décevante, en fait, c'est la nature qui m'a fait tenir.
+Ça vaut bien deux semaines, peut-être trois si vous vous concentrez sur ce looong boooy.
+{{< /worth-o-meter >}}
+
 # Itinéraire en bref
 
 ## Chili et Patagonie

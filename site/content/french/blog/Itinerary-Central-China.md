@@ -410,6 +410,8 @@ Il y aurait des bus publics près de la gare routière touristique. Je n'ai pas 
 Après le canyon, ou à sa place, passe la soirée dans la **vieille ville de Zhongnanmen** et sur les berges. Les rues publiques sont gratuites, les lieux jolis... ~take me down to Zhongnamen city~.
 Là encore, les boutiques font goûter leurs produits. Un repas de snacks gratuit ! Attends-toi aussi à beaucoup de produits au matcha : il s'en produit énormément autour de Tongren.
 
+Pour une courte balade, pars de la **porte Zhongnan / 中南门**, puis suis les vieilles rues en passant par le **palais Feishan / 飞山宫**, l'**académie Fanjing / 梵净书院** et le **temple de Confucius / 府文庙**. Termine sur les berges du **Jinjiang / 锦江**, où les lumières de la vieille ville se reflètent dans l'eau à la nuit tombée. La vieille ville est petite ; avec la rivière, compte environ **1:30–2 heures**.
+
 ### Mont Fanjing / Fanjingshan
 
 L'**entrée Est, à Jiangkou**, dessert le parcours habituel avec bus touristique et téléphérique. Depuis Tongren, compte environ **1:30–2 heures** en car touristique, pour **60 RMB (7,50€)** par sens. Les cars partent de la gare routière touristique, en face de la gare ferroviaire, un peu plus loin sur la rue opposée.

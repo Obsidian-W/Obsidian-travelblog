@@ -6,79 +6,77 @@ image: "https://commons.wikimedia.org/wiki/Special:Redirect/file/Beshbarmak.jpg"
 categories: ["Cuisine", "Kazakhstan", "Asie centrale"]
 continents: ["Asie"]
 ai_generated: true
-draft: true
+draft: false
 ---
 
-> Note : cet article a été généré avec l'aide de l'IA, puis vérifié et édité à partir des sources listées en fin d'article.
+> Note : cet article a été généré par IA, puis largement retravaillé, comme toujours.
+> Je déteste l'IA.
 
-## La base de la cuisine kazakhe
+## Viande de cheval
 
 ![Beshbarmak](https://commons.wikimedia.org/wiki/Special:Redirect/file/Beshbarmak.jpg)
 ^*Beshbarmak*
 
-La cuisine kazakhe repose sur la viande, les produits laitiers, le blé et les traditions nomades. Attends-toi à du cheval, de l'agneau, du bœuf, des nouilles, de la pâte frite, du lait fermenté et du thé. Dans les villes, tu trouveras aussi des cuisines ouzbèke, ouïghoure, russe, coréenne et plus largement centrasiatique.
+La cuisine kazakhe traditionnelle vient de la vie pastorale dans la steppe. Ça veut dire beaucoup de viande bouillie, de gras, de pâte et de lait conservé. C'est simple, à peine épicé.
+La cuisine kazakhe moderne est meilleure, cela dit.
 
-| Plat | Ce que c'est | Où chercher |
-| --- | --- | --- |
-| Beshbarmak | Viande bouillie avec nouilles plates et bouillon | Restaurants kazakhs, adresses familiales |
-| Kazy | Saucisse de cheval | Restaurants kazakhs et marchés |
-| Kuyrdak | Abats ou viande sautés avec oignons et pommes de terre | Restaurants traditionnels |
-| Baursak | Morceaux de pâte frite | Avec le thé, les repas ou les fêtes |
-| Kurt | Boules salées de lait séché | Marchés et boutiques de route |
+Le **beshbarmak** est le plat que tout le monde cite : viande de cheval, d'agneau ou de bœuf servie sur de larges feuilles de pâte, avec bouillon et oignons. C'est un plat copieux et collectif, et au restaurant, une portion peut être prévue pour plusieurs personnes.
+Il se mange avec les mains, comme Dieu l'a voulu.
 
-Si tu manges peu de viande, le Kazakhstan reste gérable dans les grandes villes mais devient plus compliqué sur les routes et dans les restaurants traditionnels.
+Le **kazy** est une saucisse de côte de cheval avec une belle bande de gras. Il est dense, salé et souvent servi en tranches sur le beshbarmak.
+
+Le **kuyrdak** est de la viande ou des abats (foie, cœur, rognons) frits avec oignons et pommes de terre. C'est la version frite et dorée des plats bouillis ci-dessus.
+
+## Fromage
+
+Le **kurut** (*kurt* en kazakh) est un produit laitier fermenté et séché, façonné en petites boules blanches. Il peut être extrêmement salé, avec une texture dure et crayeuse.
+
+> Pour moi, le kurut a un goût d'aisselle. Extrêmement salé.
 
 ## Almaty
 
-Almaty est le meilleur endroit pour manger varié. Utilise la ville pour les restaurants kazakhs, le lagman ouïghour, les salades coréennes, les boulangeries, le café, les restaurants géorgiens et les marchés. Le **Green Bazaar** est utile pour fruits secs, noix, kurt, épices, pain et snacks, mais vois-le comme une visite de marché plutôt qu'un vrai plan repas.
+Almaty mélange cuisine kazakhe traditionnelle, **lagman** ouïghour, plov à l'ouzbèke, cuisine russe, coréenne et géorgienne.
+C'est une forte culture URSS (+ coréenne, les Coréens ont été déplacés ici il y a longtemps).
+Les Coréens (Koryo-saram) ont été déportés ici depuis l'Extrême-Orient soviétique en 1937, et leur salade de carottes, la **morkovcha**, se vend dans tout le pays.
 
-Pour un premier repas kazakh, commande du beshbarmak si vous êtes au moins deux. C'est lourd et mieux partagé. Si tu veux plus simple, prends lagman, manty, shashlik, plov ou soupe.
+Au **Green Bazaar**, les stands vendent fruits secs, noix, pain, kurut, viande de cheval et salades coréennes.
+
+Commande le beshbarmak quand tu as des gens avec qui le partager. Seul, prends plutôt lagman, manty, shashlik, plov ou une soupe.
+
+> La cuisine coréenne est authentique, et vraiment bonne. Les Coréens du Kazakhstan ne ressemblent pas du tout aux Sud-Coréens. Je pense que c'est parce qu'ils ne font pas de chirurgie esthétique. La cuisine non plus n'a pas reçu d'implants.
 
 ## Astana
 
-Astana convient mieux aux restaurants kazakhs formels et à la restauration moderne qu'à la recherche de street food. C'est une bonne ville pour essayer beshbarmak, kazy, kuyrdak et thé dans un cadre facile, surtout en hiver quand marcher entre petites adresses devient pénible.
+Astana est l'endroit le plus simple pour un vrai repas traditionnel complet, surtout si tu veux du beshbarmak avec du kazy et du thé. Les restaurants du centre peuvent être chers. La cuisine russe y est plus courante qu'à Almaty. Tu trouves aussi facilement les grandes enseignes internationales à Astana : poulet frit, pizzas, burgers...
+Pas de tasty crousty, pas de French tacos. Si tu veux lancer le business, vas-y, je t'ai donné le tuyau.
 
-Les prix varient beaucoup dans la capitale. N'utilise pas les restaurants centraux d'Astana comme repère pour les coûts bon marché du reste du pays.
+## Mangystau et repas sur la route
 
-## Mangystau et nourriture de route
+Les tours au Mangystau quittent Aktau pour de longues distances sans beaucoup de magasins.
+Sur un tour de plusieurs jours, « repas inclus » veut dire cuisine de camp : l'organisateur achète les ingrédients en route (le nôtre s'est arrêté pour les acheter) et cuisine au campement.
+Pendant mon tour avec RedMaya, on s'arrêtait dans des cantines au bord de la route pour le déjeuner. C'était plutôt bien : cuisine kazakhe simple, grosses portions.
+Les repas au camp étaient bien meilleurs que prévu, copieux et variés. Ils ont aussi géré mon allergie aux tomates, donc signale tes contraintes alimentaires à la réservation.
+Snacks et eau s'achètent facilement à Aktau avant le départ.
 
-À Aktau et dans le Mangystau, le plan alimentaire doit être pratique. Mange correctement avant de quitter Aktau. En tour désert, les repas dépendent de l'opérateur : pain, thé, soupe, viande, pâtes, riz, snacks et cuisine de camp. Apporte ton eau, fruits, noix et tout aliment précis dont tu as besoin.
+Plus de détails sur le tour dans mon [article sur le Mangystau](/fr/blog/howto-mangystau/).
 
-Dans le Mangystau, les restrictions alimentaires doivent être organisées avec l'opérateur avant le départ. Garde également de la nourriture de secours.
+## Ce que tu mangeras probablement le plus souvent
 
-## Nouilles, plov et cuisine centrasiatique
+Les grands plats kazakhs ne sont qu'une partie du tableau. Le **lagman** est un bol de nouilles avec viande et légumes ; les **manty** sont de gros raviolis vapeur (viande ou courge, comme les samsas) ; le **plov** est du riz cuit avec viande et carottes ; les **samsa** sont des chaussons cuits au four, à la viande ou à la courge ; le **shashlik** est de la viande grillée vendue à la brochette ; et la **lepeshka** est le pain rond vendu dans les boulangeries et les marchés. Ce sont des commandes plus simples quand tu es seul, et elles te nourriront plus souvent que le beshbarmak.
 
-Le Kazakhstan partage beaucoup avec le reste de l'Asie centrale. Tu trouveras **lagman**, **manty**, **plov**, **samsa**, **shashlik** et **lepeshka** dans de nombreuses villes. Ces plats sont souvent plus faciles, moins chers et plus disponibles que les plats kazakhs formels.
+Les **baursak** sont des morceaux de pâte frite servis avec le thé ou un repas. Le nom ressemble malheureusement à *ballsack* en anglais, « les couilles ». (Du moins dans mon anglais de Français.)
 
-| Plat | Utilité pratique |
-| --- | --- |
-| Lagman | Plat de nouilles nourrissant, bon dans les restaurants ouïghours |
-| Manty | Raviolis vapeur, pratique au déjeuner |
-| Plov | Riz avec viande et carottes |
-| Samsa | Pâté cuit au four, viande ou courge |
-| Shashlik | Brochettes grillées, souvent commandées à la pièce |
+Frais, les baursak sont moelleux et un peu gras ; les versions plus sèches sont plus fermes. Ce n'est pas un dessert, sauf si on les sert avec quelque chose de sucré.
 
-## Boissons et régimes
+## Boissons
 
-Le thé est central. Le **kumys** est du lait de jument fermenté ; le **shubat** est du lait de chamelle fermenté, plus associé à l'ouest et aux régions désertiques. Commence par une petite quantité, car le goût et la digestion peuvent surprendre.
+Le **kumys** est du lait de jument fermenté : acide, légèrement pétillant et un peu alcoolisé, généralement moins de 3 %.
 
-Les végétariens doivent viser les cafés d'Almaty et Astana, restaurants géorgiens ou indiens, salades, pain, pommes de terre, soupes et quelques adresses ouïghoures de nouilles. Demande pour les bouillons de viande. Sans gluten, c'est difficile : nouilles, pain, raviolis et pâte frite sont partout.
+Le **shubat**, à base de lait de chamelle, est plus épais et courant dans l'ouest du Kazakhstan.
+J'y ai goûté au Mangystau : ce n'est clairement pas pour tout le monde (j'ai partagé un verre avec deux autres voyageurs, personne n'a aimé, mais au moins, on a tous essayé !)
 
-## La viande de cheval en détail
+## Régimes alimentaires
+Les végétariens ont intérêt à viser les cafés d'Almaty et d'Astana, j'y ai trouvé des adresses véganes et des coffee shops (remplis de jolies femmes, au passage, si les femmes cool sont ton truc. Et plein de mecs stylés aussi, si c'est plus ton délire. La bouffe, c'est la bouffe.)
 
-La cuisine traditionnelle vient de la vie pastorale dans la steppe : viande bouillie, gras, pâte et lait conservé, avec peu d'épices. Je trouve la cuisine kazakhe moderne meilleure.
-
-Le **beshbarmak** combine cheval, agneau ou bœuf sur de grandes feuilles de pâte, avec bouillon et oignons. C'est un plat collectif : demande combien de personnes sert une portion. Seul, lagman, manty ou soupe sont plus faciles à commander. Traditionnellement, on le mange avec les mains.
-
-Le **kazy** est une saucisse de côtes de cheval avec une bonne bande de gras : dense, salée et souvent tranchée sur le beshbarmak. Le **kuyrdak**, viande ou abats sautés avec oignons et pommes de terre, a une saveur différente grâce au brunissement à la poêle.
-
-## Pâte frite et produits laitiers
-
-Les **baursak** sont des morceaux de pâte frite servis avec le thé ou le repas. Leur nom me fait malheureusement penser à *ballsack* en anglais. Frais, ils sont moelleux et un peu gras ; petits et secs, plus pratiques dans le bus ou le train. Ce ne sont pas des desserts sans accompagnement sucré.
-
-Le **kurut** est un produit laitier fermenté séché en boules blanches, parfois extrêmement salé, dur et crayeux : achète une boule avant un grand sac. Contrairement à la plaisanterie populaire, on ne le roulerait pas sous les aisselles, même si le goût très salé entretient la blague.
-
-## Sources consultées
-
-- [Page culture du gouvernement kazakh](https://www.gov.kz/article/64578?lang=en) : contexte officiel pour beshbarmak, kazy, kuyrdak, baursak, kumys, shubat et cuisine kazakhe.
-- [Visit Astana - beshbarmak](https://visitastana.kz/kz/about-city/what-to-eat/beshbarmak/) : contexte culinaire officiel de la ville.
+Les restaurants géorgiens ont beaucoup d'options végétariennes.
+Voyager sans gluten est difficile : nouilles, pain, raviolis et pâte frite sont partout.

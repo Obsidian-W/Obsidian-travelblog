@@ -190,3 +190,7 @@ J'ai fait **Charyn et les lacs Kolsai en un jour**. Tout était précipité et m
 ### Turkestan, surtout si vous ne passez pas par l'Ouzbékistan
 
 **Turkestan** était l'autre ajout envisagé. Je l'ai écarté parce que je continuais en Ouzbékistan : d'après mes recherches, son architecture de la route de la soie ressemblait trop à ce qui m'attendait ensuite pour justifier le détour. Si le Kazakhstan est votre seule destination en Asie centrale, ou si vous ne passez pas par l'Ouzbékistan, Turkestan devient bien plus intéressant.
+
+## Avec moins de jours
+
+Pour huit jours, supprimez le Mangystau (jours 1 à 4) et commencez à Astana. Aktau demande un vol, et le circuit du Mangystau prend trois jours pleins.

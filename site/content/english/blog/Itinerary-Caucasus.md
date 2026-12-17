@@ -49,7 +49,7 @@ An absolute must, but better suited for three weeks or more, as it's a hiker's p
 | Day 13 | [Alaverdi](#day-13-alaverdi-haghpat-and-sanahin) | Armenia: Haghpat & Sanahin monasteries |
 | Day 14 | [Yerevan](#day-14-yerevan) | Yerevan |
 | Day 15 | [Yerevan](#day-15-more-yerevan) | More Yerevan |
-| Day 16 | [Yerevan](#day-16-ararat-and-khor-virap) | Day trip Ararat & Khor Virap |
+| Day 16 | [Yerevan](#day-16-garni-symphony-of-stones-ararat-and-khor-virap) | Day trip Ararat & Khor Virap |
 
 
 > That's it! Do click on the links (destination name) to learn more!

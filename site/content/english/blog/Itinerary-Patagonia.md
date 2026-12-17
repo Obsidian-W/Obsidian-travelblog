@@ -34,7 +34,7 @@ Once again, tho, Winter Wonderland. Absolutely Magical!
 |:----:|:-----------:|:-----:|
 | Day 1 | [Punta Arenas](#day-1-punta-arenas) | Flight from Santiago and city walk |
 | Day 2 | [Puerto Natales](#day-2-puerto-natales) | Scenic bus and waterfront walk |
-| Day 3 | [Torres del Paine](#day-3-torres-del-paine-photography-tour) | Full-day photography tour |
+| Day 3 | [Torres del Paine](#day-3-torres-del-paine-np-tour) | Full-day photography tour |
 | Day 4 | [Base Torres](#day-4-hiking-to-base-torres) | Full-day winter hike |
 | Day 5 | [El Calafate](#day-5-puerto-natales-to-el-calafate) | Cross into Argentina and explore town |
 | Day 6 | [El Chaltén](#day-6-el-chalten-day-trip) | Road trip and winter hiking |

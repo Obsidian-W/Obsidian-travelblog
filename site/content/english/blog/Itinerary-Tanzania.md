@@ -56,9 +56,9 @@ Just a malus for being filled with male prostitutes and quite dirty.
 | Day | Destination | Notes |
 |:----:|:-----------:|:-----:|
 | Day 1  | [Arusha](#day-1-arrival-in-arusha) | Arrival, Safari prep |
-| Day 2  | [Arusha - Tarangire](#day-2-arusha-safari-tarangire) | Safari - Tarangire |
-| Day 3  | [Arusha - Ngorongoro](#day-3-arusha-safari-ngorongoro) | Safari - Ngorongoro |
-| Day 4  | [Arusha - Manyara](#day-4-arusha-safari-manyara) | Safari - Manyara |
+| Day 2  | [Arusha - Tarangire](#day-2-arusha--safari-tarangire) | Safari - Tarangire |
+| Day 3  | [Arusha - Ngorongoro](#day-3-arusha--safari-ngorongoro) | Safari - Ngorongoro |
+| Day 4  | [Arusha - Manyara](#day-4-arusha--safari-manyara) | Safari - Manyara |
 | Day 5  | [Moshi](#day-5-road-to-moshi) | Transfer |
 | Day 6  | [Moshi](#day-6-moshi) | Hike foot of Kilimanjaro |
 | Day 7  | [Lushoto](#day-7-road-to-lushoto) | Scenic drive |
@@ -74,8 +74,6 @@ Just a malus for being filled with male prostitutes and quite dirty.
 | Day 17 | [Bagamoyo](#day-17-bagamoyo) | Stopover |
 
 > That's it! Do click on the links (destination name) to learn more!
-
-# Tanzania
 
 ## Day 1 Arrival in Arusha
 

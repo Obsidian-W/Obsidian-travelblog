@@ -220,3 +220,7 @@ I did **Charyn Canyon and the Kolsai Lakes in one day**. Everything was rushed a
 ### Turkestan—mostly if you skip Uzbekistan
 
 **Turkestan** is the other addition I considered. I skipped it because I was continuing into Uzbekistan. From what I found while planning, it looked too similar to the Silk Road architecture waiting later in my trip, and the detour was not worth it for me. If Kazakhstan is your only Central Asian country, or you are not going to Uzbekistan, Turkestan makes much more sense.
+
+## Fewer days?
+
+For eight days, cut Mangystau (Days 1–4) and start in Astana. Aktau needs a flight, and the Mangystau tour takes three full days.

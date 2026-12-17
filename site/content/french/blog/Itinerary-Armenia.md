@@ -90,6 +90,8 @@ Ensuite, j'ai visité le musée des manuscrits du **Matenadaran** et je me suis 
 
 Ma journée était compliquée, mais possible avec un mélange de transports publics et de taxis. J'ai pris une marchroutka pour **Garni**, marché jusqu'aux sites, puis suis revenu déjeuner à Garni avant de rentrer à Erevan. Là, j'ai retrouvé une amie et ses amis ; nous avons partagé un taxi jusqu'à **Khor Virap**, ce qui a occupé le reste de l'après-midi.
 
+Le **monastère de Geghard**, en partie creusé dans la falaise, se trouve sur la même route, à une dizaine de kilomètres après Garni. Ajoutez-le à la partie Garni de la journée. Je n'y suis pas allé ; l'excursion ci-dessous l'inclut.
+
 Pour rejoindre Khor Virap indépendamment, prenez une marchroutka vers Ararat ou Yeraskh depuis la gare routière sud d'Erevan et demandez à descendre au croisement. Le monastère se trouve encore à environ quatre kilomètres. Vérifiez le trajet sur place.
 
 [Cette excursion à Khor Virap, Garni et Geghard (lien affilié)](https://www.getyourguide.com/yerevan-l1406/khor-virap-garni-geghard-azat-reservoir-day-trip-t255867/?partner_id=H1N6CGH&utm_medium=online_publisher) est une alternative guidée plus simple et ajoute plusieurs sites. Je n'ai pas utilisé cet opérateur.
@@ -101,3 +103,7 @@ Après l'Arménie, je suis rentré en avion via Istanbul. Vous pouvez aussi cont
 Si vous avez plus de jours, il y a beaucoup de possibilités de randonnée dans le pays, mais vous pouviez aussi pousser plus loin et passer deux ou trois jours dans la République d'Artsakh.
 
 > Note : cette république n'existe plus, mais quand j'ai voyagé en 2019, elle existait encore.
+
+## Avec moins de jours
+
+Pour quatre jours, sautez Gyumri (jours 2 et 3), comme je l'ai fait, et allez directement d'Alaverdi à Erevan.

@@ -32,7 +32,7 @@ Fun video to watch, btw:
 
 # Itinerary done quick
 
-## (Insert TM flag here) Turkmenistan
+## 🇹🇲 Turkmenistan
 
 | Day | Destination | Notes |
 |:----:|:-----------:|:-----:|

@@ -310,3 +310,9 @@ Une journée supplémentaire à **La Paz** peut couvrir le **Valle de la Luna**,
 **Rurrenabaque** ajoute les Pampas ou Madidi à un itinéraire autrement très en altitude. Il faut au moins trois jours ; depuis La Paz, le vol dure **45–60 minutes**, tandis que le bus prend environ **18 heures** dans chaque sens.
 
 **Tupiza** est une extension vers le sud depuis Potosí, avec des canyons de roche rouge, de l'équitation et une route plus lente vers Villazón et le nord de l'Argentine.
+
+## Avec moins de jours
+
+Pour dix jours, supprimez Torotoro et la route vers Sucre (jours 4 à 6) et allez directement de **La Paz à Sucre**, en bus de nuit ou par un vol court.
+
+Autre option : supprimez Tiwanaku (jour 3) et gardez cette journée pour La Paz.

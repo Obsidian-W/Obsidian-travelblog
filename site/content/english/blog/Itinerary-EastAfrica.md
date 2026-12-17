@@ -61,9 +61,9 @@ natural sights everywhere... But, it is not ready yet for tourism held back by i
 | Day | Destination | Notes |
 |:----:|:-----------:|:-----:|
 | Day 1  | [Arusha](#day-1-arrival-in-arusha) | Arrival, Safari prep |
-| Day 2  | [Arusha - Tarangire](#day-2-arusha-safari-tarangire) | Safari - Tarangire |
-| Day 3  | [Arusha - Ngorongoro](#day-3-arusha-safari-ngorongoro) | Safari - Ngorongoro |
-| Day 4  | [Arusha - Manyara](#day-4-arusha-safari-manyara) | Safari - Manyara |
+| Day 2  | [Arusha - Tarangire](#day-2-arusha--safari-tarangire) | Safari - Tarangire |
+| Day 3  | [Arusha - Ngorongoro](#day-3-arusha--safari-ngorongoro) | Safari - Ngorongoro |
+| Day 4  | [Arusha - Manyara](#day-4-arusha--safari-manyara) | Safari - Manyara |
 | Day 5  | [Moshi](#day-5-road-to-moshi) | Transfer |
 | Day 6  | [Moshi](#day-6-moshi) | Hike foot of Kilimanjaro |
 | Day 7  | [Lushoto](#day-7-road-to-lushoto) | Scenic drive |
@@ -86,7 +86,7 @@ natural sights everywhere... But, it is not ready yet for tourism held back by i
 | Day 19 | [Mombasa](#day-19-mombasa) | Old town & more |
 | Day 20 | [Nairobi - Train](#day-20-road-to-nairobi) | Afternoon train |
 | Day 21 | [Nairobi](#day-21-nairobi) | Explore |
-| Day 22 | [Nairobi - NP](#day-22-nairobi-national-park) | Day trip to National Park |
+| Day 22 | [Nairobi - NP](#day-22-nairobi2) | Day trip to National Park |
 
 ## 🇺🇬 UGANDA
 
@@ -95,8 +95,8 @@ natural sights everywhere... But, it is not ready yet for tourism held back by i
 | Day 23 | [Kampala](#day-23-road-to-kampala) | Long road into Uganda + city |
 | Day 24 | [Kampala](#day-24-kampala) | City day |
 | Day 25 | [Fort Portal](#day-25-road-to-fort-portal) | Long transfer |
-| Day 26 | [Rwenzori](#day-26-rwenzori-mountains-day-1) | Trek |
-| Day 27 | [Rwenzori](#day-27-rwenzori-mountains-day-2) | Trek |
+| Day 26 | [Rwenzori](#day-26-rwenzori-mountains) | Trek |
+| Day 27 | [Rwenzori](#day-27-rwenzori-mountains) | Trek |
 | Day 28 | [Kabale](#day-28-road-to-kabale) | The worst road... |
 | Days 29–30 | [Lake Bunyonyi](#days-2930-lake-bunyonyi) | Boat trip, kayaking and rest |
 
@@ -665,3 +665,19 @@ Great sunsets and peaceful evenings.
 Back to Kigali (3h).  
 Use the last day for shopping, coffee, or just resting before your flight.  
 It's the end of the article and I'm getting lazy!
+
+## More days?
+
+**Kilimanjaro**: I only hiked its foot from Moshi. The climb itself takes **6–8 days** depending on the route (Machame, Lemosho or Marangu), booked with an operator in Moshi or Arusha.
+
+**Lamu**, on Kenya's north coast: a Swahili old town with dhows and almost no cars. Fly from Nairobi or Mombasa to Manda, then take the boat across. Allow two or three days.
+
+## Fewer days?
+
+Fly from **Dar es Salaam to Entebbe** instead of going overland through Kenya. That removes Mombasa and Nairobi (Days 18–22) and the long road into Uganda.
+
+## Practical Notes
+
+- **Visa**: the **East Africa Tourist Visa** covers **Kenya, Uganda and Rwanda** (not Tanzania) for **100$**, 90 days, multiple entries within the three. Apply through the portal of the country you enter first, and enter that country first.
+- **Yellow fever**: carry the certificate for the whole trip. Uganda checks it on arrival, and land borders in the region ask for it.
+- **M-Pesa**: mobile money is everywhere in Kenya and Tanzania. With a local SIM registered on your passport, you can pay shops, buses and guesthouses from your phone.

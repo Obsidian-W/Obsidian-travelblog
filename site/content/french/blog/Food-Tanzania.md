@@ -68,8 +68,3 @@ J'ai mangé à **Forodhani Gardens** lors de mon **voyage de 2023** et trouvé l
 ## Boissons et notes pratiques
 
 Le thé est courant, le café est intéressant dans les zones de production du nord, et les jus frais se trouvent en ville et sur la côte.
-
-## Sources consultées
-
-- [Embassy of Tanzania: traditional foods](https://www.us.tzembassy.go.tz/tanzania/category/people-and-culture).
-- [Visit Tanzania: cultural tourism and coffee](https://www.visittanzania.org/experiences-in-tanzania/cultural-tourism/).

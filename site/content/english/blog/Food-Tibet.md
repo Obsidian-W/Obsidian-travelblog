@@ -43,9 +43,3 @@ Roasted barley, butter tea, dumplings, noodle soups and yak or mutton form much 
 Yak, beef and mutton appear in hotpots, stews and dumplings. Dried yak meat is sold in strips and can be very firm and chewy.
 
 Tibetan yoghurt is thick and sharply sour, often served with sugar. Butter and dried cheese also feature in the food, as well as in tea and tsampa.
-
-## Source log
-
-- [Tibet Tourism: cuisine](https://www.tibettourism.com/cuisine.html).
-- [TibetVista: food and dining](https://www.tibettravel.org/tibet-travel-advice/food-and-dinning.html).
-- [TibetVista: butter tea](https://www.tibettravel.org/tibetan-food/tibetan-butter-tea.html).

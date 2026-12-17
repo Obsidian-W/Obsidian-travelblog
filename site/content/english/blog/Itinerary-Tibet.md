@@ -38,7 +38,7 @@ Potala palace is absolutely amazing, the monasteries are incredible, and the Eve
 
 # Itinerary done quick
 
-## (Insert preferred flag here) Tibet
+## Tibet
 
 | Day | Destination | Notes |
 |:----:|:-----------:|:-----:|
@@ -46,7 +46,7 @@ Potala palace is absolutely amazing, the monasteries are incredible, and the Eve
 | Day 2 | [Lhasa](#day-2-drepung-sera) | Drepung & Sera Monasteries |
 | Day 3 | [Lhasa](#day-3-potala-palace) | Potala - Jokhang - Barkhor |
 | Day 4 | [Gyantse Shigatse](#day-4-gyantse) | Lake Yamdrok, Korola & Gyantse |
-| Day 5 | [Everest Base Camp](#day-5-EBC) | Shigatse and EBC |
+| Day 5 | [Everest Base Camp](#day-5-ebc) | Shigatse and EBC |
 | Day 6 | [Gyirong](#day-6-gyirong) | EBC + Gyirong |
 | Day 7 | [Nepalese border](#day-7-road-to-kathmandu) | Leave to Kathmandu |
   
@@ -179,6 +179,8 @@ ethnicities, a latina and an ashkenazi we met along the way.
 
 The **Gyirong–Rasuwagadhi** border crossing used on my trip was affected by a mudslide disaster on **26 August 2026**.
 
+> As of December 2026, the crossing is closed.
+
 ![The infamous gyirong border](images/blog/nepalborder.jpg)
 ^*The infamous gyirong border*
 
@@ -194,3 +196,13 @@ Going from one side to the other makes you go back 30 or 40 years back in time; 
 And, important info, if you think this part of the trip is just one long lonely muddy road, well...
 That's wrong! You cross a beautiful national park and our driver made many stops along the way, for some excellent viewpoints.
 If you're lucky, perhaps you may gaze on a very rare Red Panda?
+
+## Practical Notes
+
+- **Tour**: I paid around **900€ all included** for the seven days with TibetVista, Lhasa to the Nepal border.
+- **Permit**: the agency arranges it. I entered China visa-free and the permit worked with that; it made things easier, actually.
+- **Altitude**: I'm naturally gifted, no issues until 5 000 m. I did push-ups in front of Everest. My illness in Lhasa was bad food, not altitude.
+
+## Fewer days?
+
+For three days, stay in Lhasa (Days 1–3): Norbulingka, Drepung, Sera, the Potala, Jokhang and Barkhor. A Lhasa-only tour is easier for permits.

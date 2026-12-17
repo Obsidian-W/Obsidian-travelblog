@@ -33,12 +33,12 @@ Some links below are **affiliate links**. I may earn a commission if you book th
 
 | Day | Destination | Notes |
 |:----:|:-----------:|:-----:|
-| Day 1 & 2 | [Taipei](#day-1-&-2-taipei) | Longshan Temple, Ximending, Chiang Kai-shek Memorial, Taipei 101 |
+| Day 1 & 2 | [Taipei](#day-1--2-taipei) | Longshan Temple, Ximending, Chiang Kai-shek Memorial, Taipei 101 |
 | Day 3 | [Yangmingshan National Park](#day-3-yangmingshan-national-park) | Grasslands, volcanic landscapes and an easy bus day trip |
 | Day 4 | [Jiufen and Houtong](#day-4-jiufen-and-houtong) | Cat Village, old streets and optional Shifen |
 | Day 5 | [Hualien](#day-5-hualien) | Pine Garden, Beibin Park, Heping Square, A-Zone and Dongdamen Night Market |
 | Day 6 | [Taroko Gorge](#day-6-taroko-gorge) | A full day for Taroko, with major post-earthquake restrictions |
-| Day 7 & 8 | [Kaohsiung](#day-7-&-8-kaohsiung) | Lotus Pond, Fo Guang Shan; Pier-2, Hamasen and Cijin Island |
+| Day 7 & 8 | [Kaohsiung](#day-7--8-kaohsiung) | Lotus Pond, Fo Guang Shan; Pier-2, Hamasen and Cijin Island |
 | Day 9 | [Taichung](#day-9-taichung) | Rainbow Village, old station, city centre and night market |
 | Day 10 & 11 | [Sun Moon Lake](#day-10-sun-moon-lake) | Lake cycling loop, Wenwu Temple, Ita Thao, Ci'en Pagoda and Shuishe |
 | Day 12 | [Taipei](#day-12-taipei) | A light final day before the flight |

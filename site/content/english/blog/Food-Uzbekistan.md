@@ -32,8 +32,3 @@ Tashkent versions are often mixed and generously loaded. Samarkand plov may arri
 **Non** is round tandir bread stamped in the centre with a patterned tool called a *chekich*. The decoration stops the middle from inflating while the rim rises. Samarkand bread has a firm crust and dense crumb. **Siab Bazaar** sells the round local loaves, while **Chorsu Bazaar in Tashkent** has bread, dried fruit, nuts and spices.
 
 Other everyday orders include **lagman**, noodles with meat and vegetables; **manti**, large steamed dumplings; and **shashlik**, grilled skewers often combining meat and lamb fat. Skewers are generally priced individually, with bread, onion and tea ordered separately. These dishes are easier to find throughout the day than plov.
-
-## Source log
-
-- [Uzbekistan: national cuisine](https://gov.uz/en/pages/national_foods).
-- [Uzbekistan Travel: Samarkand food and Siab Bazaar](https://uzbekistan.travel/en/i/samarkand/).

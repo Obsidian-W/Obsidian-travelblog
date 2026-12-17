@@ -33,6 +33,8 @@ Before diving in, a few considerations:
 - Ethiopia is super expensive and expansive
 - A civil war broke out around 2020, the country is still shaken
 
+> **Security, December 2026:** the UK government advises against all travel to the **Amhara region**, which covers Gondar, the Simien Mountains, Bahir Dar and Lalibela, because of armed conflict, including attacks on the Addis Ababa–Bahir Dar road. Tigray and parts of Afar are under the same advice. Travel insurance may not cover areas under that advice.
+
 ______
 
 Note: This article detailing logistic can be a nice read as well  
@@ -56,13 +58,13 @@ I can't , honestly, rate it more than 6. It has the potential to be a 9 tho.
 | Day 4     | [Simien Mountains](#day-4-simien-mountains) | Cliffs, waterfalls and return |
 | Day 5     | [Gondar](#day-5-gondar) | Town & castle |
 | Day 6     | [Bahir Dar](#day-6-bahir-dar) | Visit the town |
-| Day 7     | [Bahir Dar](#day-7-bahir-dar) | Blue Nile Falls & Lake Tana|
-| Day 8     | [Lalibela](#day-8-lalibela) | Bus to Lalibela |
+| Day 7     | [Bahir Dar](#day-7-blue-nile-falls--lake-tana-monasteries) | Blue Nile Falls & Lake Tana|
+| Day 8     | [Lalibela](#day-8-road-to-lalibela) | Bus to Lalibela |
 | Day 9     | [Lalibela](#day-9-lalibela) | Rock hewn churches |
-| Day 10    | [Lalibela](#day-10-lalibela) | Monasteries |
+| Day 10    | [Lalibela](#day-10-lalibela-monasteries) | Monasteries |
 | Day 11    | [Lalibela to Harar](#day-11-lalibela-to-harar) | Flight east |
 | Day 12    | [Harar](#day-12-harar) | Old city & hyenas |
-| Day 13    | [Addis Ababa](#day-13-addis-ababa-return) | Return & rest |
+| Day 13    | [Addis Ababa](#day-13-return-to-addis-ababa) | Return & rest |
 | Day 14    | [Arba Minch](#day-14-arba-minch) | Prepare the Omo valley |
 | Day 15    | [Dorze](#day-15-dorze) | Village visit and local food |
 | Day 16    | [Turmi and Hamar country](#day-16-turmi-and-hamar-country) | Markets and road journey |
@@ -370,7 +372,15 @@ No toilets or showers, no water. Just a bed filled with cockroaches.
 ## More?
 
 If you visit Ethiopia, I recommend skipping Bahir Dar to see Dalol. Or if you have more time, squeeze it somewhere.
+
+**Dalol** and the **Danakil Depression** are visited on 2–4 day tours, usually from **Mekele** or **Semera**, with permits, 4x4s and an armed escort included. Tours depend on the security situation: as of December 2026, Tigray and parts of Afar are under advice against all travel.
 The issue with Ethiopia is that the roads are terrible, so everything goes through Addis, a real shithole.
+
+---
+
+## Fewer days?
+
+For two weeks, keep the northern circuit (Days 1–13: Gondar, the Simien Mountains, Bahir Dar, Lalibela and Harar) and skip the Omo Valley. Or cut Harar and its flight.
 
 ---
 

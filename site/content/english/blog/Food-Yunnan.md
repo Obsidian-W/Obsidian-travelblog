@@ -52,9 +52,3 @@ Other easy dishes to find include **Lijiang baba**, a local griddled flatbread, 
 In Shangri-La, barley, yak or beef, dairy, butter tea, momos and noodle soup replace much of the subtropical food found farther south. **Tsampa** is roasted barley flour, usually mixed with tea or butter tea; **momos** are filled dumplings; and **thukpa** is a noodle soup. Barley also appears in bread, porridge and alcohol.
 
 Butter tea is salty and fatty and is available by the cup or flask. Yak hotpot is generally a shared meal.
-
-## Source log
-
-- [Visit Colorful Yunnan: cross-bridge rice noodles](https://www.visityunnanchina.com/experiences/food/cross-bridge-rice-noodles).
-- [Visit Colorful Yunnan: regional dishes](https://www.visityunnanchina.com/plan-your-trip/travel-blog/feast-senses-savor-flavors-yunnan).
-- [Visit Colorful Yunnan: steam-pot chicken](https://www.visityunnanchina.com/node/73).

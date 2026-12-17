@@ -43,9 +43,3 @@ La **tsampa** est de la farine d'orge grillée, mélangée au thé au beurre pui
 Yak, bœuf et mouton se retrouvent en fondue, en ragoût et dans les raviolis. La viande de yak séchée se vend en lanières, parfois très fermes et coriaces.
 
 Le yaourt tibétain est épais et franchement acide, souvent servi avec du sucre. Le beurre et le fromage sec entrent aussi dans les repas, le thé et la tsampa.
-
-## Sources consultées
-
-- [Tibet Tourism: cuisine](https://www.tibettourism.com/cuisine.html).
-- [TibetVista: food and dining](https://www.tibettravel.org/tibet-travel-advice/food-and-dinning.html).
-- [TibetVista: butter tea](https://www.tibettravel.org/tibetan-food/tibetan-butter-tea.html).

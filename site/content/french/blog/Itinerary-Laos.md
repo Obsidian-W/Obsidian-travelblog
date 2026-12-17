@@ -1,6 +1,6 @@
 ---
 date: "2025-01-16"
-title: "Deux semaines au Laos"
+title: "Dix-sept jours au Laos"
 description: "Vientiane, Luang Prabang, Nong Khiaw, Muang Ngoi, Luang Namtha, Thakhek, Pakse, le plateau des Bolavens et Don Khon."
 image: "images/blog/cheapflight.jpg"
 itinerary_map: "/images/itineraries/laos.svg"
@@ -9,100 +9,153 @@ continents: ["Asie"]
 draft: true
 ---
 
+Cet itinéraire monte de Vientiane à Luang Prabang, aux villages de la Nam Ou et à Luang Namtha, puis redescend vers le sud pour Thakhek, le plateau des Bolavens et Don Khon. Il dure **17 jours**, avec le plus long trajet entre Luang Namtha et Thakhek.
+
+<!-- Tim: placeholder score; replace 10 and add your verdict. -->
+{{< worth-o-meter score="10" >}}
+{{< /worth-o-meter >}}
+
+Certains liens ci-dessous sont des **liens affiliés**. Je peux toucher une commission si tu réserves par leur intermédiaire, sans frais supplémentaires pour toi.
+
+# L'itinéraire en bref
+
 ## Laos
 
 | Jour | Destination | Notes |
 |:----:|:-----------:|:-----:|
-| Jour 1 | [Vientiane](#jour-1) | Wat Sisaket, Ho Phra Keo, Patuxai et Mékong |
-| Jour 2 | [Luang Prabang](#jour-2) | Vieille ville, Kuang Si et village Hmong |
-| Jour 3 | [Luang Prabang](#jour-3) | Grottes de Pak Ou, temples et mont Phousi |
-| Jour 4 | [Nong Khiaw](#jour-4) | Nam Ou et randonnée à un point de vue |
-| Jour 5 | [Muang Ngoi](#jour-5) | Bateau, point de vue et Ban Na |
-| Jour 6 | [Luang Namtha](#jour-6) | Centre, marché et campagne |
-| Jour 7 | [Luang Namtha](#jour-7) | Villages autour de Luang Namtha |
-| Jour 8 | [Thakhek](#jour-8) | Vieille ville et rive du Mékong |
-| Jours 9-11 | [Thakhek Loop](#jours-9-11) | Grottes, plateau de Nakai, Thalang et Kong Lor |
-| Jour 12 | [Pakse](#jour-12) | Centre de Pakse et Vat Phou |
-| Jour 13 | [Plateau des Bolavens](#jour-13) | Tad Fane, Tad Yuang et café |
-| Jour 14 | [Plateau des Bolavens](#jour-14) | Tad Lo et deuxième moitié de la petite boucle |
-| Jour 15 | [Don Khon](#jour-15) | Villages insulaires et rive du Mékong |
-| Jour 16 | [Don Khon](#jour-16) | Ancien chemin de fer, Li Phi Falls et bras du Mékong |
-| Jour 17 | [Don Khon](#jour-17) | Chemins du sud de l’île et canaux du Mékong |
+| Jour 1 | [Vientiane](#jour-1) | Wat Sisaket, Ho Phra Keo, Patuxai, Pha That Luang et le Mékong |
+| Jours 2–3 | [Luang Prabang](#jours-2-3) | Wat Xieng Thong, chutes de Kuang Si, grottes de Pak Ou, Palais royal et mont Phousi |
+| Jours 4–5 | [Nong Khiaw et Muang Ngoi](#jours-4-5) | Rivière Nam Ou, points de vue et village de Ban Na |
+| Jours 6–7 | [Luang Namtha](#jours-6-7) | Marché, Ban Nam Dee et le stupa sur la colline |
+| Jours 8–11 | [Thakhek et la boucle](#jours-8-11) | Vieille ville, grottes, plateau de Nakai, Thalang et Kong Lor |
+| Jours 12–14 | [Pakse et le plateau des Bolavens](#jours-12-14) | Vat Phou, Tad Fane, Tad Yuang, Tad Lo et plantations de café |
+| Jours 15–17 | [Don Khon](#jours-15-17) | Ancienne voie ferrée, chutes de Li Phi et Ban Hang Khon |
 
-## Jour 1 Vientiane {#jour-1}
+## Jour 1 : Vientiane {#jour-1}
 
-Commencez par **Wat Sisaket** et **Ho Phra Keo**, puis passez devant le palais présidentiel et traversez les rues centrales vers **Patuxai**. Continuez vers l’est jusqu’à **Pha That Luang** et les temples autour, avant de revenir sur la rive du Mékong et au marché de nuit.
+Commence par le **Wat Sisaket** et le **Ho Phra Keo**, puis passe devant le palais présidentiel et traverse les rues du centre vers **Patuxai**. Continue vers l'est jusqu'au **Pha That Luang** et aux temples autour, avant de revenir au bord du Mékong et au marché de nuit.
 
-Le centre se fait à pied, mais Pha That Luang est plus à l’est. Utilisez un bus urbain ou un tuk-tuk pour cette section et fixez le prix avant de partir.
+Le **Pha That Luang** est à environ **4 km** à l'est du centre ; le reste du parcours relie à pied les temples du centre, Patuxai et le bord du fleuve.
 
-Réservez le train Vientiane-Luang Prabang avant le jour du trajet. La gare ferroviaire est loin du centre de Vientiane ; des bus de gare et transferts organisés par les hôtels font la connexion.
+Le lendemain matin, prends le **train Laos–Chine** pour **Luang Prabang**, environ **2 heures**. La gare de Vientiane est hors de la ville : compte environ **1 heure** pour le bus de la gare ou un transfert organisé par l'hébergement. Les billets se vendent sur **LCR Ticket**, aux guichets des gares et dans les agences locales.
 
-## Jour 2 Luang Prabang {#jour-2}
+---
 
-Prenez le train du matin vers Luang Prabang, puis la navette de gare vers la ville. Marchez sur la péninsule jusqu’à **Wat Xieng Thong** avant de prendre le minivan partagé vers **Kuang Si Falls** et l’arrêt village Hmong inclus dans l’excursion. Les chutes et le village coûtaient **15 $ par personne en 2025**.
+## Jours 2–3 : Luang Prabang {#jours-2-3}
 
-## Jour 3 Luang Prabang {#jour-3}
+### Jour 2 : Wat Xieng Thong et chutes de Kuang Si
 
-Prenez le bateau du matin sur le Mékong vers les **grottes de Pak Ou**, dont les deux chambres donnent sur la rivière. De retour à Luang Prabang, visitez le **Royal Palace Museum**, les temples de la péninsule et les vieilles rues entre le Mékong et la Nam Khan, puis montez au **mont Phousi** en fin d’après-midi.
+Depuis la gare, prends le minibus partagé jusqu'en ville, environ **0:30–0:45**. Longe la péninsule à pied jusqu'au **Wat Xieng Thong**, puis prends le minivan partagé pour les **chutes de Kuang Si** et l'arrêt au village hmong inclus dans l'excursion. Kuang Si tombe en une haute cascade calcaire dans une série de bassins bleu pâle. L'excursion chutes et village coûtait **15$ par personne en 2025**. Kuang Si est à environ **1 heure de route** de la ville. [Transferts et excursions vers les chutes réservables aussi ici (lien affilié)](https://www.getyourguide.com/kuang-si-falls-l84641/?partner_id=H1N6CGH&utm_medium=online_publisher).
 
-Achetez le billet de bus pour Nong Khiaw à Luang Prabang. En 2025, des départs existaient à 09:00 et 11:00.
+### Jour 3 : Grottes de Pak Ou, Palais royal et mont Phousi
 
-## Jour 4 Nong Khiaw {#jour-4}
+Prends le bateau du matin qui remonte le Mékong jusqu'aux **grottes de Pak Ou**, où des centaines de petites statues du Bouddha occupent deux salles au-dessus du fleuve. La grotte inférieure s'ouvre sur le Mékong ; un escalier monte à la grotte supérieure, plus sombre. De retour à Luang Prabang, commence par le **musée du Palais royal**, sur Sisavangvong Road, et le **Wat Mai** juste à côté. Remonte la rue principale de la péninsule vers le nord-est en passant devant les temples, puis reviens par le côté de la **Nam Khan**, où les ruelles entre les deux rivières sont les plus calmes. Monte au **mont Phousi** en fin d'après-midi par l'escalier en face du palais.
 
-Prenez le bus du matin de Luang Prabang à Nong Khiaw. Le trajet prend autour de quatre heures. Après l’arrivée, traversez le pont et marchez le long de la **Nam Ou River** avant de monter à l’un des points de vue balisés au-dessus de la ville. Achetez le ticket au début du sentier et partez assez tôt pour redescendre avant la nuit.
+[Les sorties en bateau vers Pak Ou sont disponibles ici (lien affilié)](https://www.getyourguide.com/pak-ou-caves-l89468/?partner_id=H1N6CGH&utm_medium=online_publisher). La remontée en bateau prend environ **2 heures**, le retour en descendant est plus rapide.
 
-## Jour 5 Muang Ngoi {#jour-5}
+Achète le billet de bus pour Nong Khiaw à Luang Prabang. En 2025, il y avait des départs à 09:00 et 11:00.
 
-Prenez le bateau du matin de Nong Khiaw à **Muang Ngoi**. Traversez le village, montez au point de vue proche et suivez le chemin intérieur par les grottes et les rizières vers **Ban Na village** avant de revenir au quai.
+---
 
-J’ai traité Muang Ngoi comme une excursion et dormi de nouveau à Nong Khiaw. Le bateau aller-retour prenait environ trois heures au total et coûtait 6 $ en 2025, mais le prix et le départ doivent être confirmés au quai.
+## Jours 4–5 : Nong Khiaw et Muang Ngoi {#jours-4-5}
 
-## Jour 6 Luang Namtha {#jour-6}
+### Jour 4 : Nong Khiaw
 
-Prenez le bus du matin de Nong Khiaw à Luang Namtha. C’est une longue route de montagne. Après l’arrivée, marchez autour du marché central, de la rivière et des temples de la ville, puis arrangez le circuit des villages pour le lendemain.
+Prends le bus du matin de Luang Prabang à Nong Khiaw. Le trajet prend environ **4 heures**. Traverse le pont sur la **Nam Ou** pour la vue sur le village au pied des falaises calcaires, puis monte à l'un des points de vue balisés au-dessus du village. Le billet du point de vue s'achète à l'entrée du sentier.
 
-## Jour 7 Luang Namtha {#jour-7}
+### Jour 5 : Muang Ngoi et Ban Na
 
-Visitez les villages et la campagne autour de Luang Namtha à vélo, scooter ou tuk-tuk réservé sur place. Les routes autour de la ville passent par des rizières, temples et villages sans demander un trek complet.
+Prends le bateau du matin de Nong Khiaw à **Muang Ngoi**. Traverse le village, monte au point de vue voisin et suis le chemin dans les terres, entre grottes et rizières, vers le **village de Ban Na**, avant de revenir à l'embarcadère.
 
-Pour le trajet vers le sud, prenez la route jusqu’à **Boten station**, à environ une heure de Luang Namtha, puis le train vers Vientiane. Réservez le train avant d’arriver à Boten.
+J'ai fait Muang Ngoi en aller-retour dans la journée et j'ai redormi à Nong Khiaw. Le bateau aller-retour a pris environ **3 heures** au total et coûtait **6$ en 2025**.
 
-## Jour 8 Thakhek {#jour-8}
+---
 
-Le train de Boten à Vientiane prenait la grande section nord-sud de la journée. Le trajet durait autour de quatre heures et coûtait environ 20 $ en 2025. Depuis Vientiane, j’ai pris le bus de nuit pour Thakhek.
+## Jours 6–7 : Luang Namtha {#jours-6-7}
 
-Après l’arrivée du bus de nuit, reposez-vous avant de marcher dans le vieux centre de Thakhek, les rues autour de l’église catholique et la rive du Mékong. J’ai réservé les trois jours suivants localement au lieu de faire la boucle seul.
+### Jour 6 : De Nong Khiaw à Luang Namtha
 
-## Jours 9-11 Thakhek Loop {#jours-9-11}
+Prends le bus du matin de **Nong Khiaw à Luang Namtha**, environ **7 heures** sur les routes de montagne. À l'arrivée, balade-toi autour du marché central, de la rivière et des temples, puis organise le circuit des villages du lendemain.
 
-J’ai réservé ces trois jours sur place. Le tour quittait Thakhek par les paysages calcaires et les grottes autour de Mahaxai, dont la zone **Tham Xang** et **Tham Nang Aen**, puis traversait le **plateau de Nakai** vers Thalang.
+### Jour 7 : Ban Nam Dee, puis le train vers le sud
 
-Le grand arrêt final était **Kong Lor Cave**, traversée en petit bateau sur sa rivière souterraine. L’opérateur gérait le véhicule et les logements pendant toute la boucle. Après le retour à Thakhek, prenez le bus de nuit vers le sud pour Pakse.
+Passe la matinée à vélo jusqu'à **Ban Nam Dee**, à environ **5,5 km de Luang Namtha**, un village lanten connu pour ses textiles teints à l'indigo et son papier de bambou. Le **stupa de Luang Namtha**, sur la colline, accessible par le nord de la ville, domine la vallée.
 
-## Jour 12 Pakse {#jour-12}
+Pars pour la **gare de Boten** l'après-midi, environ **1 heure de route**, puis prends le train pour **Vientiane**. Boten–Vientiane a pris environ **4 heures** et coûtait environ **20$ en 2025**. Continue depuis la **gare routière Sud** de Vientiane avec le bus de nuit pour **Thakhek**, environ **6–7 heures**.
 
-Visitez le centre de Pakse et **Wat Luang** le matin. L’après-midi, allez au sud vers Champasak pour **Vat Phou**. Les songthaews et bus publics couvrent une partie du trajet, mais la connexion finale vers le temple est plus simple avec un aller-retour arrangé localement.
+---
 
-## Jour 13 Plateau des Bolavens {#jour-13}
+## Jours 8–11 : Thakhek et la boucle {#jours-8-11}
 
-Commencez la petite boucle des Bolavens depuis Pakse. Les guesthouses de Pakse arrangent le transport pour la boucle ; sinon il faut un scooter ou un véhicule loué, car les cascades sont loin des principaux arrêts de bus. Visitez **Tad Fane** et **Tad Yuang**, puis continuez dans la zone de café vers Paksong. Dormez vers Paksong ou Tad Lo selon le sens choisi.
+### Jour 8 : Thakhek
 
-## Jour 14 Plateau des Bolavens {#jour-14}
+Arrive à **Thakhek** avec le bus de nuit, puis prends la navette locale de la gare routière jusqu'au centre, au bord du fleuve.
 
-Continuez par **Tad Lo**, les villages autour et les autres cascades de la petite boucle, puis revenez à Pakse. Les guesthouses de Pakse arrangent le transport ; sinon il faut un scooter ou un véhicule loué.
+Balade-toi dans le vieux centre de Thakhek, devant les façades de l'époque coloniale et l'église catholique, puis le long du **Mékong**, face à Nakhon Phanom de l'autre côté de l'eau.
 
-## Jour 15 Don Khon {#jour-15}
+### Jours 9–11 : La boucle de Thakhek
 
-Prenez un minibus le matin de Pakse à **Nakasong**, puis le court bateau passagers vers les 4 000 îles. Continuez jusqu’à Don Khon et marchez dans le village principal et le long de la rivière. J’ai choisi Don Khon parce que c’était plus calme que Don Det.
+J'ai réservé ces trois jours sur place au lieu de faire la boucle seul. Le tour a quitté Thakhek à travers les paysages calcaires et les grottes autour de Mahaxai, dont le secteur de **Tham Xang** et **Tham Nang Aen**, puis a traversé le **plateau de Nakai** vers Thalang.
 
-## Jour 16 Don Khon {#jour-16}
+Autour de **Thalang**, des arbres noyés sortent du réservoir au bord de la route. Plus à l'ouest, la route descend vers la vallée calcaire autour de **Kong Lor**.
 
-La location de vélo est le transport utile sur Don Khon. Suivez l’ancien tracé du chemin de fer à travers l’île, visitez **Li Phi Falls** et continuez vers les bras sud du Mékong. Les routes de l’île sont assez plates pour faire les restes ferroviaires, villages et cascades en une journée.
+La dernière grande étape était la **grotte de Kong Lor**, traversée en petite barque sur sa rivière souterraine. À l'intérieur, le bateau s'arrête pour une marche entre des formations rocheuses éclairées, avant de continuer à travers la montagne. L'organisateur s'est occupé du véhicule et de l'hébergement pendant toute la boucle. De retour à Thakhek, prends le bus de nuit vers le sud pour **Pakse**, environ **8 heures**.
 
-## Jour 17 Don Khon {#jour-17}
+---
 
-Gardez le dernier matin pour la rivière et les chemins plus calmes autour de l’île. Retour en bateau vers Nakasong, puis bus vers le nord pour Pakse et Vientiane ou connexion vers le sud pour la frontière cambodgienne.
+## Jours 12–14 : Pakse et le plateau des Bolavens {#jours-12-14}
 
-### Autour de Luang Namtha
+### Jour 12 : Pakse et Vat Phou
 
-Louez un vélo ou organisez un tuk-tuk pour les villages. **Ban Nam Dee**, à environ **5,5 km**, est un village lanten connu pour les textiles à l'indigo et le papier de bambou. Le [guide touristique provincial](https://www.tourismlaos.org/northern-provinces/luang-namtha-province/) décrit aussi le stupa de Luang Namtha, accessible depuis le nord de la ville, avec une vue sur la vallée.
+Visite le **centre de Pakse** et le **Wat Luang** le matin. L'après-midi, fais une excursion organisée par l'hébergement jusqu'à **Vat Phou**, à environ **45 km au sud de Pakse**, après Champasak. Le chemin monte depuis les grands bassins, passe les bâtiments de pierre du bas et rejoint le sanctuaire supérieur sous la falaise, qui domine la plaine. Rentre ensuite à Pakse.
+
+### Jour 13 : Tad Fane, Tad Yuang et Paksong
+
+Commence la petite boucle des Bolavens depuis **Pakse** avec un véhicule organisé par la guesthouse ou un scooter de location. Va voir **Tad Fane**, dont les deux chutes plongent dans une gorge profonde, puis **Tad Yuang**, avec des marches qui descendent vers un point de vue plus proche. Continue à travers la région du café jusqu'à **Paksong** pour la nuit.
+
+### Jour 14 : Tad Lo et retour à Pakse
+
+Continue vers **Tad Lo**. Marche le long de la rivière entre le village et la chute voisine de **Tad Hang**, puis rentre à Pakse par le côté ouest de la petite boucle. Les plantations de café du plateau proposent des visites des cultures et de la transformation ; organise-en une via la guesthouse de la veille.
+
+---
+
+## Jours 15–17 : Don Khon {#jours-15-17}
+
+### Jour 15 : De Pakse à Don Khon
+
+Prends un minibus du matin de Pakse à **Nakasong**, puis le petit bateau vers les 4 000 îles. Continue jusqu'à Don Khon et balade-toi dans le village principal et au bord du fleuve. J'ai choisi Don Khon parce que c'était plus calme que Don Det.
+
+Les billets combinés bus et bateau se vendent à **Pakse**. Compte environ **3–4 heures** jusqu'à **Nakasong**, puis environ **0:20–0:30** de bateau jusqu'à **Don Khon**.
+
+### Jour 16 : L'ancienne voie ferrée et les chutes de Li Phi
+
+Loue un vélo et suis le tracé de l'ancienne voie ferrée depuis le pont entre Don Det et **Don Khon**. Arrête-toi à la locomotive conservée, puis continue jusqu'aux **chutes de Li Phi**, où le Mékong se brise en rapides entre les rochers.
+
+### Jour 17 : Ban Hang Khon
+
+Suis l'ancienne voie ferrée vers le sud jusqu'à **Ban Hang Khon**. L'ancien débarcadère faisait partie de la route de l'époque française pour contourner les rapides du Mékong avec les marchandises ; ici, le fleuve se divise en bras autour des îles. Rentre en bateau à Nakasong, puis prends le bus vers le nord pour Pakse et Vientiane, ou la correspondance vers le sud pour la frontière cambodgienne.
+
+## Notes pratiques
+
+- **Visa :** le Laos délivre des visas de 30 jours à l'arrivée dans les principaux aéroports et postes frontières, et un e-Visa en ligne sur laoevisa.gov.la. Le prix dépend de la nationalité.
+- **Billets de train :** le train Laos–Chine est complet les jours chargés. Réserve sur l'application **LCR Ticket** dès l'ouverture des ventes, ou achète aux guichets des gares.
+
+## Avec moins de jours
+
+Avec **12 jours**, supprime Luang Namtha. Depuis Nong Khiaw, reviens à Luang Prabang en bus et prends le train pour Vientiane, puis continue vers Thakhek comme prévu. Ça évite le long détour par Boten.
+
+Avec **10 jours**, supprime aussi la boucle de Thakhek. Fais les jours 1 à 4 comme décrits, puis le jour 5, prends le bus du matin de Nong Khiaw à Luang Prabang, le train de l'après-midi pour Vientiane et le bus de nuit pour Pakse. Le jour 6 est pour Pakse et Vat Phou, les jours 7–8 pour le plateau des Bolavens et les jours 9–10 pour Don Khon.
+
+## Avec plus de jours
+
+### Une nuit de plus à Luang Prabang
+
+Sépare Kuang Si de l'arrivée en train du matin. Les sentiers de la cascade, les bassins de baignade et le centre de sauvetage des ours occupent un après-midi, et les temples de la péninsule et le musée du Palais royal ont alors leur propre journée.
+
+### Dormir à Muang Ngoi
+
+Reste à **Muang Ngoi** après la marche vers Ban Na pour la soirée au village. Reviens à **Nong Khiaw** le lendemain avant le bus pour Luang Namtha.
+
+### Un quatrième jour sur la boucle de Thakhek
+
+Ajoute la nuit supplémentaire près de **Kong Lor**. Ça sépare la traversée de la grotte en bateau du retour à Thakhek, avant le trajet de nuit vers Pakse.

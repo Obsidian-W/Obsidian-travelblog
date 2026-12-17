@@ -168,13 +168,3 @@ A [May 2025 account from Hunan](https://zx.zxy.hunanzx.gov.cn/szxapp/14/295/cont
 **Wēilà / 微辣** means mildly spicy. **Bú yào làjiāo / 不要辣椒** asks for no chilli; **bú yào huājiāo / 不要花椒** asks for no Sichuan pepper. Prepared sauces and broths may already contain both.
 
 Vegetable and tofu dishes can contain meat stock, lard or mince.
-
-## Sources
-
-- [iChongqing: xiaomian](https://www.ichongqing.info/2024/05/16/xiaomian-chongqing-spicy-noodles/amp/).
-- [Hunan government: Xiang cuisine](https://enghunan.gov.cn/hneng/Services/QuickLinks/QA/202502/t20250210_33583862.html).
-- [Hunan government: Tujia cooking](https://www.enghunan.gov.cn/hneng/Tourism/TourHunan/Zhangjiajie_1/Dining_12/202509/t20250925_33979435.html).
-- [Hunan tourism department: Fenghuang food](https://whhlyt.hunan.gov.cn/whhlyt/english/News/Updates/202405/t20240529_33314917.html).
-- [Hunan government: Furong rice tofu](https://www.enghunan.gov.cn/hneng/News/Localnews/202608/t20260817_34046190.html).
-- [Zhangjiajie dishes, including farmed giant salamander](https://www.chinahighlights.com/zhangjiajie/food-restaurant.htm).
-- [Hunan: farmed salamander identification and regulated sales](https://zx.zxy.hunanzx.gov.cn/szxapp/14/295/content_1085570.html).

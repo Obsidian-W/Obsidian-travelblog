@@ -35,7 +35,7 @@ Les prix en euros sont des équivalents approximatifs, vérifiés en septembre 2
 | Jour 4 | [Laguna 69](#jour-4) | Randonnée dans la Cordillère Blanche |
 | Jour 5 | [Laguna Parón](#jour-5) | Lac et belvédère |
 | Jour 6 | [Trujillo](#jour-6) | Centre et Huacas de Moche |
-| Jours 7–8 | [Chan Chan et Huanchaco](#jours-7-8) | Site archéologique, côte et surf |
+| Jours 7–8 | [Chan Chan et Huanchaco](#jour-7) | Site archéologique, côte et surf |
 | Jour 9 | [Lima–Paracas](#jour-9) | Musée à Lima et bus vers le sud |
 | Jour 10 | [Paracas](#jour-10) | Îles Ballestas et réserve nationale |
 | Jour 11 | [Ica et Huacachina](#jour-11) | Oasis, dunes et sandboard |
@@ -165,7 +165,7 @@ Comptez deux à trois heures pour le musée et le site, plus environ une heure d
 
 Retour à Trujillo pour la nuit, bien méritée après tous ces bus de nuit… et ces bus tout court !
 
-## Jours 7 et 8 : Chan Chan et Huanchaco {#jours-7-8}
+## Jour 7 : Chan Chan {#jour-7}
 
 Partez à l'ouest de Trujillo vers **Chan Chan**, la capitale en adobe du royaume chimú. Commencez au **musée du site**, avec la maquette de la ville et les céramiques, puis continuez vers le **palais Nik An**.
 Les grands murs de terre cachent des places cérémonielles, des couloirs ornés de poissons et d'oiseaux, des frises ajourées et un grand réservoir d'eau.
@@ -505,3 +505,9 @@ Pour davantage de randonnée depuis **Huaraz**, le **trek de Santa Cruz** ajoute
 **Cajamarca** ajoute **deux ou trois jours dans les terres depuis Trujillo**. Dans le centre, visitez le **Cuarto del Rescate**, associé à la captivité d'Atahualpa, puis montez à **Santa Apolonia** pour la vue sur la ville. À l'extérieur, **Cumbemayo** combine une marche parmi de grandes formations volcaniques et un aqueduc préinca creusé dans la roche. [Cette excursion de quatre heures à Cumbemayo (lien affilié)](https://www.getyourguide.com/es-es/cajamarca-l116362/cajamarca-explora-el-complejo-arqueologico-de-cumbemayo-t563029/?partner_id=H1N6CGH&utm_medium=online_publisher) commence à **30€**, avec entrée et prise en charge près de Plaza de Armas ; son programme annoncé est d'environ **09:00–13:00**. Une autre journée permet de voir les niches funéraires taillées dans la roche à **Ventanillas de Otuzco** et les thermes de **Baños del Inca**. Les bus Trujillo–Cajamarca prennent environ **sept heures** ; Línea annonce des départs entre **10:00 et 22:55**.
 
 **Máncora et Punta Sal** ajoutent **deux ou trois journées de plage plus au nord**. Máncora a des écoles de surf, des restaurants en bord de mer et une longue plage de sable ; **Las Pocitas**, au sud, prolonge les promenades côtières. **Punta Sal**, à environ **23 km au nord de Máncora**, offre une autre grande baie sablonneuse. Les plages sont **gratuites**. Depuis Chiclayo, les bus pour Máncora prennent environ **six heures**, avec des billets à partir de 45 soles (11,50€). Cette extension poursuit la route côtière par Chiclayo vers Tumbes et la frontière équatorienne.
+
+## Avec moins de jours
+
+**Trois semaines :** supprimez la boucle nord (Trujillo, Chan Chan et Huanchaco, jours 6 à 8) et faites **Huaraz → Lima → Paracas**.
+
+**Deux semaines :** **Lima → Paracas et Huacachina → Arequipa et Colca → Cusco et le trek du Salkantay**, sans Huaraz ni l'Amazonie.
