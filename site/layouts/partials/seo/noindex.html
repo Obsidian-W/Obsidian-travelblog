@@ -5,6 +5,10 @@
 {{- $isThinTerm := false -}}
 {{- if eq .Kind "term" -}}
   {{- $isThinTerm = lt (len .Pages) 2 -}}
+  {{- if eq .Data.Plural "categories" -}}
+    {{- $nav := partialCached "category-navigation.html" . .Language.Lang -}}
+    {{- $isThinTerm = or $isThinTerm (in $nav.grouped .RelPermalink) -}}
+  {{- end -}}
 {{- end -}}
 {{- $pageNoindex := .Params.noindex | default false -}}
 {{- return or $isSearch $isTagLike $isTaxonomyIndex $isThinTerm $pageNoindex -}}

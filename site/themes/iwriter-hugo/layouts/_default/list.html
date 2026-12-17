@@ -25,8 +25,8 @@
                 <p class="card-text mb-4">{{ partial "card-description.html" . }}</p>
                 <a class="btn btn-outline-primary btn-sm align-self-start" href="{{.RelPermalink}}">{{i18n `read_more`}}</a>
                 <ul class="post-meta post-meta-bottom mt-auto pt-4">
-                  {{ range .Params.categories }}
-                  <li>{{ partial "category-link.html" (dict "category" . "class" "text-uppercase") }}</li>
+                  {{ range partial "article-categories.html" . }}
+                  <li><a class="text-uppercase" href="{{ .RelPermalink }}">{{ .Title }}</a></li>
                   {{ end }}
                 </ul>
               </div>
@@ -63,8 +63,8 @@
 
               <div class="card-body d-flex flex-column">
                 <ul class="post-meta mb-2">
-                  {{ range .Params.categories }}
-                  <li>{{ partial "category-link.html" (dict "category" . "class" "text-uppercase") }}</li>
+                  {{ range partial "article-categories.html" . }}
+                  <li><a class="text-uppercase" href="{{ .RelPermalink }}">{{ .Title }}</a></li>
                   {{ end }}
                 </ul>
                 <h2 class="h3 fw-light mb-3"><a class="post-title" href="{{.RelPermalink}}">{{ .Title }} </a></h2>
@@ -111,8 +111,8 @@
     
               <div class="card-body d-flex flex-column">
                 <ul class="post-meta mb-2">
-                  {{ range .Params.categories }}
-                  <li>{{ partial "category-link.html" (dict "category" . "class" "text-uppercase") }}</li>
+                  {{ range partial "article-categories.html" . }}
+                  <li><a class="text-uppercase" href="{{ .RelPermalink }}">{{ .Title }}</a></li>
                   {{ end }}
                 </ul>
                 <h2 class="h3 fw-light mb-3"><a class="post-title" href="{{.RelPermalink}}">{{ .Title }} </a></h2>

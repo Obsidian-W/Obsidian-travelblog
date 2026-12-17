@@ -1,0 +1,2 @@
+{{- $nav := partialCached "category-navigation.html" . .Language.Lang -}}
+{{- return index $nav.articles .RelPermalink -}}

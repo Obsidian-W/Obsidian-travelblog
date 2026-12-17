@@ -2,6 +2,12 @@
 extended = true
 min = "0.146.6"
 
+# This boundary file is input for generate-itinerary-maps.mjs. Hugo cannot parse GeoJSON data files.
+[[mounts]]
+source = "data"
+target = "data"
+files = ["*.json", "*.toml", "*.yaml", "*.yml"]
+
 [[imports]]
 path = "github.com/gohugoio/hugo-mod-bootstrap-scss/v5"
 

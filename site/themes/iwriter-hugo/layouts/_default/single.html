@@ -17,8 +17,8 @@
             <span>{{ .ReadingTime }} {{ i18n `min_read` }}</span>
   
             <ul class="post-meta list-unstyle">
-              <li class="text-capitalize ms-4">categories : {{ range .Params.categories }}
-                {{ partial "category-link.html" (dict "category" .) }}
+              <li class="text-capitalize ms-4">categories : {{ range partial "article-categories.html" . }}
+                <a href="{{ .RelPermalink }}">{{ .Title }}</a>
                 {{ end }}</li>
           </div>
           </ul>
@@ -95,8 +95,8 @@
 
           <div class="card-body">
             <ul class="post-meta mb-2">
-              {{ range .Params.categories }}
-              <li>{{ partial "category-link.html" (dict "category" . "class" "text-uppercase") }}</li>
+              {{ range partial "article-categories.html" . }}
+              <li><a class="text-uppercase" href="{{ .RelPermalink }}">{{ .Title }}</a></li>
               {{ end }}
             </ul>
             <h2 class="h4 fw-light mb-3"><a class="post-title" href="{{.RelPermalink}}">{{ .Title }} </a></h2>

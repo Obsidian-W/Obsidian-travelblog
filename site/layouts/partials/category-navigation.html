@@ -1,0 +1,45 @@
+{{- /* Use the map's country names in both languages. Keep article metadata intact. */ -}}
+{{- $countries := slice "kirghizistan" -}}
+{{- range hugo.Data.travel_map -}}
+  {{- range .aliases }}{{ $countries = $countries | append (urlize .) }}{{ end -}}
+{{- end -}}
+{{- $grouped := slice -}}
+{{- $terms := slice -}}
+{{- range .Site.Taxonomies.categories -}}
+  {{- if and (lt .Count 3) (in $countries (urlize .Page.Title)) -}}
+    {{- $grouped = $grouped | append .Page.RelPermalink -}}
+  {{- else -}}
+    {{- $terms = $terms | append .Page -}}
+  {{- end -}}
+{{- end -}}
+
+{{- /* Keep the article's existing regional category, falling back to its continent. */ -}}
+{{- $regions := slice "Africa" "Afrique" "Europe" "Central Asia" "Asie centrale" "Caucasus" "Caucase"
+    "Central Europe" "Europe centrale" "South America" "Amérique du Sud" "East Africa"
+    "Western Europe" "Europe de l’Ouest" "Northern Europe" "Europe du Nord" "South Asia" "Asie du Sud"
+    "SEA" "Asie du Sud-Est" "East Asia" "Asie de l’Est" "North America" "Amérique du Nord"
+    "Maghreb" "Middle-East" "Moyen-Orient" -}}
+{{- $articles := newScratch -}}
+{{- $continents := slice -}}
+{{- range where .Site.RegularPages "Section" "blog" -}}
+  {{- $links := slice -}}
+  {{- $needsParent := false -}}
+  {{- range .GetTerms "categories" -}}
+    {{- if in $grouped .RelPermalink -}}
+      {{- $needsParent = true -}}
+    {{- else -}}
+      {{- $links = $links | append . -}}
+    {{- end -}}
+  {{- end -}}
+  {{- if and $needsParent (not (intersect .Params.categories $regions)) -}}
+    {{- range .GetTerms "continents" -}}
+      {{- $links = $links | append . -}}
+      {{- if not (in $continents .RelPermalink) -}}
+        {{- $terms = $terms | append . -}}
+        {{- $continents = $continents | append .RelPermalink -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $articles.Set .RelPermalink $links -}}
+{{- end -}}
+{{- return dict "grouped" $grouped "terms" (sort $terms "Title") "articles" $articles.Values -}}

@@ -85,10 +85,10 @@ sidebar = ["categories", "recent-post", "social"]
 ############################# social site ########################
 
 [[social]]
-title = "instagram"
+title = "Instagram"
 icon = "fab fa-instagram" # fontawesome icon pack : https://fontawesome.com/icons/
 link = "https://www.instagram.com/tim__paris/"
 [[social]]
-title = "linkedin"
+title = "LinkedIn"
 icon = "fab fa-linkedin" # fontawesome icon pack : https://fontawesome.com/icons/
 link = "https://www.linkedin.com/in/timothe-paris/"

@@ -137,8 +137,8 @@
         <div class="search d-none d-lg-inline-block">
           <ul class="social-links-2">
             {{ range site.Params.social }}
-            <li class="list-inline-item"><a href="{{.link | safeURL }}" target="_blank" rel="noopener"><i
-                  class="{{.icon}}"></i></a></li>
+            <li class="list-inline-item"><a href="{{.link | safeURL }}" aria-label="{{ .title }}" target="_blank" rel="noopener"><i
+                  class="{{.icon}}" aria-hidden="true"></i></a></li>
             {{ end }}
           </ul>
         </div>

@@ -7,11 +7,15 @@
       <div class="col-12">
         <p class="taxonomy-overview mb-4">{{ i18n $overviewKey }}</p>
         <div class="row row-cols-1 row-cols-md-2 g-4 taxonomy-terms-grid">
-          {{ range .Data.Terms.Alphabetical }}
+          {{ $terms := .Data.Terms.Alphabetical }}
+          {{ if eq .Data.Plural "categories" }}
+            {{ $terms = (partialCached "category-navigation.html" . .Language.Lang).terms }}
+          {{ end }}
+          {{ range $terms }}
           <div class="col">
             <a class="taxonomy-term-link d-flex justify-content-between align-items-center rounded px-4 py-3 h-100" href="{{ .Page.RelPermalink }}">
-              <span class="h5 mb-0">{{ .Page.Title | humanize }}</span>
-              <span class="taxonomy-term-count">{{ .Count }}</span>
+              <span class="h5 mb-0">{{ .Page.Title }}</span>
+              <span class="taxonomy-term-count">{{ len .Page.Pages }}</span>
             </a>
           </div>
           {{ end }}
